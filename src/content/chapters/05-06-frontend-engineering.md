@@ -23,7 +23,7 @@ Enterprise and government relevance is acute. Enterprises maintain long-lived ap
 
 ### Choose frameworks for longevity and fit, not hype
 
-Select frontend technology based on the problem, the team, the maintenance horizon, and the hiring market, not on what is trending. For long-lived enterprise and government systems, favour mature, well-supported technologies with large talent pools, stable release practices, and clear upgrade paths. Weigh the total cost of framework churn: rewrites are expensive and risky. Prefer approaches that lean on [web standards](https://en.wikipedia.org/wiki/Web_standards) so your investment survives framework turnover, and isolate framework-specific code behind boundaries so the application is not hostage to one library's lifecycle.
+Select frontend technology based on the problem, the team, the maintenance horizon, and the hiring market, not on what is trending. For long-lived enterprise and government systems, favor mature, well-supported technologies with large talent pools, stable release practices, and clear upgrade paths. Weigh the total cost of framework churn: rewrites are expensive and risky. Prefer approaches that lean on [web standards](https://en.wikipedia.org/wiki/Web_standards) so your investment survives framework turnover, and isolate framework-specific code behind boundaries so the application is not hostage to one library's lifecycle.
 
 ### Match rendering strategy to the need
 
@@ -81,7 +81,7 @@ The recurring trade-off is richness and developer convenience versus reach, perf
 
 **Enterprise.** The problem is consistency across many teams: a shared component library, agreed architectural patterns, linting and build tooling, and performance budgets enforced in CI so no team can silently regress the whole. Choose frameworks for longevity and hiring rather than novelty, isolate framework-specific code behind boundaries to survive the next migration, and match rendering strategy per surface. Manage the frontend as shared infrastructure with real-user monitoring, governance, and an auditable record of why each architectural choice was made.
 
-**Government.** You serve the entire public, including people on old devices, slow or metered connections, and assistive technologies, so progressive enhancement and performance are obligations, not polish. Make a working no-JavaScript baseline a hard rule for citizen-facing services, budget pages to the slowest users rather than the median, and keep the core task completable when a script fails. Procurement and transparency apply: favour durable, standards-leaning technology that avoids single-vendor lock-in, document the accessibility and performance requirements in contracts, and be able to show that the service works for the least-advantaged user, not just the demo device.
+**Government.** You serve the entire public, including people on old devices, slow or metered connections, and assistive technologies, so progressive enhancement and performance are obligations, not polish. Make a working no-JavaScript baseline a hard rule for citizen-facing services, budget pages to the slowest users rather than the median, and keep the core task completable when a script fails. Procurement and transparency apply: favor durable, standards-leaning technology that avoids single-vendor lock-in, document the accessibility and performance requirements in contracts, and be able to show that the service works for the least-advantaged user, not just the demo device.
 
 ## Examples
 

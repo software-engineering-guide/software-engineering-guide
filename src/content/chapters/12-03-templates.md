@@ -267,7 +267,7 @@ A few conventions used below:
 <!-- Dashboards, related runbooks, architecture docs. -->
 ```
 
-## Service README / service catalogue entry
+## Service README / service catalog entry
 
 ```markdown
 # [Service name]

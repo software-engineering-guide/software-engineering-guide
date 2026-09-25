@@ -93,7 +93,7 @@ The core tension is between brand personality and clarity, and between engagemen
 
 Content quality drives measurable outcomes: higher task completion and conversion, lower support volume, fewer errors and appeals, and greater trust and retention. Clear microcopy and helpful defaults reduce the number of people who get stuck and contact support or abandon. Plain-language communications reduce downstream cost: fewer confused calls, fewer mistakes to correct, fewer appeals in government contexts. Trustworthy, non-manipulative design protects reputation and reduces legal exposure as dark-pattern regulation tightens.
 
-On TCO, the adoption cost is modest: content designers or trained writers, a voice guide and glossary, and review in the workflow. The cost of not adopting is diffuse and large: support and call-centre load, abandoned transactions, error correction, appeals, regulatory penalties for manipulative patterns or non-compliant communications, and eroded trust. These costs land in support and operations rather than the product budget, so leadership tends to underweight them.
+On TCO, the adoption cost is modest: content designers or trained writers, a voice guide and glossary, and review in the workflow. The cost of not adopting is diffuse and large: support and call-center load, abandoned transactions, error correction, appeals, regulatory penalties for manipulative patterns or non-compliant communications, and eroded trust. These costs land in support and operations rather than the product budget, so leadership tends to underweight them.
 
 To make the case, connect content work to support-ticket categories, completion and conversion funnels, error and appeal rates, and unsubscribe or complaint rates. A small rewrite of a high-traffic flow or a high-volume communication usually produces a clear, attributable improvement, and that is what justifies scaling the practice.
 
@@ -132,7 +132,7 @@ To make the case, connect content work to support-ticket categories, completion 
 
 ## Key takeaways
 
-- Content is core UI; design words with the same rigour as visuals.
+- Content is core UI; design words with the same rigor as visuals.
 - Plain language improves comprehension for everyone and is often legally required.
 - Errors, empty states, and defaults are high-leverage moments: design them to help.
 - Avoid dark patterns: present choices honestly and symmetrically; they are increasingly illegal.

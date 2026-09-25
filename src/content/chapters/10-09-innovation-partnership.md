@@ -6,7 +6,7 @@ An innovation partnership is a deliberate collaboration between your organizatio
 
 Here is the motivation. No large organization can build everything, so the "build vs. buy" question (chapter 6.1) has a crucial third option: *partner*. When a capability is too novel to buy off the shelf, too far from the core to build well internally, or too risky to fund alone, a partnership can turn an uncertain bet into a shared, staged one. Partnerships also import talent, technology, and fresh thinking that established organizations struggle to grow on their own, the classic antidote to the incumbent's innovation problem. Done well, they extend your reach and speed. Done badly, they produce "pilot purgatory" (pilots that succeed but never reach production), leaked [intellectual property](https://en.wikipedia.org/wiki/Intellectual_property) (IP), and dependence on a partner whose incentives diverge from yours.
 
-For enterprise and government the stakes and mechanisms are distinctive. Enterprises use corporate venture arms, accelerators, and co-development deals to stay close to emerging technology. Governments have built formal instruments for the same purpose. The European Union's *innovation partnership* procurement procedure lets a public buyer develop and then purchase a not-yet-existing solution. The U.S. [Small Business Innovation Research](https://en.wikipedia.org/wiki/Small_Business_Innovation_Research) (SBIR) programme and challenge/prize mechanisms fund external innovation for public missions. "GovTech" programmes partner agencies with startups. These exist precisely because normal procurement (chapter 10.3) buys what already exists, while public missions increasingly need what does not yet exist.
+For enterprise and government the stakes and mechanisms are distinctive. Enterprises use corporate venture arms, accelerators, and co-development deals to stay close to emerging technology. Governments have built formal instruments for the same purpose. The European Union's *innovation partnership* procurement procedure lets a public buyer develop and then purchase a not-yet-existing solution. The U.S. [Small Business Innovation Research](https://en.wikipedia.org/wiki/Small_Business_Innovation_Research) (SBIR) program and challenge/prize mechanisms fund external innovation for public missions. "GovTech" programs partner agencies with startups. These exist precisely because normal procurement (chapter 10.3) buys what already exists, while public missions increasingly need what does not yet exist.
 
 ## Key principles
 
@@ -27,9 +27,9 @@ Different goals call for different structures; pick the lightest one that achiev
 - **Pilots and [proofs of concept](https://en.wikipedia.org/wiki/Proof_of_concept):** cheap, time-boxed tests of a startup's or vendor's technology against a real problem.
 - **Co-development / joint development agreements:** shared build of a specific capability, with defined contributions and IP split.
 - **Research partnerships:** with universities or labs, for capability that is still pre-product.
-- **Corporate venture capital (CVC) and accelerators:** equity stakes or cohort programmes to stay close to emerging technology and talent.
+- **Corporate venture capital (CVC) and accelerators:** equity stakes or cohort programs to stay close to emerging technology and talent.
 - **Consortia and open-source collaboration:** shared investment in non-differentiating infrastructure (chapter 10.3).
-- **Public innovation instruments:** EU innovation partnerships, SBIR/STTR, challenges and prizes, and GovTech programmes for missions where the solution must be created.
+- **Public innovation instruments:** EU innovation partnerships, SBIR/STTR, challenges and prizes, and GovTech programs for missions where the solution must be created.
 
 ### Align incentives and govern the relationship
 
@@ -45,7 +45,7 @@ Fund innovation partnerships the way good investors fund startups: in stages, ea
 
 ### Protect the core while opening the edges
 
-Partner most freely on non-differentiating capability and pre-competitive research, and guard your genuine sources of advantage. Share enough context, data, and access for the partner to succeed. But structure the relationship so you are not transferring your core value or becoming dependent on a single external party for something mission-critical (concentration risk, chapter 10.2). The aim is to import innovation at the edges without hollowing out the centre.
+Partner most freely on non-differentiating capability and pre-competitive research, and guard your genuine sources of advantage. Share enough context, data, and access for the partner to succeed. But structure the relationship so you are not transferring your core value or becoming dependent on a single external party for something mission-critical (concentration risk, chapter 10.2). The aim is to import innovation at the edges without hollowing out the center.
 
 ## Trade-offs: pros and cons
 
@@ -100,7 +100,7 @@ On **total cost of ownership**, the visible costs are coordination, governance, 
 ## Anti-patterns and pitfalls
 
 - **Pilot purgatory:** a graveyard of successful pilots that never reach production.
-- **Innovation theatre:** partnerships announced for optics, with no real integration intent.
+- **Innovation theater:** partnerships announced for optics, with no real integration intent.
 - **Unsettled IP:** deferring ownership questions until they poison a working collaboration.
 - **Incentive mismatch:** a signed contract masking parties that want different outcomes.
 - **Core leakage:** sharing genuinely differentiating capability or data at the edges.
@@ -139,7 +139,7 @@ On **total cost of ownership**, the visible costs are coordination, governance, 
 - Henry Chesbrough, *Open Innovation* and *Open Business Models*.
 - Clayton Christensen, *The Innovator's Dilemma* (why incumbents struggle to innovate internally).
 - European Union, Directive 2014/24/EU, the *innovation partnership* procurement procedure.
-- U.S. Small Business Administration, *Small Business Innovation Research (SBIR/STTR)* programme.
+- U.S. Small Business Administration, *Small Business Innovation Research (SBIR/STTR)* program.
 - Vijay Govindarajan and Chris Trimble, *The Other Side of Innovation* (executing innovation, beating pilot purgatory).
 - Ronald Adner, *The Wide Lens* (innovation ecosystems and partner dependencies).
 - GovTech and public-sector innovation resources (e.g., GDS, USDS, Public Digital); see chapter 10.3.

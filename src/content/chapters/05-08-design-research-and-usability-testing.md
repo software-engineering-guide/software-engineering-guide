@@ -12,7 +12,7 @@ Enterprise and government raise the bar again. Enterprise software often has cap
 
 - Research reduces the risk of building the wrong thing; it is cheapest before you build, not after.
 - Generative research finds the right problem; evaluative research checks the solution. You need both.
-- Watch what people do, not just what they say; stated preference and real behaviour diverge.
+- Watch what people do, not just what they say; stated preference and real behavior diverge.
 - Qualitative methods explain why; quantitative methods size how many. Pair them.
 - Small and continuous beats rare and heavyweight. A few users every week outlearns one big study a year.
 - Your findings are only as representative as your participants, so recruit deliberately, including disabled and hard-to-reach users.
@@ -27,7 +27,7 @@ Be explicit about which question you are asking, because the methods differ. Gen
 
 ### Match the method to the question
 
-There is no all-purpose method, only fits. User interviews surface motivations, mental models, and history, and they are your workhorse for discovery. [Contextual inquiry](https://en.wikipedia.org/wiki/Contextual_inquiry), where you observe people doing real work in their own environment, reveals the workarounds and interruptions that people never mention in a conference room. Surveys measure attitudes and frequencies across a large population but cannot explain the reasons behind them, and they punish sloppy question design brutally. [Card sorting](https://en.wikipedia.org/wiki/Card_sorting) and tree testing derive and validate information architecture from users' mental models: card sorting asks people to group and label concepts, while tree testing checks whether they can find things in a proposed structure. Diary studies capture behaviour that unfolds over days or weeks, such as onboarding or habit formation, that no single session can see. A simple heuristic: use interviews and contextual inquiry to understand people, card sorting and tree testing to structure information, surveys and diary studies to see across time and scale, and usability testing to check a design.
+There is no all-purpose method, only fits. User interviews surface motivations, mental models, and history, and they are your workhorse for discovery. [Contextual inquiry](https://en.wikipedia.org/wiki/Contextual_inquiry), where you observe people doing real work in their own environment, reveals the workarounds and interruptions that people never mention in a conference room. Surveys measure attitudes and frequencies across a large population but cannot explain the reasons behind them, and they punish sloppy question design brutally. [Card sorting](https://en.wikipedia.org/wiki/Card_sorting) and tree testing derive and validate information architecture from users' mental models: card sorting asks people to group and label concepts, while tree testing checks whether they can find things in a proposed structure. Diary studies capture behavior that unfolds over days or weeks, such as onboarding or habit formation, that no single session can see. A simple heuristic: use interviews and contextual inquiry to understand people, card sorting and tree testing to structure information, surveys and diary studies to see across time and scale, and usability testing to check a design.
 
 ### Run usability tests early, often, and small
 
@@ -35,7 +35,7 @@ Usability testing is the single highest-leverage evaluative method, and you can 
 
 ### Write tasks and questions that do not lead the witness
 
-Your study is only as trustworthy as your protocol, and the fastest way to ruin it is to telegraph the answer you hope for. Give participants realistic goals, not instructions: say "you have just moved house and need to update your address" rather than "click the Edit Profile button and change your address." Ask about past behaviour instead of future intentions, because "would you use this?" reliably produces polite lies while "tell me about the last time you did this" produces facts. Avoid questions that assume their own conclusion, and stay alert to [confirmation bias](https://en.wikipedia.org/wiki/Confirmation_bias), the human tendency to notice and remember evidence that supports what you already believe. The researcher who wrote the design should not silently coach participants toward success, and the team watching should record what happened before debating what it means. When you separate the design and communication of tasks from the design of the product (chapter 5.4), you get cleaner signal.
+Your study is only as trustworthy as your protocol, and the fastest way to ruin it is to telegraph the answer you hope for. Give participants realistic goals, not instructions: say "you have just moved house and need to update your address" rather than "click the Edit Profile button and change your address." Ask about past behavior instead of future intentions, because "would you use this?" reliably produces polite lies while "tell me about the last time you did this" produces facts. Avoid questions that assume their own conclusion, and stay alert to [confirmation bias](https://en.wikipedia.org/wiki/Confirmation_bias), the human tendency to notice and remember evidence that supports what you already believe. The researcher who wrote the design should not silently coach participants toward success, and the team watching should record what happened before debating what it means. When you separate the design and communication of tasks from the design of the product (chapter 5.4), you get cleaner signal.
 
 ### Recruit participants who actually represent your users
 
@@ -43,7 +43,7 @@ Findings inherit the bias of your recruiting. If you only ever test with confide
 
 ### Synthesize findings into decisions, not just reports
 
-Raw observations are not insight. The work of synthesis is turning a pile of session notes into a small number of decisions the team can act on. Affinity mapping, clustering individual observations into themes (the practice behind the [affinity diagram](https://en.wikipedia.org/wiki/Affinity_diagram)), is the standard move for making patterns visible across sessions. For interview-heavy studies, a light [thematic analysis](https://en.wikipedia.org/wiki/Thematic_analysis) keeps you honest about which themes are actually supported by the data. Roll durable patterns up into the shared models from chapter 5.1, evidence-based personas and journey maps, so insight compounds instead of evaporating. The test of good synthesis is simple: did a decision change? A study that produces a beautiful deck and no altered roadmap item was theatre. End every study with a short, ranked list of findings and a recommended action for each.
+Raw observations are not insight. The work of synthesis is turning a pile of session notes into a small number of decisions the team can act on. Affinity mapping, clustering individual observations into themes (the practice behind the [affinity diagram](https://en.wikipedia.org/wiki/Affinity_diagram)), is the standard move for making patterns visible across sessions. For interview-heavy studies, a light [thematic analysis](https://en.wikipedia.org/wiki/Thematic_analysis) keeps you honest about which themes are actually supported by the data. Roll durable patterns up into the shared models from chapter 5.1, evidence-based personas and journey maps, so insight compounds instead of evaporating. The test of good synthesis is simple: did a decision change? A study that produces a beautiful deck and no altered roadmap item was theater. End every study with a short, ranked list of findings and a recommended action for each.
 
 ### Triangulate qualitative research with analytics and experimentation
 
@@ -58,10 +58,10 @@ As soon as more than a couple of teams do research, the bottleneck stops being m
 | Method | Best for | Pros | Cons |
 | --- | --- | --- | --- |
 | User interviews | Discovery, motivations | Deep why, flexible, cheap to start | Small N, prone to interviewer bias |
-| Contextual inquiry | Real-world behaviour | Reveals workarounds and context | Time-consuming, hard to schedule |
+| Contextual inquiry | Real-world behavior | Reveals workarounds and context | Time-consuming, hard to schedule |
 | Surveys | Attitudes at scale | Large N, quantifiable | Cannot explain why, easy to write badly |
 | Card sorting and tree testing | Information architecture | Grounds structure in mental models | Narrow scope, needs careful analysis |
-| Diary studies | Behaviour over time | Captures longitudinal patterns | High dropout, participant effort |
+| Diary studies | Behavior over time | Captures longitudinal patterns | High dropout, participant effort |
 | Moderated usability testing | Understanding a design | Probing, adaptive, rich | Slower, costlier, scheduler-heavy |
 | Unmoderated usability testing | Confirming at scale | Fast, cheap, geographically broad | No follow-up, shallow on complex tasks |
 
@@ -69,7 +69,7 @@ The central tension is depth versus scale, and the resolution is sequencing rath
 
 ## Questions to discuss with your team
 
-1. **When we make a product bet, what is the smallest piece of research that would change our mind, and are we willing to run it before we commit?** Teams love research in principle and skip it under deadline pressure, so the real question is whether evidence has any authority over the roadmap at all. Decide in advance what would count as disconfirming evidence, because a study you will ignore regardless of outcome is a waste of everyone's time and a form of theatre. This matters most for decisions that are expensive to reverse, where a week of discovery is trivial next to months of building the wrong thing. Bring a current decision and name, out loud, the finding that would make you change course. If no finding could change it, you are not doing research, you are collecting reassurance, and you should either commit honestly or open the decision back up.
+1. **When we make a product bet, what is the smallest piece of research that would change our mind, and are we willing to run it before we commit?** Teams love research in principle and skip it under deadline pressure, so the real question is whether evidence has any authority over the roadmap at all. Decide in advance what would count as disconfirming evidence, because a study you will ignore regardless of outcome is a waste of everyone's time and a form of theater. This matters most for decisions that are expensive to reverse, where a week of discovery is trivial next to months of building the wrong thing. Bring a current decision and name, out loud, the finding that would make you change course. If no finding could change it, you are not doing research, you are collecting reassurance, and you should either commit honestly or open the decision back up.
 
 2. **Do the people we test with actually look like the people who use the product, especially the ones who struggle most?** It is comfortable to recruit confident, connected, available volunteers, and that comfort produces a flattering and false read of how usable your product really is. The users who most need the software to work well, disabled users, people in crisis, people with low digital confidence, are usually the hardest to recruit, so they quietly fall out of the sample unless you fight for them. Pull the participant demographics from your last three studies and lay them next to your real user base or your public-service obligations. If they skew toward easy-to-reach users, your confidence is misplaced, and you should fix the recruiting pipeline, partner with community organizations, and adjust incentives before you trust another round of findings.
 
@@ -85,7 +85,7 @@ The central tension is depth versus scale, and the resolution is sequencing rath
 
 **Startup.** With a handful of people and no runway to waste, treat research as the cheapest insurance you can buy, not a phase. Have a founder run five moderated sessions on paper prototypes before writing much code, framing tasks as goals rather than instructions, and let what you watch kill or redirect the idea while it is still sketches. Skip the repository and the panel; the whole point is to learn fast enough to avoid building the wrong thing.
 
-**Small business.** You probably have no dedicated researcher and a tight budget, so lean on low-cost, unmoderated testing tools and lightweight interviews rather than a staffed research function. When you buy usability-testing software, favour tools that handle recruiting and consent for you, since building that machinery yourself is rarely worth it at your scale. Test the few flows that make or lose you a customer, and be disciplined about writing tasks that do not lead the witness, because a bad protocol wastes the little budget you have.
+**Small business.** You probably have no dedicated researcher and a tight budget, so lean on low-cost, unmoderated testing tools and lightweight interviews rather than a staffed research function. When you buy usability-testing software, favor tools that handle recruiting and consent for you, since building that machinery yourself is rarely worth it at your scale. Test the few flows that make or lose you a customer, and be disciplined about writing tasks that do not lead the witness, because a bad protocol wastes the little budget you have.
 
 **Enterprise.** With many squads shipping into shared products, the constraint is governance: a searchable insight repository, a managed participant panel with consent tracking, and a research cadence so studies are a habit rather than a scramble. Democratize research within guardrails of templates, training, and review so volume scales without scaling bad protocols, and make sure findings are tagged and auditable so two squads never pay twice to answer the same question. Treat participant data as regulated: retention, consent, and contact frequency all need policy.
 
@@ -97,7 +97,7 @@ The central tension is depth versus scale, and the resolution is sequencing rath
 
 **Enterprise.** A global logistics company was standardizing warehouse software across sites and set up a permanent research operations function to keep dozens of product squads honest. They built a tagged insight repository, a managed panel of warehouse staff who had consented to periodic sessions, and a fortnightly research cadence. When two squads independently proposed redesigning the same scanning workflow, a search of the repository surfaced a contextual inquiry from the previous quarter showing that gloves and cold-store conditions, not screen layout, drove most scan errors. That single reused finding redirected both squads toward larger tap targets and glove-friendly interactions, avoided duplicated discovery, and measurably cut mis-scans once shipped.
 
-**Government.** A national health service redesigning its appointment-booking service treated user research as mandatory under its digital service standard, not optional. Alongside moderated usability testing with a demographically broad sample, the team ran assisted-digital sessions with people who normally rely on a relative or a library assistant, and recruited disabled participants using screen readers and switch access (chapter 5.3) through partnerships with charities. Testing revealed that clinical jargon in section headings caused older and lower-confidence users to abandon before reaching a real barrier. Restructuring content around patients' plain-language goals, then confirming the gain with an unmoderated study at scale and a live analytics comparison (chapter 7.4), raised successful self-service bookings and reduced call-centre load, improving both cost to serve and equity of access.
+**Government.** A national health service redesigning its appointment-booking service treated user research as mandatory under its digital service standard, not optional. Alongside moderated usability testing with a demographically broad sample, the team ran assisted-digital sessions with people who normally rely on a relative or a library assistant, and recruited disabled participants using screen readers and switch access (chapter 5.3) through partnerships with charities. Testing revealed that clinical jargon in section headings caused older and lower-confidence users to abandon before reaching a real barrier. Restructuring content around patients' plain-language goals, then confirming the gain with an unmoderated study at scale and a live analytics comparison (chapter 7.4), raised successful self-service bookings and reduced call-center load, improving both cost to serve and equity of access.
 
 ## Business case: motivations, ROI, and TCO
 
@@ -109,7 +109,7 @@ To make the case, tie research to numbers executives already watch: completion a
 
 ## Anti-patterns and pitfalls
 
-- **Research theatre**: studies run to justify a decision already made, with findings quietly ignored when inconvenient.
+- **Research theater**: studies run to justify a decision already made, with findings quietly ignored when inconvenient.
 - **Leading the witness**: tasks and questions that telegraph the desired answer, producing flattering data that means nothing.
 - **Confirmation-biased synthesis**: hearing only the observations that fit the plan and discarding the rest.
 - **The five-users fallacy**: treating "about five users" as a universal law, ignoring that it assumes one segment and only finds severe issues, not success rates.
@@ -117,14 +117,14 @@ To make the case, tie research to numbers executives already watch: completion a
 - **Stated-preference trust**: believing "yes, I would use that" instead of watching what people actually do.
 - **Insight graveyards**: findings buried in one team's slides, so the same question gets researched over and over.
 - **Democratization without guardrails**: letting anyone run studies with no templates or review, scaling biased protocols and shaky conclusions.
-- **Qualitative-versus-quantitative tribalism**: picking a favourite data source and dismissing the other instead of triangulating.
+- **Qualitative-versus-quantitative tribalism**: picking a favorite data source and dismissing the other instead of triangulating.
 
 ## Maturity model
 
 - **Level 1, Initiate:** Research is ad hoc or absent, and decisions rest on opinion and seniority. Usability testing, if it happens, is a reactive one-off before launch with whoever is handy, and findings rarely change anything.
 - **Level 2, Develop:** Some teams run usability tests and occasional interviews, but recruiting is convenient, protocols are informal, and insights live in scattered decks. Practice varies widely from squad to squad, and research is a phase that gets cut under schedule pressure.
 - **Level 3, Standardize:** Generative and evaluative research are documented and run continuously across teams, feeding prioritization through a shared process. Recruiting targets real segments including disabled and hard-to-reach users, a searchable insight repository exists, synthesis produces ranked decisions, and research operations manage cadence, templates, and participants org-wide.
-- **Level 4, Manage:** The research programme is measured against baselines. Teams track coverage of user segments, task success and completion rates, time from insight to shipped change, and the downstream effect on support volume, training time, and error and rework rates, and they set thresholds that trigger action when a metric slips. Repository reuse and study quality are monitored, so leaders can see the return research produces rather than assume it.
+- **Level 4, Manage:** The research program is measured against baselines. Teams track coverage of user segments, task success and completion rates, time from insight to shipped change, and the downstream effect on support volume, training time, and error and rework rates, and they set thresholds that trigger action when a metric slips. Repository reuse and study quality are monitored, so leaders can see the return research produces rather than assume it.
 - **Level 5, Orchestrate:** Research is a continuous, triangulated loop with analytics and experimentation, closing from insight to shipped change to measured effect, and it is integrated with product strategy and risk planning across the organization. Democratized research runs safely within guardrails, findings compound and adapt as the product and its users shift, and research demonstrably shapes strategy, not just screens.
 
 ## Ideas for discussion
@@ -141,7 +141,7 @@ To make the case, tie research to numbers executives already watch: completion a
 - Research exists to reduce the risk of building the wrong thing, and it is cheapest before you build.
 - Separate generative research (find the right problem) from evaluative research (check the solution); pick the method from the question.
 - "About five users" finds most severe issues in one segment per round, but it does not measure success or cover distinct groups.
-- Write tasks as realistic goals, ask about past behaviour, and design against leading questions and confirmation bias.
+- Write tasks as realistic goals, ask about past behavior, and design against leading questions and confirmation bias.
 - Recruit participants who truly represent your users, including disabled and hard-to-reach people, or your findings are quietly false.
 - Synthesize into ranked decisions, not decks; the test is whether a decision actually changed.
 - Triangulate qualitative research with analytics and experimentation, and capture findings in a shared repository so learning compounds.

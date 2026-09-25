@@ -4,7 +4,7 @@
 
 [Documentation](https://en.wikipedia.org/wiki/Software_documentation) is the written knowledge that lets people use, operate, and change software without having to piece together understanding from the code alone. It comes in many genres: how to get started, how to accomplish a task, how a system is structured, how to respond to an incident, what an [API](https://en.wikipedia.org/wiki/API) accepts and returns. Each one serves a different reader with a different need. Good documentation is not optional. It is the difference between knowledge that scales across a large organization and knowledge that lives in just a few people's heads.
 
-For large teams, documentation is your best defence against key-person risk (the danger when critical knowledge sits with only one or a few people) and your fastest way to onboard newcomers. When hundreds of engineers depend on systems they didn't build, and people join, move, and leave all the time, the organization can only function if knowledge is written down and easy to find. Undocumented systems turn fragile: only their authors can safely change them, and when those authors leave, the organization loses the ability to maintain its own software. That's one of the most common and expensive failures at scale.
+For large teams, documentation is your best defense against key-person risk (the danger when critical knowledge sits with only one or a few people) and your fastest way to onboard newcomers. When hundreds of engineers depend on systems they didn't build, and people join, move, and leave all the time, the organization can only function if knowledge is written down and easy to find. Undocumented systems turn fragile: only their authors can safely change them, and when those authors leave, the organization loses the ability to maintain its own software. That's one of the most common and expensive failures at scale.
 
 Enterprise and government contexts raise the stakes further. Systems live a long time, so your documentation has to serve maintainers years, even decades, after the original team is gone. Regulatory and audit regimes often mandate specific documents as evidence of control: architecture records, [runbooks](https://en.wikipedia.org/wiki/Runbook) (step-by-step operational and incident-response procedures), and decision logs. Public-sector systems handed between vendors rely entirely on documentation to carry knowledge across contract boundaries. And yet documentation is famously prone to rot, so the real challenge is keeping it accurate as the software changes.
 
@@ -42,7 +42,7 @@ Capture significant architectural and design decisions as lightweight, dated rec
 
 ### Fight documentation rot deliberately
 
-Treat stale documentation as a defect. Update the docs as part of the same change that alters behaviour, and make that a review expectation. Assign ownership so every important document has someone responsible for it. Review high-value documentation for accuracy now and then, prune what's obsolete, and remove or clearly flag anything you no longer trust. The documentation that rots least is living documentation: generated or tested against the system itself.
+Treat stale documentation as a defect. Update the docs as part of the same change that alters behavior, and make that a review expectation. Assign ownership so every important document has someone responsible for it. Review high-value documentation for accuracy now and then, prune what's obsolete, and remove or clearly flag anything you no longer trust. The documentation that rots least is living documentation: generated or tested against the system itself.
 
 ### Invest in knowledge management and discoverability
 
@@ -55,10 +55,10 @@ Make documentation findable through good search, clear navigation, and a known h
 | Docs-as-code | Versioned, reviewable, close to code; low rot | Requires engineer discipline; less friendly to non-technical authors |
 | Wiki / knowledge base | Easy to edit; accessible to everyone | Drifts from code; fragments; rots silently |
 | Generated docs (API, changelog) | Always accurate; low maintenance | Limited to what the source expresses; needs tooling |
-| Hand-written explanation | Rich context and rationale machines can't produce | Labour-intensive; prone to going stale |
+| Hand-written explanation | Rich context and rationale machines can't produce | Labor-intensive; prone to going stale |
 | Diátaxis structure | Clear purpose per page; easier to navigate and maintain | Upfront structuring effort; requires author discipline |
 
-The central trade-off is effort versus accuracy and durability. The cheapest documentation to write, a quick wiki page, is also the most prone to rot and fragmentation. The most durable documentation, generated from the source or reviewed as code, costs more discipline up front but stays trustworthy. A good rule of thumb: generate what you can, keep the rest close to the code and reviewed like code, and save labour-intensive hand-written explanation for the rationale that only humans can provide.
+The central trade-off is effort versus accuracy and durability. The cheapest documentation to write, a quick wiki page, is also the most prone to rot and fragmentation. The most durable documentation, generated from the source or reviewed as code, costs more discipline up front but stays trustworthy. A good rule of thumb: generate what you can, keep the rest close to the code and reviewed like code, and save labor-intensive hand-written explanation for the rationale that only humans can provide.
 
 ## Questions to discuss with your team
 
@@ -78,7 +78,7 @@ The central trade-off is effort versus accuracy and durability. The cheapest doc
 
 **Startup.** With a handful of engineers and no runway to spare, document only what a 2 a.m. outage or a new hire would actually need: a real README per service, one tested runbook for the deploy-and-recover procedure everyone fears, and a few dated notes on the decisions you would otherwise forget. Generate API docs from the contract so you never hand-maintain them. Resist building a documentation platform; a versioned folder of markup beside the code is enough until you feel real pain.
 
-**Small business.** With no technical writer and a tight budget, lean on the documentation your tools already generate and on lightweight docs-as-code rather than a staffed programme. Frame the choice as buy versus build: prefer platforms that produce their own current reference and searchable knowledge base over a wiki you must tend by hand. Spend your scarce effort on the two or three documents whose absence would stop the business, and let a wrong or missing page be the trigger to fix ownership.
+**Small business.** With no technical writer and a tight budget, lean on the documentation your tools already generate and on lightweight docs-as-code rather than a staffed program. Frame the choice as buy versus build: prefer platforms that produce their own current reference and searchable knowledge base over a wiki you must tend by hand. Spend your scarce effort on the two or three documents whose absence would stop the business, and let a wrong or missing page be the trigger to fix ownership.
 
 **Enterprise.** Across many teams the problem is consistency and discoverability: a shared docs-as-code pipeline, a common structure such as Diátaxis, generated API references and changelogs, and decision records applied the same way everywhere so knowledge does not fragment across dozens of wikis. Assign ownership for every high-value document and measure accuracy, not just presence. Treat architecture records, runbooks, and decision logs as audit evidence, and standardize how they are produced so a control review finds a documented, defensible trail rather than a scramble.
 

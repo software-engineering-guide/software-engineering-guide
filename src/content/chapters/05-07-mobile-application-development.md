@@ -6,7 +6,7 @@
 
 Mobile is a distinct engineering environment, not a small version of the web or desktop. The device runs in a pocket, on battery, over connections that come and go. Screens are small. The operating system controls what your app may do. Two dominant platforms exist ([iOS](https://en.wikipedia.org/wiki/IOS) from Apple and [Android](https://en.wikipedia.org/wiki/Android_%28operating_system%29) from Google), each with its own languages, design rules, and store. You cannot simply ship an update whenever you like, because a store reviews it first, and users choose when to install it. This chapter builds on frontend engineering (chapter 5.6), UX foundations (chapter 5.1), and accessibility (chapter 5.3), and it leans on application security (chapter 4.2) and CI/CD and delivery (chapter 8.1).
 
-Enterprise and government relevance is high. Enterprises ship customer apps and internal apps for their own workforce, often managed through [mobile device management](https://en.wikipedia.org/wiki/Mobile_device_management) (MDM: central software that configures and secures company devices). Governments build citizen-facing apps for benefits, health, identity, and payments, and they must serve everyone, including people on old devices and slow connections, under accessibility laws. In both settings, mobile is a serious, long-lived commitment, so treat it with the same rigour you give any other production system.
+Enterprise and government relevance is high. Enterprises ship customer apps and internal apps for their own workforce, often managed through [mobile device management](https://en.wikipedia.org/wiki/Mobile_device_management) (MDM: central software that configures and secures company devices). Governments build citizen-facing apps for benefits, health, identity, and payments, and they must serve everyone, including people on old devices and slow connections, under accessibility laws. In both settings, mobile is a serious, long-lived commitment, so treat it with the same rigor you give any other production system.
 
 ## Key principles
 
@@ -35,7 +35,7 @@ Choose based on the required device features, the performance profile, the maint
 
 ### Follow the platform design guidelines
 
-Each platform has published, detailed conventions. Apple provides the [Human Interface Guidelines](https://en.wikipedia.org/wiki/Human_interface_guidelines), and Google provides [Material Design](https://en.wikipedia.org/wiki/Material_Design). These cover navigation, gestures, typography, spacing, and system behaviours. Following them makes your app feel familiar, which lowers the effort users spend learning it. Fighting them makes an app feel foreign and awkward. A cross-platform codebase still needs to honour per-platform conventions where they differ, rather than forcing one platform's look onto the other.
+Each platform has published, detailed conventions. Apple provides the [Human Interface Guidelines](https://en.wikipedia.org/wiki/Human_interface_guidelines), and Google provides [Material Design](https://en.wikipedia.org/wiki/Material_Design). These cover navigation, gestures, typography, spacing, and system behaviors. Following them makes your app feel familiar, which lowers the effort users spend learning it. Fighting them makes an app feel foreign and awkward. A cross-platform codebase still needs to honor per-platform conventions where they differ, rather than forcing one platform's look onto the other.
 
 ### Design for mobile constraints
 
@@ -59,7 +59,7 @@ Test on real devices, not just [emulators](https://en.wikipedia.org/wiki/Emulato
 
 ### Make accessibility a requirement
 
-Support each platform's accessibility features: screen readers ([VoiceOver](https://en.wikipedia.org/wiki/VoiceOver) on iOS, [TalkBack](https://en.wikipedia.org/wiki/Google_TalkBack) on Android), dynamic text sizing, sufficient colour contrast, and large touch targets. Label controls so assistive technology can describe them. Test with the actual assistive tools, not just automated checks. For government especially, accessibility is a legal mandate, and the details live in accessibility (chapter 5.3).
+Support each platform's accessibility features: screen readers ([VoiceOver](https://en.wikipedia.org/wiki/VoiceOver) on iOS, [TalkBack](https://en.wikipedia.org/wiki/Google_TalkBack) on Android), dynamic text sizing, sufficient color contrast, and large touch targets. Label controls so assistive technology can describe them. Test with the actual assistive tools, not just automated checks. For government especially, accessibility is a legal mandate, and the details live in accessibility (chapter 5.3).
 
 ## Trade-offs: pros and cons
 
@@ -78,7 +78,7 @@ The recurring trade-off is reach and speed of delivery versus depth and fidelity
 
 1. **How long do we support old clients in the field, and is our API versioned to keep them working?** Because users choose when to update, you always have many versions of the app installed at once, and a backend change that assumes everyone is current will break the long tail of older clients. Decide your backward-compatibility window, version your APIs so an old app keeps working, and keep a rarely used forced-update path for versions that are genuinely unsafe. This matters for government citizen apps and enterprise workforce apps alike, where people on old devices cannot or will not upgrade on your schedule. Bring your current version-distribution data and ask what breaks for the oldest client still in real use. If you do not know that distribution, instrument it before you ship your next breaking change.
 
-2. **What is our bar for sending a push notification, and who decides what is worth interrupting a user?** Push notifications reach people when the app is closed, which makes them powerful and easy to abuse, and users disable notifications (or delete the app) from products that overreach. Agree on what counts as genuine value, how users control frequency and channel, and how you honour platform consent rather than nagging for permission. Without a shared bar, every team with a metric to hit will reach for a push, and the whole channel degrades into noise. Bring the last month of notifications you sent and ask which the user would have thanked you for. If most were promotional, tighten the policy before the opt-out rate does it for you.
+2. **What is our bar for sending a push notification, and who decides what is worth interrupting a user?** Push notifications reach people when the app is closed, which makes them powerful and easy to abuse, and users disable notifications (or delete the app) from products that overreach. Agree on what counts as genuine value, how users control frequency and channel, and how you honor platform consent rather than nagging for permission. Without a shared bar, every team with a metric to hit will reach for a push, and the whole channel degrades into noise. Bring the last month of notifications you sent and ask which the user would have thanked you for. If most were promotional, tighten the policy before the opt-out rate does it for you.
 
 3. **Is our mobile delivery pipeline real, covering signing, a device farm, and beta distribution, or is release a stressful manual scramble?** Mobile adds hazards the web does not have: store review can delay or reject a release, signing keys and store credentials must be handled safely, and hardware and sensors differ enough that emulators hide real problems. Automating builds, tests, signing, and store submission through CI/CD, with beta distribution to testers and a cloud device farm covering the models your users actually carry, is what turns releases from heroics into routine. Decide who owns the pipeline and the signing keys, and how store review time is built into every release plan. Bring the story of your last release and count the manual steps. Each one is a place a stressful release can go wrong under deadline.
 
@@ -96,7 +96,7 @@ The recurring trade-off is reach and speed of delivery versus depth and fidelity
 
 **Enterprise.** At scale, the app is a long-lived commitment across many teams, so standardize the build approach, the secure-storage pattern, the CI/CD pipeline, and the API-versioning policy rather than letting each product reinvent them. Internal workforce apps usually flow through mobile device management for installation, configuration, remote wipe, and policy, while customer apps need a device farm covering real usage and audited accessibility and security. Govern signing keys, store credentials, and release timing centrally so a breaking backend change never strands the long tail of older clients.
 
-**Government.** Procurement rules, transparency, and public accountability shape every choice. You must serve everyone, including people on old devices and slow connections, so accessibility is a legal mandate verified with real assistive tools, and a wide device support range is close to non-negotiable. Favour approaches and contracts that avoid vendor lock-in, keep data portable, and let the public inspect what the app does with their data, and treat on-device personal data as an exposure you must justify and document under audit.
+**Government.** Procurement rules, transparency, and public accountability shape every choice. You must serve everyone, including people on old devices and slow connections, so accessibility is a legal mandate verified with real assistive tools, and a wide device support range is close to non-negotiable. Favor approaches and contracts that avoid vendor lock-in, keep data portable, and let the public inspect what the app does with their data, and treat on-device personal data as an exposure you must justify and document under audit.
 
 ## Examples
 
@@ -108,7 +108,7 @@ The recurring trade-off is reach and speed of delivery versus depth and fidelity
 
 ## Business case: motivations, ROI, and TCO
 
-Mobile is where many users meet your service, so the app affects adoption, satisfaction, and completion of the tasks that matter to your organization. A fast, reliable, well-designed app increases usage and reduces support load. For enterprises, an internal mobile app can make a mobile workforce measurably more productive and cut paperwork. For governments, a usable citizen app widens access and reduces call-centre and in-person demand.
+Mobile is where many users meet your service, so the app affects adoption, satisfaction, and completion of the tasks that matter to your organization. A fast, reliable, well-designed app increases usage and reduces support load. For enterprises, an internal mobile app can make a mobile workforce measurably more productive and cut paperwork. For governments, a usable citizen app widens access and reduces call-center and in-person demand.
 
 On total cost of ownership (TCO), the choice of approach is the biggest lever. Native means paying for two codebases and two skill sets over the app's whole life. Cross-platform trades some of that for a dependency you must keep current. Beyond code, budget for store fees and review cycles, a device testing lab or cloud farm, ongoing OS-version support as platforms release yearly, and the security work that mobile demands. The cost of underinvesting shows up as crashes on unsupported devices, security incidents from unprotected on-device data, rejected or delayed releases, and users who abandon a slow or awkward app.
 
@@ -147,7 +147,7 @@ To make the case to leadership, connect the app to concrete outcomes: task compl
 - When is a forced update justified, and how do you avoid blocking users unfairly?
 - How will you test on real devices at a scale that reflects your users?
 - What sensitive data lives on the device, and how is each piece protected?
-- How do you honour each platform's conventions from a shared codebase?
+- How do you honor each platform's conventions from a shared codebase?
 
 ## Key takeaways
 

@@ -57,7 +57,7 @@ Not all decisions deserve equal deliberation. Reversible "two-way door" decision
 | --- | --- | --- |
 | Build | Full control, fits exactly, can differentiate | Perpetual maintenance and staffing cost |
 | Buy | Fast, supported, someone else maintains it | Licensing cost, lock-in, imperfect fit |
-| Adopt (open source) | No licence fee, inspectable, community | Support and security burden falls on you |
+| Adopt (open source) | No license fee, inspectable, community | Support and security burden falls on you |
 
 The unifying trade-off is control versus speed, and central consistency versus local autonomy. Every governance choice sits on this spectrum. The recommended posture, paved roads plus reversibility-based delegation, deliberately buys most of the speed of autonomy while keeping the consistency that matters. It does this by making the aligned choice the easy one, and reserving heavyweight process for the rare irreversible decision.
 
@@ -83,13 +83,13 @@ The unifying trade-off is control versus speed, and central consistency versus l
 
 **Enterprise.** Your problem is balancing autonomy against alignment across many teams, so invest in a funded paved road and reserve a narrow, fast architecture review board for the genuinely cross-cutting and irreversible decisions. Standardize ADRs so reasoning becomes searchable institutional memory, and manage technical debt and sourcing choices as portfolios with standing budgets. Measure whether teams choose the road because it is easiest, and shrink any board that has decayed into a queue.
 
-**Government.** Documented, defensible decisions are not optional here: auditors and oversight bodies expect to see the reasoning, the options weighed, and the assumptions behind every consequential choice. Run build-versus-buy as a recorded total-cost-of-ownership analysis, honour procurement rules that constrain sole-source lock-in, and keep ADRs as the audit-ready evidence trail. Treat long time horizons seriously, because a data model or vendor commitment made today may bind the organization for a decade, so classify it as a one-way door and deliberate accordingly.
+**Government.** Documented, defensible decisions are not optional here: auditors and oversight bodies expect to see the reasoning, the options weighed, and the assumptions behind every consequential choice. Run build-versus-buy as a recorded total-cost-of-ownership analysis, honor procurement rules that constrain sole-source lock-in, and keep ADRs as the audit-ready evidence trail. Treat long time horizons seriously, because a data model or vendor commitment made today may bind the organization for a decade, so classify it as a one-way door and deliberate accordingly.
 
 ## Examples
 
 **Startup.** A four-person startup makes most decisions in minutes across a shared desk, and for reversible two-way-door choices that speed is a real advantage, so they resist any governance overhead. But when they pick a database and a data model that will be painful to change later (a one-way door), they pause to write a single-paragraph note: the options, the choice, and the assumptions behind it. A year later, hitting scaling limits, that one note saves them from relitigating the question from scratch. They govern almost nothing, and reserve their one lightweight habit for the few decisions that are genuinely costly to reverse.
 
-**Enterprise.** A large enterprise's platform teams were paralysed by an architecture review board that had to approve every technology choice, creating multi-week queues. The enterprise restructured governance around a paved road: a curated catalogue of approved, fully supported languages, data stores, and pipelines that teams could adopt instantly. ADRs recorded any decision to deviate, and a fast, advisory review handled only off-road choices. The board's scope shrank to standards-setting and the handful of truly cross-cutting decisions. Delivery accelerated sharply. Consistency actually improved, because the easy path was now the compliant one. And the ADR archive gave the organization a searchable record of why things were built as they were.
+**Enterprise.** A large enterprise's platform teams were paralyzed by an architecture review board that had to approve every technology choice, creating multi-week queues. The enterprise restructured governance around a paved road: a curated catalog of approved, fully supported languages, data stores, and pipelines that teams could adopt instantly. ADRs recorded any decision to deviate, and a fast, advisory review handled only off-road choices. The board's scope shrank to standards-setting and the handful of truly cross-cutting decisions. Delivery accelerated sharply. Consistency actually improved, because the easy path was now the compliant one. And the ADR archive gave the organization a searchable record of why things were built as they were.
 
 **Government.** A government department faced a major build-versus-buy decision for a case-management platform under strict procurement and audit rules. Rather than deciding by preference, it ran a documented total-cost-of-ownership analysis across three options: building custom, buying a commercial product, and adopting an open-source base. It weighed licensing, integration, long-term maintenance, staffing, and lock-in, and recorded the decision and its assumptions as an ADR. Years later, when a vendor's terms changed, the department revisited that ADR, found its original assumptions no longer held, and re-decided with full knowledge of the prior reasoning, avoiding a blind and costly migration. The recorded rationale was also exactly the defensible evidence auditors required.
 
@@ -108,7 +108,7 @@ Technical debt makes the TCO argument concrete. Unmanaged debt behaves exactly l
 - [Shadow IT](https://en.wikipedia.org/wiki/Shadow_IT): teams evading governance entirely because the sanctioned path is too painful.
 - Invisible technical debt: debt never inventoried, never paid down, quietly compounding.
 - Build-everything or buy-everything reflexes: sourcing by habit rather than TCO analysis.
-- Governance theatre: documents and boards that exist for appearance but do not shape decisions.
+- Governance theater: documents and boards that exist for appearance but do not shape decisions.
 
 ## Maturity model
 
@@ -132,7 +132,7 @@ Technical debt makes the TCO argument concrete. Unmanaged debt behaves exactly l
 - Record significant decisions and their rationale with ADRs; make reasoning durable.
 - Govern through paved roads and defaults, not case-by-case gatekeeping.
 - Match process weight to decision weight and reversibility; delegate two-way doors, deliberate on one-way doors.
-- Analyse build-versus-buy-versus-adopt on total cost of ownership, and record the assumptions.
+- Analyze build-versus-buy-versus-adopt on total cost of ownership, and record the assumptions.
 - Manage technical debt as an explicit portfolio with a standing paydown allocation.
 - Keep governance transparent and lightweight; aim scarce scrutiny where reversal is costly.
 

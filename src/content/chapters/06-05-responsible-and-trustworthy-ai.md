@@ -36,7 +36,7 @@ Adopt a structured governance approach rather than inventing one. The **NIST AI 
 
 ### Ensure human oversight, accountability, and appeal
 
-Keep a human meaningfully in control of consequential decisions, with genuine authority and the information needed to override the system, not a rubber stamp. Assign clear accountability: name an owner answerable for each system's behaviour. Give people affected by automated decisions a right to explanation and a workable process to appeal to a human who can change the outcome. Log decisions and the basis for them, so you can handle appeals and audits fairly and promptly.
+Keep a human meaningfully in control of consequential decisions, with genuine authority and the information needed to override the system, not a rubber stamp. Assign clear accountability: name an owner answerable for each system's behavior. Give people affected by automated decisions a right to explanation and a workable process to appeal to a human who can change the outcome. Log decisions and the basis for them, so you can handle appeals and audits fairly and promptly.
 
 ### Protect privacy, safety, and against misuse
 
@@ -54,10 +54,10 @@ Training and serving large models consume significant energy and water. Measure 
 | Performance vs interpretability | Complex, powerful models | Explainable, defensible models |
 | Automation vs oversight | Efficiency and scale | Human control and accountability |
 | Data utility vs privacy | Richer models from more data | Data minimization and protection |
-| Capability vs safety | Broad, open functionality | Constrained, guarded behaviour |
+| Capability vs safety | Broad, open functionality | Constrained, guarded behavior |
 | Speed vs governance | Fast deployment | Thorough review and documentation |
 
-There is rarely a free lunch. Improving fairness may cost some accuracy. Interpretability may cost some performance. Governance costs time. The responsible path is to make these trade-offs consciously, document them, and choose in favour of affected people and defensibility when the stakes are high. Framing governance as a brake on innovation is a false dichotomy. Unmanaged AI risk is itself a threat to sustained innovation.
+There is rarely a free lunch. Improving fairness may cost some accuracy. Interpretability may cost some performance. Governance costs time. The responsible path is to make these trade-offs consciously, document them, and choose in favor of affected people and defensibility when the stakes are high. Framing governance as a brake on innovation is a false dichotomy. Unmanaged AI risk is itself a threat to sustained innovation.
 
 ## Questions to discuss with your team
 
@@ -79,7 +79,7 @@ There is rarely a free lunch. Improving fairness may cost some accuracy. Interpr
 
 **Small business.** With no dedicated specialist, treat responsible AI as a buying question: prefer vendors who document fairness testing, expose model and data cards, and let you disclose to customers when AI is in use. Know what personal data your tools collect and whether you have a lawful basis to use it. Where a wrong automated answer could harm a customer, keep a person in the loop rather than trusting a tool you cannot inspect or explain.
 
-**Enterprise.** The task is governance at scale across many teams: map every system to the NIST AI Risk Management Framework, the EU AI Act, and ISO/IEC 42001, keep an inventory with risk levels and named owners, and require fairness, safety, and privacy testing before and after launch. Standardize model and data cards, red-teaming, and appeal processes so groups stop reinventing them. Budget the governance, oversight, and interpretability costs explicitly, and treat unmanaged AI risk as a threat to the licence to operate.
+**Enterprise.** The task is governance at scale across many teams: map every system to the NIST AI Risk Management Framework, the EU AI Act, and ISO/IEC 42001, keep an inventory with risk levels and named owners, and require fairness, safety, and privacy testing before and after launch. Standardize model and data cards, red-teaming, and appeal processes so groups stop reinventing them. Budget the governance, oversight, and interpretability costs explicitly, and treat unmanaged AI risk as a threat to the license to operate.
 
 **Government.** Procurement rules, transparency, and public accountability shape every choice. Publish a plain-language transparency notice, run an impact assessment before deployment, and keep meaningful human decision-making for any action affecting a citizen, with a workable appeals route. Demand that vendors disclose model limitations and grant data portability, avoid unlawful discrimination, name an accountable official for each system, and report the environmental footprint of major workloads.
 
@@ -89,13 +89,13 @@ There is rarely a free lunch. Improving fairness may cost some accuracy. Interpr
 
 **Enterprise.** A bank deploying a credit model established an AI governance board, mapped the model to a high-risk category, and required fairness testing across demographic groups before and after launch. It documented the model in a model card. It gave declined applicants a plain-language reason and an appeal to a human underwriter, and it red-teamed the system for manipulation. It chose a somewhat less accurate but more interpretable model, because it had to explain and defend every decision to regulators.
 
-**Government.** A public agency using AI to help allocate inspection resources aligned its programme to the NIST AI RMF and the relevant provisions of applicable AI law. It published a transparency notice describing how the system worked and its safeguards. It conducted an impact assessment before deployment, kept meaningful human decision-making for any action affecting a citizen, and provided an appeals process. Fairness was monitored continuously, the environmental cost of the workload was reported, and an accountable official was named as answerable for the system.
+**Government.** A public agency using AI to help allocate inspection resources aligned its program to the NIST AI RMF and the relevant provisions of applicable AI law. It published a transparency notice describing how the system worked and its safeguards. It conducted an impact assessment before deployment, kept meaningful human decision-making for any action affecting a citizen, and provided an appeals process. Fairness was monitored continuously, the environmental cost of the workload was reported, and an accountable official was named as answerable for the system.
 
 ## Business case: motivations, ROI, and TCO
 
 Responsible AI protects value as much as it creates it. The ROI is largely avoided cost: fewer discrimination claims, regulatory penalties, and reputational disasters; smoother audits; and greater user and public trust, which drives adoption. Trustworthy systems are also more robust, because the discipline that produces fairness and safety also produces better engineering.
 
-TCO includes governance staff, fairness and safety testing, documentation, red-teaming, oversight processes, and the performance sometimes traded away for interpretability or fairness. Weigh this against the cost of not investing: legal liability, forced shutdowns, lost public trust, and the far higher cost of retrofitting governance after a failure. In regulated contexts, responsible-AI investment is increasingly non-negotiable. Make the case to leadership by framing it as risk management and licence to operate: the precondition for deploying AI at scale at all.
+TCO includes governance staff, fairness and safety testing, documentation, red-teaming, oversight processes, and the performance sometimes traded away for interpretability or fairness. Weigh this against the cost of not investing: legal liability, forced shutdowns, lost public trust, and the far higher cost of retrofitting governance after a failure. In regulated contexts, responsible-AI investment is increasingly non-negotiable. Make the case to leadership by framing it as risk management and license to operate: the precondition for deploying AI at scale at all.
 
 ## Anti-patterns and pitfalls
 
@@ -112,7 +112,7 @@ TCO includes governance staff, fairness and safety testing, documentation, red-t
 1. **Initiate.** No fairness testing, explanations, or governance; responsibility is undefined; bias, misuse, and privacy issues surface only after harm, and there is no inventory of AI systems or their risks.
 2. **Develop.** Some bias testing, model cards, and red-teaming happen on individual systems, but practice is inconsistent across teams; oversight is ad hoc; frameworks like the NIST AI Risk Management Framework and the EU AI Act are known but only partially adopted.
 3. **Standardize.** Governance is documented and enforced org-wide: systems are mapped to recognized frameworks and ISO/IEC 42001, each has a risk level and a named owner, and fairness, safety, and privacy testing, model and data cards, appeals routes, and red-teaming for high-risk systems are required rather than optional.
-4. **Manage.** The programme is measured and controlled with data: subgroup fairness metrics, safety and jailbreak findings, appeal volumes and reversal rates, oversight-override rates, and workload footprint are tracked against baselines and thresholds; drift and disparate outcomes trigger defined action; go or no-go decisions rest on evidence rather than assurance.
+4. **Manage.** The program is measured and controlled with data: subgroup fairness metrics, safety and jailbreak findings, appeal volumes and reversal rates, oversight-override rates, and workload footprint are tracked against baselines and thresholds; drift and disparate outcomes trigger defined action; go or no-go decisions rest on evidence rather than assurance.
 5. **Orchestrate.** Responsible AI is continuously improved and integrated across the organization: monitoring of fairness, safety, and misuse runs in production, governance is built into delivery, environmental cost is a formal input to model choice, and the organization adapts its controls as law, risk, and capability shift, with responsibility owned by everyone rather than a single team.
 
 ## Ideas for discussion

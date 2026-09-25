@@ -2,9 +2,9 @@
 
 ## Overview and motivation
 
-Coding standards are the shared conventions that let many people write code as if one careful author wrote it. They cover naming, formatting, file layout, idioms, error handling, and the paradigms a team favours. On a small team, individual taste can carry the day. On a large team (hundreds or thousands of engineers, many contractors, high turnover), inconsistency becomes a tax you pay on every read, every review, and every onboarding. Standards turn countless small stylistic arguments into a one-time decision that a machine then enforces for you.
+Coding standards are the shared conventions that let many people write code as if one careful author wrote it. They cover naming, formatting, file layout, idioms, error handling, and the paradigms a team favors. On a small team, individual taste can carry the day. On a large team (hundreds or thousands of engineers, many contractors, high turnover), inconsistency becomes a tax you pay on every read, every review, and every onboarding. Standards turn countless small stylistic arguments into a one-time decision that a machine then enforces for you.
 
-For large organizations the stakes are concrete. Code is read far more often than it is written. In enterprise and government settings, a line of code may be read by auditors, security reviewers, and maintainers years after its author has left. Consistent style lowers the mental cost of that reading, shrinks the surface area for bugs, and makes automated analysis reliable across [linters](https://en.wikipedia.org/wiki/Lint_(software)) (tools that automatically flag likely bugs and style violations), security scanners, and [refactoring](https://en.wikipedia.org/wiki/Code_refactoring) tools. Where regulation applies, as in financial services, healthcare, defence, and public-sector systems, standards also form part of the evidence that a codebase is maintainable and controlled.
+For large organizations the stakes are concrete. Code is read far more often than it is written. In enterprise and government settings, a line of code may be read by auditors, security reviewers, and maintainers years after its author has left. Consistent style lowers the mental cost of that reading, shrinks the surface area for bugs, and makes automated analysis reliable across [linters](https://en.wikipedia.org/wiki/Lint_(software)) (tools that automatically flag likely bugs and style violations), security scanners, and [refactoring](https://en.wikipedia.org/wiki/Code_refactoring) tools. Where regulation applies, as in financial services, healthcare, defense, and public-sector systems, standards also form part of the evidence that a codebase is maintainable and controlled.
 
 The modern approach is to treat style as a solved, automated concern rather than a matter of ongoing human judgement. Formatters and linters run in the editor, in pre-commit hooks, and in [continuous integration](https://en.wikipedia.org/wiki/Continuous_integration) (CI), the automated build-and-test process that runs on every change. Machines enforce the style, so you can spend your review attention on design and correctness. The goal is not uniformity for its own sake. It is the removal of friction: you should be able to move between services and teams without relearning the basics.
 
@@ -46,7 +46,7 @@ In a codebase that spans several languages, aim for consistent concepts (error h
 
 ### Codify idioms and paradigms
 
-Go beyond formatting. Write down your preferred idioms, such as how to handle errors, how to structure modules, and when to use exceptions versus result types, along with the paradigms your teams favour. This is where real readability and maintainability live.
+Go beyond formatting. Write down your preferred idioms, such as how to handle errors, how to structure modules, and when to use exceptions versus result types, along with the paradigms your teams favor. This is where real readability and maintainability live.
 
 ## Trade-offs: pros and cons
 
@@ -82,7 +82,7 @@ Enforced defaults trade a little individual autonomy for large collective gains:
 
 **Enterprise.** At scale the job is governance across many teams: a central engineering-standards repository holding the shared formatter and linter configs per language, new services generated from templates that pull those configs, and CI gates that block non-compliant merges. Version the rule set like code and route changes through a periodic review so standards evolve deliberately rather than drifting. The payoff is engineers moving between teams into familiar code, and automated tooling that produces reliable signal because every repository is consistent.
 
-**Government.** Procurement and accountability shape the choice: mandate a specific style and security rule set as part of authority-to-operate requirements, and have the pipeline emit a report showing every merged change passed the agreed gates as audit evidence. Because a formatter is applied automatically, code from multiple vendors and contractors looks consistent, which protects the public maintenance job long after the contracts end. Favour recognized community baselines over bespoke rules so the standard is transparent and any future supplier can adopt it without proprietary lock-in.
+**Government.** Procurement and accountability shape the choice: mandate a specific style and security rule set as part of authority-to-operate requirements, and have the pipeline emit a report showing every merged change passed the agreed gates as audit evidence. Because a formatter is applied automatically, code from multiple vendors and contractors looks consistent, which protects the public maintenance job long after the contracts end. Favor recognized community baselines over bespoke rules so the standard is transparent and any future supplier can adopt it without proprietary lock-in.
 
 ## Examples
 

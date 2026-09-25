@@ -2,15 +2,15 @@
 
 ## Overview and motivation
 
-Compliance is the discipline of proving that your organization meets its legal, contractual, and ethical obligations, to auditors, regulators, customers, and citizens. Governance is the structure of policies, roles, and controls that makes compliance a repeatable property of the organization rather than a heroic annual scramble. For large enterprises, and especially for government, compliance is not optional overhead. It is frequently the licence to operate. Without the right certifications and authorizations, you cannot sell to regulated industries, cannot win government contracts, and cannot legally process certain kinds of data.
+Compliance is the discipline of proving that your organization meets its legal, contractual, and ethical obligations, to auditors, regulators, customers, and citizens. Governance is the structure of policies, roles, and controls that makes compliance a repeatable property of the organization rather than a heroic annual scramble. For large enterprises, and especially for government, compliance is not optional overhead. It is frequently the license to operate. Without the right certifications and authorizations, you cannot sell to regulated industries, cannot win government contracts, and cannot legally process certain kinds of data.
 
-The compliance landscape is vast and layered. Enterprises navigate data protection laws (GDPR, CCPA), sector rules (HIPAA for health, PCI-DSS for payment cards, SOX for financial reporting), and voluntary-but-expected certifications (ISO 27001, SOC 2). Government and its contractors face an additional universe: FedRAMP and FISMA authorizations, NIST 800-53 and 800-171 control catalogues, CMMC for the defence supply chain, impact-level classifications, accessibility mandates (Section 508, ADA, WCAG, EN 301 549), and records obligations including FOIA. Managing all of this by hand does not scale. The modern answer is continuous compliance, where controls are automated and evidence is generated as a byproduct of normal operations.
+The compliance landscape is vast and layered. Enterprises navigate data protection laws (GDPR, CCPA), sector rules (HIPAA for health, PCI-DSS for payment cards, SOX for financial reporting), and voluntary-but-expected certifications (ISO 27001, SOC 2). Government and its contractors face an additional universe: FedRAMP and FISMA authorizations, NIST 800-53 and 800-171 control catalogs, CMMC for the defense supply chain, impact-level classifications, accessibility mandates (Section 508, ADA, WCAG, EN 301 549), and records obligations including FOIA. Managing all of this by hand does not scale. The modern answer is continuous compliance, where controls are automated and evidence is generated as a byproduct of normal operations.
 
 This chapter covers the major frameworks, the government-specific regimes that carry heavy weight, accessibility as a legal mandate, and the shift from periodic audits to continuous, evidence-driven compliance and sound governance.
 
 ## Key principles
 
-- **Compliance is a byproduct of good engineering.** Well-run systems with strong controls produce evidence naturally; compliance-as-theatre does not.
+- **Compliance is a byproduct of good engineering.** Well-run systems with strong controls produce evidence naturally; compliance-as-theater does not.
 - **Map controls once, satisfy many frameworks.** A single control often addresses requirements across multiple standards; manage a unified control set.
 - **Continuous over periodic.** Automate evidence collection so compliance is always-on, not a scramble before an audit.
 - **Governance defines accountability.** Clear ownership of policies, controls, and risks makes compliance sustainable.
@@ -38,10 +38,10 @@ Maintain a single control library cross-mapped to these frameworks so that imple
 
 Government work imposes distinct, non-negotiable requirements.
 
-- **[FISMA](https://en.wikipedia.org/wiki/Federal_Information_Security_Management_Act_of_2002)** (the Federal Information Security Management Act) governs federal information security; **[NIST SP 800-53](https://en.wikipedia.org/wiki/NIST_Special_Publication_800-53)** provides the control catalogue for federal systems, selected by system categorization (low/moderate/high impact).
+- **[FISMA](https://en.wikipedia.org/wiki/Federal_Information_Security_Management_Act_of_2002)** (the Federal Information Security Management Act) governs federal information security; **[NIST SP 800-53](https://en.wikipedia.org/wiki/NIST_Special_Publication_800-53)** provides the control catalog for federal systems, selected by system categorization (low/moderate/high impact).
 - **[FedRAMP](https://en.wikipedia.org/wiki/FedRAMP)** (the Federal Risk and Authorization Management Program) standardizes the authorization of cloud services for federal use, with baselines tied to impact levels and an Authorization to Operate (ATO) as the goal.
 - **NIST SP 800-171** protects Controlled Unclassified Information (CUI) in non-federal systems, binding contractors.
-- **CMMC** (Cybersecurity Maturity Model Certification) verifies that defence-industrial-base contractors implement required controls, at tiered levels.
+- **CMMC** (Cybersecurity Maturity Model Certification) verifies that defense-industrial-base contractors implement required controls, at tiered levels.
 - **Impact Levels (IL)** classify data sensitivity (for example the Department of Defense (DoD) IL2 through IL6 tiers) and dictate the environment and controls required.
 
 Approach these with a documented **System Security Plan (SSP)**, a **Plan of Action and Milestones (POA&M)** for gaps, and continuous monitoring to maintain authorization rather than treating the ATO as a one-time event.
@@ -105,7 +105,7 @@ The overarching trade-off is cost and effort versus market access and risk reduc
 
 **Startup.** Chase only the certification that unblocks the deal in front of you, usually SOC 2, and reach for it with a compliance-automation tool rather than a hire. Write down the handful of controls you can genuinely uphold, wire evidence collection to your cloud and code from day one, and skip the frameworks no customer is asking for yet. A Type I report earned from real habits beats a binder of aspirational policies you will never follow.
 
-**Small business.** With no dedicated compliance specialist and a tight budget, lean on a governance, risk, and compliance platform or a fractional consultant instead of standing up a function. Prefer certifications your buyers actually require over a wall of logos, and treat records retention and accessibility as concrete checklists rather than a programme. Buy the crosswalk and the evidence automation rather than building them, because your scarce engineering time is better spent on the product.
+**Small business.** With no dedicated compliance specialist and a tight budget, lean on a governance, risk, and compliance platform or a fractional consultant instead of standing up a function. Prefer certifications your buyers actually require over a wall of logos, and treat records retention and accessibility as concrete checklists rather than a program. Buy the crosswalk and the evidence automation rather than building them, because your scarce engineering time is better spent on the product.
 
 **Enterprise.** The work is portfolio governance across many teams: one unified control library cross-mapped to SOC 2, ISO 27001, HIPAA, and PCI-DSS, with evidence collected automatically into a shared store. Name owners for every control and risk acceptance, enforce expiry on exceptions, and manage certifications as a portfolio so adding the next one is low-cost. Budget the GRC tooling and the audit calendar explicitly, and keep compliance a steady-state property rather than an annual fire drill.
 
@@ -113,11 +113,11 @@ The overarching trade-off is cost and effort versus market access and risk reduc
 
 ## Examples
 
-**Startup.** A seed-stage SaaS startup finds its first enterprise deal blocked on a SOC 2 report it does not have, so it starts small: it turns on a compliance-automation tool that watches its cloud and code, and it writes down the handful of controls it can genuinely uphold rather than aspirational policies it will ignore. By collecting evidence automatically from the start, including access reviews, backups, and change approvals, it reaches a Type I report in weeks instead of a panicked quarter of screenshots. Treating those controls as real habits rather than audit theatre means the certification reflects how the team actually works and unblocks the revenue they were chasing.
+**Startup.** A seed-stage SaaS startup finds its first enterprise deal blocked on a SOC 2 report it does not have, so it starts small: it turns on a compliance-automation tool that watches its cloud and code, and it writes down the handful of controls it can genuinely uphold rather than aspirational policies it will ignore. By collecting evidence automatically from the start, including access reviews, backups, and change approvals, it reaches a Type I report in weeks instead of a panicked quarter of screenshots. Treating those controls as real habits rather than audit theater means the certification reflects how the team actually works and unblocks the revenue they were chasing.
 
 **Enterprise.** A cloud software vendor builds a single control framework cross-mapped to SOC 2, ISO 27001, HIPAA, and PCI-DSS. Evidence (access reviews, vulnerability scans, change approvals, backup verification) is collected automatically into a GRC (governance, risk, and compliance) platform, so each annual audit draws from a live evidence store rather than a frantic month of screenshots. Because controls map across frameworks, adding ISO 27001 after SOC 2 required little incremental work, and the company can hand enterprise buyers a current attestation on demand, shortening sales cycles.
 
-**Government.** A contractor pursuing a federal cloud deployment categorizes its system as FISMA moderate, selects the corresponding NIST SP 800-53 controls, and works toward FedRAMP authorization with a System Security Plan and a POA&M tracking remaining gaps. Handling Controlled Unclassified Information, it also meets NIST SP 800-171 and the applicable CMMC level for its defence work. Every citizen-facing interface conforms to WCAG AA to satisfy Section 508, documented in a VPAT. Records follow statutory retention schedules and are searchable to meet FOIA response deadlines, with continuous monitoring maintaining the authorization over time.
+**Government.** A contractor pursuing a federal cloud deployment categorizes its system as FISMA moderate, selects the corresponding NIST SP 800-53 controls, and works toward FedRAMP authorization with a System Security Plan and a POA&M tracking remaining gaps. Handling Controlled Unclassified Information, it also meets NIST SP 800-171 and the applicable CMMC level for its defense work. Every citizen-facing interface conforms to WCAG AA to satisfy Section 508, documented in a VPAT. Records follow statutory retention schedules and are searchable to meet FOIA response deadlines, with continuous monitoring maintaining the authorization over time.
 
 ## Business case: motivations, ROI, and TCO
 
@@ -130,7 +130,7 @@ The efficiency lever is the unified control framework with continuous, automated
 - **Audit-driven scrambles.** Doing nothing until an audit looms, then assembling evidence in a panic and letting controls drift between audits.
 - **Point-in-time compliance.** Passing the audit, then abandoning the controls until next year.
 - **Framework silos.** Managing each certification separately, duplicating effort instead of mapping controls once.
-- **Compliance theatre.** Documents and screenshots that satisfy an auditor but reflect no real control.
+- **Compliance theater.** Documents and screenshots that satisfy an auditor but reflect no real control.
 - **Accessibility as an afterthought.** Bolting on accessibility late, producing poor and non-conformant results and legal exposure.
 - **Ignoring records obligations.** Failing retention and FOIA duties until a legal request exposes the gap.
 - **Treating ATO as one-and-done.** Getting authorized, then neglecting the continuous monitoring that keeps authorization valid.
@@ -144,7 +144,7 @@ The efficiency lever is the unified control framework with continuous, automated
 
 **Level 3: Standardize.** A single control library is documented and cross-maps the major standards, so implementing one control evidences several at once, and it is enforced org-wide rather than team by team. Accessibility is built into design and testing and conformance is documented in a VPAT. Records management and, for government, FOIA readiness are established, and authorizations are pursued with a System Security Plan and a POA&M.
 
-**Level 4: Manage.** The compliance programme is measured against baselines and targets, not just documented. The organization tracks control coverage, evidence freshness, time to collect evidence, open audit findings and their age, exception count and expiry adherence, mean time to remediate a gap, and accessibility conformance rates, then reviews them against prior-period baselines. Risk acceptances have owners, expiry dates, and metrics; drift is detected from the dashboard rather than discovered at audit; and go/no-go decisions on a new certification rest on measured readiness.
+**Level 4: Manage.** The compliance program is measured against baselines and targets, not just documented. The organization tracks control coverage, evidence freshness, time to collect evidence, open audit findings and their age, exception count and expiry adherence, mean time to remediate a gap, and accessibility conformance rates, then reviews them against prior-period baselines. Risk acceptances have owners, expiry dates, and metrics; drift is detected from the dashboard rather than discovered at audit; and go/no-go decisions on a new certification rest on measured readiness.
 
 **Level 5: Orchestrate.** Continuous compliance is the steady state, with automated always-on evidence and compliance-as-code guardrails that enforce and verify controls at deploy time. Adding a new certification is low-cost because the unified framework already covers most of it. Continuous monitoring sustains authorizations without lapse, compliance is integrated with business and risk planning, and the organization adapts controls proactively as regulations and threats shift, staying audit-ready at any moment.
 
@@ -154,12 +154,12 @@ The efficiency lever is the unified control framework with continuous, automated
 2. How do you build a unified control crosswalk without it becoming its own bureaucratic burden?
 3. What would it take to make your organization audit-ready at any moment rather than at audit time?
 4. How do you reconcile records-retention obligations with privacy erasure rights when they conflict?
-5. How do you keep compliance from degrading into theatre that satisfies auditors but reflects no real control?
+5. How do you keep compliance from degrading into theater that satisfies auditors but reflects no real control?
 6. For government work, how do you sustain continuous monitoring so authorizations never lapse?
 
 ## Key takeaways
 
-- Compliance is often the licence to operate: without it, whole markets are closed.
+- Compliance is often the license to operate: without it, whole markets are closed.
 - Build one unified control framework cross-mapped to many standards, and map controls once.
 - Government regimes (FISMA, FedRAMP, NIST 800-53/171, CMMC, impact levels) are rigorous and non-negotiable.
 - Accessibility (Section 508, ADA, WCAG, EN 301 549) is a legal mandate, not an optional nicety.

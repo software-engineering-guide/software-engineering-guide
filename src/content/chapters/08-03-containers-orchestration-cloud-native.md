@@ -11,7 +11,7 @@ Enterprise and government adopters gain portability, resilience, and a path away
 ## Key principles
 
 - Package applications as small, single-purpose, immutable container images.
-- Practise image hygiene: minimal base images, pinned versions, scanned for vulnerabilities, and signed.
+- Practice image hygiene: minimal base images, pinned versions, scanned for vulnerabilities, and signed.
 - Design applications to be stateless and horizontally scalable where possible, externalizing state.
 - Treat the orchestration platform's desired-state model as the source of truth and let it self-heal.
 - Enforce isolation and least privilege between tenants, workloads, and namespaces.
@@ -21,7 +21,7 @@ Enterprise and government adopters gain portability, resilience, and a path away
 
 ## Recommendations
 
-### Practise rigorous image hygiene
+### Practice rigorous image hygiene
 
 The container image is your fundamental unit of trust and deployment, so treat it that way. Start from minimal, trusted base images to shrink the attack surface. Pin dependency and base-image versions for reproducibility. Scan every image for known vulnerabilities in the build pipeline, and block the ones with critical findings. Sign images and verify signatures at deploy time, so only approved, unmodified images run. Keep a curated internal registry of hardened base images that teams build from. That spreads good security defaults automatically.
 
@@ -39,7 +39,7 @@ The twelve-factor methodology, with its explicit dependencies, configuration in 
 
 ### Plan multi-cloud, hybrid, and sovereign strategies pragmatically
 
-Portability is valuable, but pursue it with clear eyes. Standardize on portable abstractions such as containers, Kubernetes, and open APIs, so workloads can move if needed. But avoid the trap of refusing every managed service, which trades real productivity for hypothetical portability. For hybrid and sovereign requirements, design so the same workloads and pipelines can run in a chosen region, a private data centre, or a sovereign cloud that meets jurisdictional and data-residency rules. Make the sovereignty and residency boundaries explicit in architecture and policy.
+Portability is valuable, but pursue it with clear eyes. Standardize on portable abstractions such as containers, Kubernetes, and open APIs, so workloads can move if needed. But avoid the trap of refusing every managed service, which trades real productivity for hypothetical portability. For hybrid and sovereign requirements, design so the same workloads and pipelines can run in a chosen region, a private data center, or a sovereign cloud that meets jurisdictional and data-residency rules. Make the sovereignty and residency boundaries explicit in architecture and policy.
 
 ### Make cost visible with FinOps
 
@@ -60,9 +60,9 @@ The overarching trade-off is capability versus complexity. Kubernetes and cloud-
 
 ## Questions to discuss with your team
 
-1. **Do you sign images and verify signatures at deploy time, and does a critical vulnerability actually block the build?** The image is your unit of trust, so the supply chain around it deserves hard gates, not warnings. Decide whether only signed, verified images can run, whether scanning blocks critical findings or merely logs them, and who maintains the curated registry of hardened base images teams build from. For enterprise and government workloads this is frequently a compliance requirement, and it is also your best defence against a poisoned dependency reaching production. Bring the current state: what fraction of running images come from your hardened base, how many carry unpatched critical CVEs, and whether any unsigned image can currently be scheduled. If a critical finding does not stop a deploy, your scanner is decoration.
+1. **Do you sign images and verify signatures at deploy time, and does a critical vulnerability actually block the build?** The image is your unit of trust, so the supply chain around it deserves hard gates, not warnings. Decide whether only signed, verified images can run, whether scanning blocks critical findings or merely logs them, and who maintains the curated registry of hardened base images teams build from. For enterprise and government workloads this is frequently a compliance requirement, and it is also your best defense against a poisoned dependency reaching production. Bring the current state: what fraction of running images come from your hardened base, how many carry unpatched critical CVEs, and whether any unsigned image can currently be scheduled. If a critical finding does not stop a deploy, your scanner is decoration.
 
-2. **How do resource requests, limits, and quotas prevent one workload from starving its neighbours, without leaving expensive capacity idle?** On a shared cluster, a workload with no limits can crash or throttle everything around it, and quotas set too generously waste the utilization gains that justify the platform. Decide sensible defaults, who tunes them, and how you catch workloads with no requests set at all. At scale this is both a reliability control and a cost control, because right-sizing is where much of the FinOps saving lives. Bring data: current cluster utilization, how often workloads get evicted or throttled, and which namespaces have no quotas. The goal is dense, safe bin-packing, so treat missing limits as a defect the platform rejects.
+2. **How do resource requests, limits, and quotas prevent one workload from starving its neighbors, without leaving expensive capacity idle?** On a shared cluster, a workload with no limits can crash or throttle everything around it, and quotas set too generously waste the utilization gains that justify the platform. Decide sensible defaults, who tunes them, and how you catch workloads with no requests set at all. At scale this is both a reliability control and a cost control, because right-sizing is where much of the FinOps saving lives. Bring data: current cluster utilization, how often workloads get evicted or throttled, and which namespaces have no quotas. The goal is dense, safe bin-packing, so treat missing limits as a defect the platform rejects.
 
 3. **What state is allowed to live inside a container, and where does everything else go?** Cloud-native resilience depends on disposable instances the platform can reschedule at will, and that only holds if important state lives in managed data services rather than on the container's local disk. Decide the rule explicitly, because state stored in a container by accident becomes data loss on the next reschedule. For teams migrating older applications this is often the hardest part, since legacy services assume a stable local filesystem. Bring an inventory: which services write local state, which rely on sticky sessions or node affinity, and what it would take to externalize each. Until state is external, you have containers that look elastic but cannot actually be moved.
 
@@ -76,7 +76,7 @@ The overarching trade-off is capability versus complexity. Kubernetes and cloud-
 
 **Startup.** Reach for a managed container service rather than a self-hosted Kubernetes cluster: with a couple of services and no platform engineer, control planes are a distraction you cannot afford. Package small images from a minimal base, pin versions, add one vulnerability scan to the build, and push all state into a managed database so instances stay disposable. Skip namespaces, operators, and multi-cloud portability until you actually have the services and the people to justify them.
 
-**Small business.** With no dedicated platform specialist and a tight budget, lean hard on managed services and let the provider run the orchestration you would otherwise have to staff. Treat container basics as your security floor: minimal images, version pinning, and a scan in the pipeline give most of the protection for little effort. Favour buying a supported platform over building one, and keep enough portability, standard containers and open APIs, that you are not trapped if pricing or terms change.
+**Small business.** With no dedicated platform specialist and a tight budget, lean hard on managed services and let the provider run the orchestration you would otherwise have to staff. Treat container basics as your security floor: minimal images, version pinning, and a scan in the pipeline give most of the protection for little effort. Favor buying a supported platform over building one, and keep enough portability, standard containers and open APIs, that you are not trapped if pricing or terms change.
 
 **Enterprise.** The task is platform governance across many teams: a central platform team supplying hardened base images, signing and scanning gates, namespace tenancy with quotas, network policy, and RBAC, plus cost-allocation tags and a FinOps dashboard. Standardize the deployment contract so hundreds of services operate the same way, and manage security, multi-tenancy, and cost centrally while teams self-serve deployment. Fund the platform team properly, because an under-resourced platform becomes the bottleneck the whole organization waits on.
 
@@ -100,11 +100,11 @@ The TCO analysis must be honest about the operational burden. Adoption costs inc
 
 - **Fat, unscanned images.** Bloated images built from untrusted bases carry unnecessary vulnerabilities and slow everything down.
 - **Kubernetes for everything.** Adopting a complex orchestrator for a handful of simple services buys complexity with no payoff.
-- **Ignoring resource limits.** Without requests and limits, one workload can starve or crash its neighbours.
+- **Ignoring resource limits.** Without requests and limits, one workload can starve or crash its neighbors.
 - **Soft tenancy for hostile workloads.** Relying on namespaces alone to isolate distrusting tenants is a security incident waiting to happen.
 - **Stateful containers by accident.** Storing important state inside disposable containers leads to data loss on reschedule.
 - **Cost blindness.** Treating cloud spend as fixed overhead rather than an engineering output leads to runaway bills.
-- **Portability theatre.** Refusing all managed services to preserve portability that the organization will never actually use.
+- **Portability theater.** Refusing all managed services to preserve portability that the organization will never actually use.
 
 ## Maturity model
 

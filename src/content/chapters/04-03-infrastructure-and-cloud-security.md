@@ -25,7 +25,7 @@ This chapter covers how to secure that foundation: [identity and access manageme
 IAM is the most important part of cloud security, and the most frequently mismanaged.
 
 - Use **[role-based access control](https://en.wikipedia.org/wiki/Role-based_access_control) (RBAC)** to grant permissions by job function, and **[attribute-based access control](https://en.wikipedia.org/wiki/Attribute-based_access_control) (ABAC)** where finer, context-aware decisions are needed (based on tags, environment, data classification, or time).
-- Eliminate long-lived static credentials in favour of short-lived, automatically issued tokens and workload identity federation.
+- Eliminate long-lived static credentials in favor of short-lived, automatically issued tokens and workload identity federation.
 - Enforce [MFA](https://en.wikipedia.org/wiki/Multi-factor_authentication) (multi-factor authentication) for all human access and require strong authentication for privileged actions.
 - Apply least privilege rigorously: start from zero and add permissions deliberately. Regularly review and prune unused permissions; access tends to accumulate.
 - Separate duties so that no single identity can both make and approve sensitive changes.
@@ -84,7 +84,7 @@ The cloud changes far too fast for periodic manual audits to keep up.
 | Detective CSPM only | Flexible, non-blocking | Damage may occur before detection |
 | Micro-segmentation | Strong lateral-movement containment | Operational complexity, policy sprawl |
 
-The dominant trade-off is control versus operational burden. Tighter controls (customer-managed keys, strict micro-segmentation, ABAC) reduce risk, but they demand expertise and maintenance that small teams struggle to sustain. The right level depends on how sensitive the data is and what regulations apply. A pragmatic approach layers strong secure defaults for everyone, then reserves extra rigour for the highest-risk systems, and it favours automated guardrails that make the secure choice the default rather than a manual discipline.
+The dominant trade-off is control versus operational burden. Tighter controls (customer-managed keys, strict micro-segmentation, ABAC) reduce risk, but they demand expertise and maintenance that small teams struggle to sustain. The right level depends on how sensitive the data is and what regulations apply. A pragmatic approach layers strong secure defaults for everyone, then reserves extra rigor for the highest-risk systems, and it favors automated guardrails that make the secure choice the default rather than a manual discipline.
 
 ## Questions to discuss with your team
 
@@ -104,11 +104,11 @@ The dominant trade-off is control versus operational burden. Tighter controls (c
 
 **Startup.** Speed and survival win, so lean entirely on secure defaults that ship for free: encryption at rest on, storage private unless a human opens it, MFA on the root account, and the provider's built-in workload identity instead of pasted access keys. Do not stand up a CSPM platform or hand-roll micro-segmentation you cannot maintain; a single guardrail that blocks a database opened to the internet buys most of the protection for an afternoon of work. Keep everything in infrastructure-as-code from the start so hardening scales with you rather than becoming a later rewrite.
 
-**Small business.** With no dedicated security engineer and a tight budget, prefer managed services whose defaults are already hardened and whose key management is handled for you, rather than building your own KMS discipline. Treat cloud security as a configuration-hygiene question: know which buckets and databases exist, keep them private, require MFA, and turn on the provider's native posture checks that come at no extra cost. When you buy tools, favour ones that flag public exposure and unencrypted storage out of the box, because those two mistakes cause most avoidable breaches.
+**Small business.** With no dedicated security engineer and a tight budget, prefer managed services whose defaults are already hardened and whose key management is handled for you, rather than building your own KMS discipline. Treat cloud security as a configuration-hygiene question: know which buckets and databases exist, keep them private, require MFA, and turn on the provider's native posture checks that come at no extra cost. When you buy tools, favor ones that flag public exposure and unencrypted storage out of the box, because those two mistakes cause most avoidable breaches.
 
 **Enterprise.** The real problem is consistency across thousands of accounts and many teams, so the work is platform work: landing zones that provision every account hardened, guardrails enforced as policy-as-code, and CSPM scanning continuously for drift. Standardize the IAM model, the key-custody rules, and the segmentation baseline so groups stop reinventing weaker versions, and measure posture across the estate rather than trusting each team's word. Budget the ongoing engineering to keep policies current as providers add services and as the estate grows.
 
-**Government.** Procurement rules, data residency mandates, and authorization regimes shape every choice, so security controls double as audit evidence. Favour FIPS-validated key management with custody separated from data access, isolated regions that keep data inside national boundaries, and signed, scanned container images with strict admission control. Publish the safeguards you can, feed continuous posture management directly into ongoing authorization, and require vendors to disclose their configuration defaults and support the segmentation and key-custody controls your classification boundaries demand.
+**Government.** Procurement rules, data residency mandates, and authorization regimes shape every choice, so security controls double as audit evidence. Favor FIPS-validated key management with custody separated from data access, isolated regions that keep data inside national boundaries, and signed, scanned container images with strict admission control. Publish the safeguards you can, feed continuous posture management directly into ongoing authorization, and require vendors to disclose their configuration defaults and support the segmentation and key-custody controls your classification boundaries demand.
 
 ## Examples
 
@@ -116,7 +116,7 @@ The dominant trade-off is control versus operational burden. Tighter controls (c
 
 **Enterprise.** A media company running thousands of accounts across two cloud providers enforces a landing-zone pattern: every account is provisioned from a template with encryption-at-rest on by default, no public access on storage, mandatory tags, and a baseline of guardrail policies. CSPM continuously scans for drift, and workload identity federation has eliminated long-lived keys for CI systems. When a developer accidentally attempts to open a database to the internet, a preventive policy blocks the change and files a ticket automatically.
 
-**Government.** A defence-adjacent agency operates in an isolated cloud region with data residency enforced by policy so no data leaves national boundaries. The most sensitive keys live in FIPS-validated (Federal Information Processing Standards) HSMs, with key custody separated from data access to enforce separation of duties. Kubernetes clusters use strict network policies and admission controls; every container image is scanned and signed before it may run. Continuous posture management feeds directly into the agency's ongoing authorization evidence.
+**Government.** A defense-adjacent agency operates in an isolated cloud region with data residency enforced by policy so no data leaves national boundaries. The most sensitive keys live in FIPS-validated (Federal Information Processing Standards) HSMs, with key custody separated from data access to enforce separation of duties. Kubernetes clusters use strict network policies and admission controls; every container image is scanned and signed before it may run. Continuous posture management feeds directly into the agency's ongoing authorization evidence.
 
 ## Business case: motivations, ROI, and TCO
 

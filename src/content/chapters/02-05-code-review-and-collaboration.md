@@ -22,7 +22,7 @@ In enterprise and government contexts, review often carries a compliance dimensi
 
 ### Make pull requests small and well-described
 
-Keep each change focused on a single logical concern and small enough to review carefully. Large PRs get shallow reviews. Give a clear description of what changed, why, and how you verified it, so the reviewer has context. Split mechanical refactors and behaviour changes into separate PRs, so each one is easy to reason about. A good description is the author's single most important contribution to review quality.
+Keep each change focused on a single logical concern and small enough to review carefully. Large PRs get shallow reviews. Give a clear description of what changed, why, and how you verified it, so the reviewer has context. Split mechanical refactors and behavior changes into separate PRs, so each one is easy to reason about. A good description is the author's single most important contribution to review quality.
 
 ### Establish review standards and checklists
 
@@ -62,7 +62,7 @@ The core tension is thoroughness versus speed. Deeper review catches more, but i
 
 ## Questions to discuss with your team
 
-1. **What counts as too big for one pull request, and do you split mechanical refactors from behaviour changes?** This chapter states plainly that large PRs get shallow reviews and that the author owns reviewability, and it asks you to separate refactors from behaviour changes so each is easy to reason about. On a large team a giant PR guarantees a rubber stamp, which gives false assurance while letting real defects through. Bring the evidence: your distribution of PR sizes and how review depth drops as diffs grow. Agree a practical size norm and a habit of landing pure refactors separately from logic changes, so a reviewer can actually hold each change in their head. That single discipline lifts the quality of every review that follows.
+1. **What counts as too big for one pull request, and do you split mechanical refactors from behavior changes?** This chapter states plainly that large PRs get shallow reviews and that the author owns reviewability, and it asks you to separate refactors from behavior changes so each is easy to reason about. On a large team a giant PR guarantees a rubber stamp, which gives false assurance while letting real defects through. Bring the evidence: your distribution of PR sizes and how review depth drops as diffs grow. Agree a practical size norm and a habit of landing pure refactors separately from logic changes, so a reviewer can actually hold each change in their head. That single discipline lifts the quality of every review that follows.
 
 2. **How do you distinguish a blocking objection from an optional suggestion, and is that convention actually used?** The chapter asks you to separate blocking issues from preferences and be explicit about which is which, and it flags blocking on preference as a corrosive anti-pattern. Without a shared convention, a reviewer's style opinion reads as a required change, which breeds resentment and slows delivery across the whole team. Bring examples from recent reviews where a preference stalled a merge as the concrete signal. Adopt a lightweight marker, for example a prefix that tags non-blocking notes, so authors know instantly what must change versus what is a suggestion. That keeps review focused on correctness and design rather than taste.
 
@@ -82,7 +82,7 @@ The core tension is thoroughness versus speed. Deeper review catches more, but i
 
 **Enterprise.** The challenge is consistency across many teams: shared standards, code-ownership rules that route sensitive changes to the right approvers, and role-based approvals recorded as audit evidence. Automate the mechanical checks organization-wide so human review concentrates on design, and track review latency as a flow metric so mandatory multi-reviewer controls do not silently become bottlenecks. Match review depth to change risk with a documented policy, so trivial changes stay fast while high-risk ones get segregation of duties and deeper scrutiny.
 
-**Government.** Change control is often mandatory: every production change reviewed and approved by someone other than the author, with the record kept as audit evidence to satisfy segregation-of-duties requirements. Favour a transparent, traceable trail of who authored, who approved, and which checks passed, and invest in automation and small, frequent changes so the control does not freeze delivery. Where review tooling is procured, demand exportable audit logs and avoid lock-in, since the evidence must outlive any single vendor and stand up to public scrutiny.
+**Government.** Change control is often mandatory: every production change reviewed and approved by someone other than the author, with the record kept as audit evidence to satisfy segregation-of-duties requirements. Favor a transparent, traceable trail of who authored, who approved, and which checks passed, and invest in automation and small, frequent changes so the control does not freeze delivery. Where review tooling is procured, demand exportable audit logs and avoid lock-in, since the evidence must outlive any single vendor and stand up to public scrutiny.
 
 ## Examples
 

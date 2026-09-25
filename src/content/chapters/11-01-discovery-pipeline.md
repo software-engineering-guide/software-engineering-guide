@@ -6,7 +6,7 @@ The discovery pipeline is the flow of work that decides **what to build and why*
 
 For large teams, a weak discovery pipeline is the most expensive failure mode in software. A team with excellent delivery and poor discovery builds the wrong thing efficiently: it ships fast, hits its velocity targets, and still moves no business metric. The cost is invisible on engineering dashboards and enormous on the balance sheet. The discovery pipeline is how you make that cost visible: it forces goals to be explicit, measurable, and falsifiable before you commit large investments.
 
-Enterprise and government contexts raise the stakes. Enterprises coordinate dozens of teams against a shared strategy, so misaligned local goals compound into wasted portfolios. Government programmes commit multi-year public funding against legislated mandates, where "we built what the contract said" is no defence if the outcome (citizens served, wait times reduced, fraud prevented) never materializes. A disciplined discovery pipeline, expressed through objectives, measures, and explicit quality requirements, is how both keep their intent auditable.
+Enterprise and government contexts raise the stakes. Enterprises coordinate dozens of teams against a shared strategy, so misaligned local goals compound into wasted portfolios. Government programs commit multi-year public funding against legislated mandates, where "we built what the contract said" is no defense if the outcome (citizens served, wait times reduced, fraud prevented) never materializes. A disciplined discovery pipeline, expressed through objectives, measures, and explicit quality requirements, is how both keep their intent auditable.
 
 ## Key principles
 
@@ -24,7 +24,7 @@ Enterprise and government contexts raise the stakes. Enterprises coordinate doze
 
 Use **[Objectives and Key Results](https://en.wikipedia.org/wiki/OKR) (OKRs)** to connect strategy to team execution. An *Objective* is a qualitative, inspirational statement of a desired end state ("Make first-time onboarding effortless"). *Key Results* are the small number (typically 2–4) of measurable outcomes that prove the objective is being met ("Increase 7-day activation from 40% to 60%"; "Reduce onboarding support tickets by 30%"). Key results express **outcomes**, not tasks: "ship the new wizard" is a task masquerading as a result.
 
-Cascade OKRs by *alignment*, not dictation: leadership sets a small number of company objectives; teams propose key results and their own objectives that ladder up to them. Set them on a regular cadence (commonly quarterly with an annual frame), review them mid-cycle, and grade them honestly at the end. Keep them separate from performance reviews: OKRs graded for compensation quickly become sandbagged. See chapter 10.1 for how OKRs connect to portfolio and programme management.
+Cascade OKRs by *alignment*, not dictation: leadership sets a small number of company objectives; teams propose key results and their own objectives that ladder up to them. Set them on a regular cadence (commonly quarterly with an annual frame), review them mid-cycle, and grade them honestly at the end. Keep them separate from performance reviews: OKRs graded for compensation quickly become sandbagged. See chapter 10.1 for how OKRs connect to portfolio and program management.
 
 ### Monitor health with KPIs
 
@@ -53,7 +53,7 @@ Whether writing a key result, an acceptance criterion, or a quality target, appl
 Structure discovery as a repeatable pipeline, not a one-off phase:
 
 1. **Sense.** Gather signals: user research, support data, analytics, market and compliance inputs.
-2. **Frame.** Map opportunities (an *opportunity–solution tree* connects a desired outcome to the user needs and candidate solutions that could move it).
+2. **Frame.** Map opportunities (an *opportunity-solution tree* connects a desired outcome to the user needs and candidate solutions that could move it).
 3. **Hypothesize.** State assumptions as falsifiable claims: "We believe [change] will cause [outcome] for [segment], and we'll know if [measure] moves."
 4. **Experiment.** Validate the riskiest assumptions with the cheapest test: interviews, prototypes, fake-door tests (advertising a not-yet-built feature to measure real demand), [A/B experiments](https://en.wikipedia.org/wiki/A/B_testing) (randomized comparisons of two variants, chapter 7.4).
 5. **Decide.** Persevere, pivot, or drop, and feed the survivors into the delivery backlog with their SMART success criteria attached.
@@ -84,7 +84,7 @@ The central tension is **commitment vs. learning**. Enterprises, and especially 
 
 5. **Which of your KPIs would keep climbing even if the product were getting worse, and what guardrails protect the metrics you are actively trying to move?** Every metric you elevate to a target invites [Goodhart's Law](https://en.wikipedia.org/wiki/Goodhart%27s_law): once a measure becomes the goal, people optimize the measure rather than the thing it was meant to represent. Vanity metrics (raw page views, cumulative registered users) rise reliably and predict nothing, while a single key result chased without guardrails can be met by degrading something you never named. The tension is that leading indicators let you steer early but are noisy and gameable, whereas lagging indicators are trustworthy but confirm too late to act. Bring your metric inventory classified as leading or lagging and as target or guardrail, and stress-test each target by asking "how could a clever team hit this number while making the product worse." In regulated and public settings, publish the guardrails alongside the targets, because an oversight body that sees only the headline metric cannot tell genuine public value from a gamed number.
 
-6. **When delivery ships something, how does the real-world outcome actually re-enter discovery, or does the loop stay open?** Dual-track development only compounds if delivered outcomes flow back as evidence for the next round; when the loop stays open, teams ship, celebrate, and never learn whether the bet paid off, so the same untested assumptions recur. In a large organization the feedback path is where responsibility is most likely to fall through a gap: delivery owns the release, analytics owns the dashboard, and no one owns comparing the promised key result to the observed one. Bring your last ten shipped initiatives and ask, for each, whether anyone checked the outcome metric against the original SMART target and whether that check changed a subsequent decision. For enterprise and government programmes committing multi-year funding, name the cadence and the owner for retiring or re-scoping features that failed to move their metric, because a shipped feature nobody revisits becomes permanent cost with no accountable review.
+6. **When delivery ships something, how does the real-world outcome actually re-enter discovery, or does the loop stay open?** Dual-track development only compounds if delivered outcomes flow back as evidence for the next round; when the loop stays open, teams ship, celebrate, and never learn whether the bet paid off, so the same untested assumptions recur. In a large organization the feedback path is where responsibility is most likely to fall through a gap: delivery owns the release, analytics owns the dashboard, and no one owns comparing the promised key result to the observed one. Bring your last ten shipped initiatives and ask, for each, whether anyone checked the outcome metric against the original SMART target and whether that check changed a subsequent decision. For enterprise and government programs committing multi-year funding, name the cadence and the owner for retiring or re-scoping features that failed to move their metric, because a shipped feature nobody revisits becomes permanent cost with no accountable review.
 
 ## Sector lens
 
@@ -94,7 +94,7 @@ The central tension is **commitment vs. learning**. Enterprises, and especially 
 
 **Enterprise.** Scale turns discovery into a coordination problem across dozens of teams: without a shared OKR cadence and a common definition of "outcome," local goals drift and duplicate, and misaligned bets compound into wasted portfolios. Standardize how architecturally significant requirements are quantified and encode them as fitness functions so quality attributes are governed, not assumed. Manage discovery as a portfolio with explicit kill criteria and a loop that feeds delivered outcome metrics back to the next cycle, so leadership steers on impact rather than on a backlog of features.
 
-**Government.** Procurement and multi-year funding demand firm commitments, which pull hard toward output contracts, yet public value lives in outcomes: citizens served, wait times cut, burden reduced. Frame programmes around measurable public outcomes and non-negotiable quality attributes (WCAG accessibility, plain language, security), and make discovery evidence, including usability testing with assistive-technology users, part of the record oversight bodies can audit. Define success as taxpayer or citizen outcomes rather than delivered modules, so "we built what the contract said" can never substitute for a result that never materialized.
+**Government.** Procurement and multi-year funding demand firm commitments, which pull hard toward output contracts, yet public value lives in outcomes: citizens served, wait times cut, burden reduced. Frame programs around measurable public outcomes and non-negotiable quality attributes (WCAG accessibility, plain language, security), and make discovery evidence, including usability testing with assistive-technology users, part of the record oversight bodies can audit. Define success as taxpayer or citizen outcomes rather than delivered modules, so "we built what the contract said" can never substitute for a result that never materialized.
 
 ## Examples
 
@@ -102,11 +102,11 @@ The central tension is **commitment vs. learning**. Enterprises, and especially 
 
 **Enterprise.** A retail bank's payments group replaces a feature-count roadmap with three quarterly OKRs, one being "Make everyday payments feel instant" with key results for p95 transfer confirmation time, first-attempt success rate, and payment-related support contacts. System quality attributes are specified up front (99.99% availability, sub-second confirmation, PCI-DSS (Payment Card Industry Data Security Standard) scope minimized) and wired into delivery as fitness functions. Discovery runs weekly customer interviews and fake-door tests before committing engineering. Two candidate features are killed in discovery for failing to move the leading indicators (saving an estimated two quarters of build effort), while a smaller, unglamorous latency fix moves the key result most.
 
-**Government.** A national tax agency modernizing online filing sets a programme objective of "Reduce the burden of filing for ordinary taxpayers," with SMART key results: cut median time-to-file from 45 to 20 minutes, raise successful self-service completion from 60% to 85%, and meet WCAG 2.2 AA and plain-language standards as non-negotiable quality attributes. KPIs (uptime during filing season, call-centre volume) are monitored as guardrails. Discovery uses moderated usability testing with real taxpayers, including assistive-technology users, before each release. Because success is defined as taxpayer outcomes rather than delivered modules, the programme can show oversight bodies measurable public value, not just spend.
+**Government.** A national tax agency modernizing online filing sets a program objective of "Reduce the burden of filing for ordinary taxpayers," with SMART key results: cut median time-to-file from 45 to 20 minutes, raise successful self-service completion from 60% to 85%, and meet WCAG 2.2 AA and plain-language standards as non-negotiable quality attributes. KPIs (uptime during filing season, call-center volume) are monitored as guardrails. Discovery uses moderated usability testing with real taxpayers, including assistive-technology users, before each release. Because success is defined as taxpayer outcomes rather than delivered modules, the program can show oversight bodies measurable public value, not just spend.
 
 ## Business case: motivations, ROI, and TCO
 
-The return on a discovery pipeline is dominated by **avoided waste**. Industry experience, echoed in controlled-experiment programmes at large tech firms, repeatedly finds that a large share of built features, often cited around half or more, produce no measurable improvement or actively harm the target metric. Suppose even a quarter of a team's build capacity goes to ideas that discovery would have killed cheaply. The pipeline then pays for itself many times over: a week of user research and a fake-door test costs almost nothing against a quarter of engineering, plus the ongoing maintenance burden of an unused feature.
+The return on a discovery pipeline is dominated by **avoided waste**. Industry experience, echoed in controlled-experiment programs at large tech firms, repeatedly finds that a large share of built features, often cited around half or more, produce no measurable improvement or actively harm the target metric. Suppose even a quarter of a team's build capacity goes to ideas that discovery would have killed cheaply. The pipeline then pays for itself many times over: a week of user research and a fake-door test costs almost nothing against a quarter of engineering, plus the ongoing maintenance burden of an unused feature.
 
 The **[total cost of ownership](https://en.wikipedia.org/wiki/Total_cost_of_ownership)** (TCO) framing matters because unvalidated features are not free after launch. Every shipped feature carries perpetual costs: maintenance, testing, security surface, support, and cognitive load (chapter 10.4). Killing a bad idea in discovery avoids not just the build cost but the entire tail of ownership. Explicit quality attributes follow the same logic: specifying reliability and accessibility as SMART targets up front is far cheaper than retrofitting them after an outage, breach, or lawsuit.
 
@@ -116,7 +116,7 @@ To make the case to leadership, shift the conversation from "how much are we shi
 
 - **Roadmaps of features masquerading as strategy:** output lists with no stated outcome or measure.
 - **Key results that are tasks:** "launch X" instead of "improve Y by Z."
-- **OKR theatre:** goals written, filed, and never reviewed or graded.
+- **OKR theater:** goals written, filed, and never reviewed or graded.
 - **Sandbagged or heroic OKRs:** targets set to guarantee 100% (nothing learned) or fantasy stretch with no plan.
 - **Unspecified quality attributes:** reliability, security, and accessibility assumed rather than quantified, then discovered in production.
 - **Vanity metrics:** measures that always go up and predict nothing.
@@ -155,10 +155,10 @@ To make the case to leadership, shift the conversation from "how much are we shi
 
 - *Measure What Matters*, by John Doerr (on OKRs).
 - *Radical Focus*, by Christina Wodtke (on OKRs in practice).
-- *Continuous Discovery Habits*, by Teresa Torres (opportunity–solution trees, dual-track discovery).
+- *Continuous Discovery Habits*, by Teresa Torres (opportunity-solution trees, dual-track discovery).
 - *Inspired* and *Empowered*, by Marty Cagan (product discovery and outcome teams).
 - *Lean Analytics*, by Alistair Croll and Benjamin Yoskovitz (leading indicators, vanity metrics).
-- *The Lean Startup*, by Eric Ries (build–measure–learn, validated learning).
+- *The Lean Startup*, by Eric Ries (build-measure-learn, validated learning).
 - *Escaping the Build Trap*, by Melissa Perri (outcomes over outputs).
 - *Outcomes Over Output*, by Joshua Seiden.
 - *Software Architecture in Practice*, by Bass, Clements, Kazman (quality attributes).
