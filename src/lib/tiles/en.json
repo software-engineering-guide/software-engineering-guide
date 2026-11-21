@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Organise teams so work flows",
+  "text": "Shape teams and responsibilities so people can deliver without constant hand-offs.",
+  "link": "Read about team design"
+ },
+ {
+  "title": "Catch problems before users do",
+  "text": "Plan the right mix of tests so bugs surface early, when they are cheap to fix.",
+  "link": "Read about testing"
+ },
+ {
+  "title": "Build on a sound foundation",
+  "text": "Learn the core ideas of software architecture so your system can grow without turning into a tangle.",
+  "link": "Read about architecture"
+ },
+ {
+  "title": "Protect your users and their data",
+  "text": "Spot and prevent common weaknesses in your applications before attackers find them.",
+  "link": "Read about application security"
+ },
+ {
+  "title": "Get real help from AI tools",
+  "text": "See where AI coding assistants save time, and how to keep quality and control.",
+  "link": "Read about AI-assisted development"
+ },
+ {
+  "title": "Release often, with less worry",
+  "text": "Automate building, testing and deploying so every change reaches users reliably.",
+  "link": "Read about CI/CD"
+ }
+]

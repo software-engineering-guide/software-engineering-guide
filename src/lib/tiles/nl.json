@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Teams zo inrichten dat het werk stroomt",
+  "text": "Geef teams en verantwoordelijkheden vorm zodat mensen kunnen leveren zonder eindeloze overdrachten.",
+  "link": "Lees over teamontwerp"
+ },
+ {
+  "title": "Problemen vinden vóór je gebruikers",
+  "text": "Plan de juiste mix van tests, zodat fouten vroeg opduiken, wanneer ze nog goedkoop te herstellen zijn.",
+  "link": "Lees over testen"
+ },
+ {
+  "title": "Bouwen op een stevige basis",
+  "text": "Leer de kernideeën van softwarearchitectuur kennen, zodat je systeem kan groeien zonder een wirwar te worden.",
+  "link": "Lees over architectuur"
+ },
+ {
+  "title": "Je gebruikers en hun gegevens beschermen",
+  "text": "Herken en voorkom veelvoorkomende zwakke plekken in je applicaties voordat aanvallers ze vinden.",
+  "link": "Lees over applicatiebeveiliging"
+ },
+ {
+  "title": "Echt profijt van AI-hulpmiddelen",
+  "text": "Zie waar AI-codeerassistenten tijd besparen en hoe je kwaliteit en controle behoudt.",
+  "link": "Lees over AI-ondersteunde ontwikkeling"
+ },
+ {
+  "title": "Vaak opleveren, met minder zorgen",
+  "text": "Automatiseer bouwen, testen en uitrollen zodat elke wijziging betrouwbaar bij gebruikers aankomt.",
+  "link": "Lees over CI/CD"
+ }
+]

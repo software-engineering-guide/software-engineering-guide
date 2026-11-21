@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Ekipleri işin akacağı biçimde düzenleyin",
+  "text": "Ekipleri ve sorumlulukları, insanlar sürekli devir teslim olmadan iş çıkarabilsin diye şekillendirin.",
+  "link": "Ekip tasarımını okuyun"
+ },
+ {
+  "title": "Sorunları kullanıcılardan önce yakalayın",
+  "text": "Hatalar düzeltmesi ucuzken erken ortaya çıksın diye doğru test karışımını planlayın.",
+  "link": "Testi okuyun"
+ },
+ {
+  "title": "Sağlam bir temel üzerine kurun",
+  "text": "Sisteminiz karmaşık bir yumağa dönmeden büyüyebilsin diye yazılım mimarisinin temel fikirlerini öğrenin.",
+  "link": "Mimariyi okuyun"
+ },
+ {
+  "title": "Kullanıcılarınızı ve verilerini koruyun",
+  "text": "Uygulamalarınızdaki yaygın zayıflıkları saldırganlar bulmadan önce fark edip önleyin.",
+  "link": "Uygulama güvenliğini okuyun"
+ },
+ {
+  "title": "Yapay zekâ araçlarından gerçek fayda sağlayın",
+  "text": "Yapay zekâ kodlama yardımcılarının nerede zaman kazandırdığını, kalite ve denetimin nasıl korunacağını görün.",
+  "link": "Yapay zekâ destekli geliştirmeyi okuyun"
+ },
+ {
+  "title": "Sık yayımlayın, daha az endişeyle",
+  "text": "Derleme, test ve dağıtımı otomatikleştirin; her değişiklik kullanıcılara güvenilir biçimde ulaşsın.",
+  "link": "CI/CD'yi okuyun"
+ }
+]

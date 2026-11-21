@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Organizar equipos para que el trabajo fluya",
+  "text": "Define equipos y responsabilidades para entregar sin traspasos constantes.",
+  "link": "Leer sobre diseño de equipos"
+ },
+ {
+  "title": "Detectar problemas antes que los usuarios",
+  "text": "Planifica la mezcla adecuada de pruebas para que los errores salgan pronto, cuando es barato corregirlos.",
+  "link": "Leer sobre pruebas"
+ },
+ {
+  "title": "Construir sobre una base sólida",
+  "text": "Conoce las ideas clave de la arquitectura de software para que tu sistema crezca sin volverse un enredo.",
+  "link": "Leer sobre arquitectura"
+ },
+ {
+  "title": "Proteger a tus usuarios y sus datos",
+  "text": "Detecta y evita las debilidades comunes de tus aplicaciones antes de que los atacantes las encuentren.",
+  "link": "Leer sobre seguridad de aplicaciones"
+ },
+ {
+  "title": "Sacar provecho real de las herramientas de IA",
+  "text": "Descubre dónde los asistentes de código con IA ahorran tiempo y cómo mantener calidad y control.",
+  "link": "Leer sobre desarrollo asistido por IA"
+ },
+ {
+  "title": "Publicar a menudo y con menos preocupación",
+  "text": "Automatiza la compilación, las pruebas y el despliegue para que cada cambio llegue a los usuarios con fiabilidad.",
+  "link": "Leer sobre CI/CD"
+ }
+]

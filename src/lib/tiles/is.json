@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Skipuleggðu teymi svo vinnan flæði",
+  "text": "Mótaðu teymi og ábyrgð svo fólk geti skilað án sífelldra afhendinga.",
+  "link": "Lestu um hönnun teyma"
+ },
+ {
+  "title": "Finndu vandamál áður en notendur gera það",
+  "text": "Skipuleggðu rétta blöndu prófana svo villur komi snemma í ljós, þegar ódýrt er að laga þær.",
+  "link": "Lestu um prófanir"
+ },
+ {
+  "title": "Byggðu á traustum grunni",
+  "text": "Kynntu þér grunnhugmyndir hugbúnaðararkitektúrs svo kerfið geti vaxið án þess að verða flókið.",
+  "link": "Lestu um arkitektúr"
+ },
+ {
+  "title": "Verndaðu notendur og gögn þeirra",
+  "text": "Finndu og komdu í veg fyrir algenga veikleika í forritum áður en árásaraðilar finna þá.",
+  "link": "Lestu um forritaöryggi"
+ },
+ {
+  "title": "Fáðu raunverulega hjálp frá gervigreind",
+  "text": "Sjáðu hvar gervigreindaraðstoð við kóðun sparar tíma og hvernig gæði og stjórn haldast.",
+  "link": "Lestu um þróun með aðstoð gervigreindar"
+ },
+ {
+  "title": "Gefðu oft út, með minni áhyggjum",
+  "text": "Sjálfvirknivæddu smíði, prófanir og dreifingu svo hver breyting komist áreiðanlega til notenda.",
+  "link": "Lestu um CI/CD"
+ }
+]

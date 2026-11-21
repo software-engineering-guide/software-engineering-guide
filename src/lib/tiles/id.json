@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Atur tim agar pekerjaan mengalir",
+  "text": "Bentuk tim dan tanggung jawab agar orang dapat menyelesaikan pekerjaan tanpa serah terima terus-menerus.",
+  "link": "Baca tentang desain tim"
+ },
+ {
+  "title": "Temukan masalah sebelum pengguna",
+  "text": "Rencanakan campuran pengujian yang tepat agar bug muncul lebih awal, saat masih murah diperbaiki.",
+  "link": "Baca tentang pengujian"
+ },
+ {
+  "title": "Bangun di atas fondasi yang kokoh",
+  "text": "Pelajari gagasan inti arsitektur perangkat lunak agar sistem Anda tumbuh tanpa menjadi kusut.",
+  "link": "Baca tentang arsitektur"
+ },
+ {
+  "title": "Lindungi pengguna dan datanya",
+  "text": "Kenali dan cegah kelemahan umum pada aplikasi Anda sebelum penyerang menemukannya.",
+  "link": "Baca tentang keamanan aplikasi"
+ },
+ {
+  "title": "Dapatkan bantuan nyata dari alat AI",
+  "text": "Lihat di mana asisten pemrograman AI menghemat waktu dan bagaimana menjaga kualitas serta kendali.",
+  "link": "Baca tentang pengembangan berbantuan AI"
+ },
+ {
+  "title": "Rilis sering, dengan lebih tenang",
+  "text": "Otomatiskan build, pengujian, dan penerapan agar setiap perubahan sampai ke pengguna dengan andal.",
+  "link": "Baca tentang CI/CD"
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Organiser les équipes pour fluidifier le travail",
+  "text": "Structurez équipes et responsabilités pour livrer sans transferts incessants.",
+  "link": "Lire sur la conception d'équipe"
+ },
+ {
+  "title": "Repérer les problèmes avant les utilisateurs",
+  "text": "Prévoyez le bon dosage de tests pour que les bogues apparaissent tôt, quand ils coûtent peu à corriger.",
+  "link": "Lire sur les tests"
+ },
+ {
+  "title": "Bâtir sur des bases solides",
+  "text": "Découvrez les idées clés de l'architecture logicielle pour que votre système grandisse sans devenir un écheveau.",
+  "link": "Lire sur l'architecture"
+ },
+ {
+  "title": "Protéger vos utilisateurs et leurs données",
+  "text": "Repérez et prévenez les failles courantes de vos applications avant que des attaquants ne les trouvent.",
+  "link": "Lire sur la sécurité applicative"
+ },
+ {
+  "title": "Tirer un vrai profit des outils d'IA",
+  "text": "Voyez où les assistants de code IA font gagner du temps, et comment garder qualité et maîtrise.",
+  "link": "Lire sur le développement assisté par IA"
+ },
+ {
+  "title": "Livrer souvent, avec moins d'inquiétude",
+  "text": "Automatisez la construction, les tests et le déploiement pour que chaque changement parvienne aux utilisateurs de façon fiable.",
+  "link": "Lire sur le CI/CD"
+ }
+]

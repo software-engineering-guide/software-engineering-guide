@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Tổ chức nhóm để công việc trôi chảy",
+  "text": "Định hình nhóm và trách nhiệm để mọi người bàn giao kết quả mà không phải chuyển giao liên miên.",
+  "link": "Đọc về thiết kế nhóm"
+ },
+ {
+  "title": "Bắt lỗi trước khi người dùng thấy",
+  "text": "Lên kế hoạch kết hợp các loại kiểm thử hợp lý để lỗi lộ ra sớm, khi sửa còn rẻ.",
+  "link": "Đọc về kiểm thử"
+ },
+ {
+  "title": "Xây trên nền tảng vững chắc",
+  "text": "Nắm các ý tưởng cốt lõi của kiến trúc phần mềm để hệ thống lớn lên mà không rối tung.",
+  "link": "Đọc về kiến trúc"
+ },
+ {
+  "title": "Bảo vệ người dùng và dữ liệu của họ",
+  "text": "Phát hiện và ngăn các điểm yếu phổ biến trong ứng dụng trước khi kẻ tấn công tìm ra.",
+  "link": "Đọc về bảo mật ứng dụng"
+ },
+ {
+  "title": "Nhận trợ giúp thực sự từ công cụ AI",
+  "text": "Xem trợ lý lập trình AI tiết kiệm thời gian ở đâu và làm sao giữ chất lượng và quyền kiểm soát.",
+  "link": "Đọc về phát triển có AI hỗ trợ"
+ },
+ {
+  "title": "Phát hành thường xuyên, bớt lo lắng",
+  "text": "Tự động hóa xây dựng, kiểm thử và triển khai để mọi thay đổi đến tay người dùng một cách đáng tin cậy.",
+  "link": "Đọc về CI/CD"
+ }
+]
