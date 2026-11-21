@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Organizar equipas para o trabalho fluir",
+  "text": "Defina equipas e responsabilidades para entregar sem passagens de testemunho constantes.",
+  "link": "Ler sobre desenho de equipas"
+ },
+ {
+  "title": "Apanhar problemas antes dos utilizadores",
+  "text": "Planeie a mistura certa de testes para que os erros apareçam cedo, quando é barato corrigi-los.",
+  "link": "Ler sobre testes"
+ },
+ {
+  "title": "Construir sobre bases sólidas",
+  "text": "Conheça as ideias centrais da arquitetura de software para o seu sistema crescer sem se tornar um emaranhado.",
+  "link": "Ler sobre arquitetura"
+ },
+ {
+  "title": "Proteger os utilizadores e os seus dados",
+  "text": "Identifique e previna fragilidades comuns nas suas aplicações antes de os atacantes as encontrarem.",
+  "link": "Ler sobre segurança de aplicações"
+ },
+ {
+  "title": "Tirar proveito real das ferramentas de IA",
+  "text": "Veja onde os assistentes de código com IA poupam tempo e como manter a qualidade e o controlo.",
+  "link": "Ler sobre desenvolvimento assistido por IA"
+ },
+ {
+  "title": "Publicar com frequência e menos preocupação",
+  "text": "Automatize a compilação, os testes e a implantação para que cada alteração chegue aos utilizadores de forma fiável.",
+  "link": "Ler sobre CI/CD"
+ }
+]

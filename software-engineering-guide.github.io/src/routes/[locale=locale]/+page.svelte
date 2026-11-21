@@ -1,12 +1,20 @@
 <script>
   import manifest from '#lib/manifest.json';
   import { HERO, ENDONYMS } from '#lib/hero.js';
+  import { TILE_TOPICS, tilesFor } from '#lib/tiles.js';
 
   let { data } = $props();
   let localeManifest = $derived(manifest.locales[data.locale]);
   let hero = $derived(HERO[data.locale] ?? HERO['en-001']);
   let isEnglish = $derived(data.lang.startsWith('en'));
   let firstChapter = $derived(localeManifest.chapters[0]?.slug);
+  let tiles = $derived(tilesFor(data.locale));
+  let tileHrefs = $derived(
+    TILE_TOPICS.map((decimal) => {
+      const chapter = localeManifest.chapters.find((c) => c.decimal === decimal);
+      return chapter ? `${data.topicsBase}/${chapter.slug}/` : `${data.base}/contents/`;
+    })
+  );
   const translations = Object.keys(manifest.locales).filter((code) => code.endsWith('-001') && code in ENDONYMS);
 </script>
 
@@ -18,7 +26,6 @@
   <data.content />
 {:else}
   <section class="hero">
-    <p class="hero-eyebrow">{hero.tagline}</p>
     <h1>{hero.headline}</h1>
     <p class="hero-tagline">{hero.intro}</p>
     <div class="button-row">
@@ -36,6 +43,18 @@
           aria-current={code === data.locale ? 'page' : undefined}>{ENDONYMS[code]}</a
         >{/each}
     </p>
+  </section>
+
+  <section class="section">
+    <ul class="page-tiles">
+      {#each tiles as tile, i (i)}
+        <li class="page-tile">
+          <h2>{tile.title}</h2>
+          <p>{tile.text}</p>
+          <p class="page-tile-link"><a href={tileHrefs[i]}>{tile.link}</a></p>
+        </li>
+      {/each}
+    </ul>
   </section>
 
   <section class="section">

@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Teams so organisieren, dass Arbeit fließt",
+  "text": "Gestalten Sie Teams und Verantwortlichkeiten so, dass Menschen ohne ständige Übergaben liefern können.",
+  "link": "Mehr zum Teamdesign"
+ },
+ {
+  "title": "Probleme finden, bevor es Nutzer tun",
+  "text": "Planen Sie die richtige Mischung aus Tests, damit Fehler früh auffallen, wenn ihre Behebung noch günstig ist.",
+  "link": "Mehr zum Testen"
+ },
+ {
+  "title": "Auf einem soliden Fundament bauen",
+  "text": "Lernen Sie die Kerngedanken der Softwarearchitektur kennen, damit Ihr System wachsen kann, ohne zu verwuchern.",
+  "link": "Mehr zur Architektur"
+ },
+ {
+  "title": "Nutzer und ihre Daten schützen",
+  "text": "Erkennen und verhindern Sie typische Schwachstellen in Ihren Anwendungen, bevor Angreifer sie finden.",
+  "link": "Mehr zur Anwendungssicherheit"
+ },
+ {
+  "title": "Echten Nutzen aus KI-Werkzeugen ziehen",
+  "text": "Sehen Sie, wo KI-Programmierassistenten Zeit sparen und wie Qualität und Kontrolle erhalten bleiben.",
+  "link": "Mehr zur KI-gestützten Entwicklung"
+ },
+ {
+  "title": "Oft und sorgenfrei veröffentlichen",
+  "text": "Automatisieren Sie Build, Test und Auslieferung, damit jede Änderung zuverlässig bei den Nutzern ankommt.",
+  "link": "Mehr zu CI/CD"
+ }
+]

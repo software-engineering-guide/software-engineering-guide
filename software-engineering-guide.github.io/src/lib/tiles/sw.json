@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Panga timu ili kazi itiririke",
+  "text": "Unda timu na majukumu ili watu watoe kazi bila kukabidhiana kila mara.",
+  "link": "Soma kuhusu usanifu wa timu"
+ },
+ {
+  "title": "Gundua matatizo kabla ya watumiaji",
+  "text": "Panga mchanganyiko sahihi wa majaribio ili hitilafu zionekane mapema, zikiwa nafuu kurekebisha.",
+  "link": "Soma kuhusu majaribio"
+ },
+ {
+  "title": "Jenga juu ya msingi imara",
+  "text": "Jifunze mawazo makuu ya usanifu wa programu ili mfumo wako ukue bila kugeuka kuwa msukosuko.",
+  "link": "Soma kuhusu usanifu"
+ },
+ {
+  "title": "Linda watumiaji na data yao",
+  "text": "Tambua na zuia udhaifu wa kawaida katika programu zako kabla washambuliaji hawajauona.",
+  "link": "Soma kuhusu usalama wa programu tumizi"
+ },
+ {
+  "title": "Pata msaada halisi kutoka kwa zana za AI",
+  "text": "Angalia wasaidizi wa uandishi wa msimbo wa AI wanapookoa muda na jinsi ya kudumisha ubora na udhibiti.",
+  "link": "Soma kuhusu uundaji unaosaidiwa na AI"
+ },
+ {
+  "title": "Toa mara kwa mara, kwa wasiwasi mdogo",
+  "text": "Otomatisha ujenzi, majaribio na usambazaji ili kila badiliko lifike kwa watumiaji kwa uhakika.",
+  "link": "Soma kuhusu CI/CD"
+ }
+]

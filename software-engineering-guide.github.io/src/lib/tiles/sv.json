@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Organisera team så att arbetet flyter",
+  "text": "Forma team och ansvar så att människor kan leverera utan ständiga överlämningar.",
+  "link": "Läs om teamdesign"
+ },
+ {
+  "title": "Hitta problem före användarna",
+  "text": "Planera rätt blandning av tester så att buggar upptäcks tidigt, när de är billiga att rätta.",
+  "link": "Läs om testning"
+ },
+ {
+  "title": "Bygg på en stabil grund",
+  "text": "Lär dig mjukvaruarkitekturens kärnidéer så att ditt system kan växa utan att bli en härva.",
+  "link": "Läs om arkitektur"
+ },
+ {
+  "title": "Skydda användare och deras data",
+  "text": "Upptäck och förhindra vanliga svagheter i dina applikationer innan angripare hittar dem.",
+  "link": "Läs om applikationssäkerhet"
+ },
+ {
+  "title": "Få verklig hjälp av AI-verktyg",
+  "text": "Se var AI-kodassistenter sparar tid och hur du behåller kvalitet och kontroll.",
+  "link": "Läs om AI-stödd utveckling"
+ },
+ {
+  "title": "Släpp ofta, med mindre oro",
+  "text": "Automatisera bygge, test och driftsättning så att varje ändring når användarna pålitligt.",
+  "link": "Läs om CI/CD"
+ }
+]

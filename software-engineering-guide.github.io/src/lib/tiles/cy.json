@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Trefnu timau fel y llifa gwaith",
+  "text": "Llunio timau a chyfrifoldebau fel y gall pobl gyflawni heb drosglwyddo diddiwedd.",
+  "link": "Darllen am ddylunio timau"
+ },
+ {
+  "title": "Dal problemau cyn y defnyddwyr",
+  "text": "Cynlluniwch y cymysgedd cywir o brofion fel y daw chwilod i'r golwg yn gynnar, pan fo'n rhad eu trwsio.",
+  "link": "Darllen am brofi"
+ },
+ {
+  "title": "Adeiladu ar sylfaen gadarn",
+  "text": "Dysgwch syniadau craidd pensaernïaeth meddalwedd fel y gall eich system dyfu heb droi'n llanast.",
+  "link": "Darllen am bensaernïaeth"
+ },
+ {
+  "title": "Diogelu eich defnyddwyr a'u data",
+  "text": "Canfod ac atal gwendidau cyffredin yn eich ceisiadau cyn i ymosodwyr eu darganfod.",
+  "link": "Darllen am ddiogelwch ceisiadau"
+ },
+ {
+  "title": "Cael cymorth go iawn gan offer AI",
+  "text": "Gweld ble mae cynorthwywyr codio AI yn arbed amser, a sut i gadw ansawdd a rheolaeth.",
+  "link": "Darllen am ddatblygu â chymorth AI"
+ },
+ {
+  "title": "Rhyddhau'n aml, gyda llai o bryder",
+  "text": "Awtomeiddio adeiladu, profi a defnyddio fel bod pob newid yn cyrraedd defnyddwyr yn ddibynadwy.",
+  "link": "Darllen am CI/CD"
+ }
+]

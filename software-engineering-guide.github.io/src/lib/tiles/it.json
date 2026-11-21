@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Organizzare i team perché il lavoro scorra",
+  "text": "Struttura team e responsabilità per consegnare senza passaggi di consegne continui.",
+  "link": "Leggi sulla progettazione dei team"
+ },
+ {
+  "title": "Scoprire i problemi prima degli utenti",
+  "text": "Pianifica il giusto mix di test così i bug emergono presto, quando correggerli costa poco.",
+  "link": "Leggi sui test"
+ },
+ {
+  "title": "Costruire su basi solide",
+  "text": "Scopri le idee chiave dell'architettura software perché il sistema cresca senza ingarbugliarsi.",
+  "link": "Leggi sull'architettura"
+ },
+ {
+  "title": "Proteggere utenti e dati",
+  "text": "Individua e previeni le debolezze più comuni nelle tue applicazioni prima che lo facciano gli attaccanti.",
+  "link": "Leggi sulla sicurezza applicativa"
+ },
+ {
+  "title": "Ottenere un aiuto concreto dagli strumenti di IA",
+  "text": "Scopri dove gli assistenti di codice con IA fanno risparmiare tempo e come mantenere qualità e controllo.",
+  "link": "Leggi sullo sviluppo assistito da IA"
+ },
+ {
+  "title": "Rilasciare spesso, con meno ansia",
+  "text": "Automatizza compilazione, test e distribuzione perché ogni modifica raggiunga gli utenti in modo affidabile.",
+  "link": "Leggi su CI/CD"
+ }
+]

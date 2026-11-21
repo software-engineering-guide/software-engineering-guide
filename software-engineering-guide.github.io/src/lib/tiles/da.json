@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Organiser teams, så arbejdet flyder",
+  "text": "Form teams og ansvar, så folk kan levere uden endeløse overdragelser.",
+  "link": "Læs om teamdesign"
+ },
+ {
+  "title": "Find problemer før brugerne gør",
+  "text": "Planlæg den rette blanding af tests, så fejl dukker op tidligt, når de er billige at rette.",
+  "link": "Læs om test"
+ },
+ {
+  "title": "Byg på et solidt fundament",
+  "text": "Lær softwarearkitekturens kerneidéer at kende, så dit system kan vokse uden at blive en forvirret klump.",
+  "link": "Læs om arkitektur"
+ },
+ {
+  "title": "Beskyt dine brugere og deres data",
+  "text": "Spot og forebyg almindelige svagheder i dine applikationer, før angribere finder dem.",
+  "link": "Læs om applikationssikkerhed"
+ },
+ {
+  "title": "Få reel hjælp af AI-værktøjer",
+  "text": "Se, hvor AI-kodeassistenter sparer tid, og hvordan du bevarer kvalitet og kontrol.",
+  "link": "Læs om AI-støttet udvikling"
+ },
+ {
+  "title": "Udgiv ofte, med mindre bekymring",
+  "text": "Automatiser bygning, test og udrulning, så hver ændring når brugerne pålideligt.",
+  "link": "Læs om CI/CD"
+ }
+]
