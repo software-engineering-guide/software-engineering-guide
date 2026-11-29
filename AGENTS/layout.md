@@ -25,8 +25,8 @@ Where things live. Paths are relative to the repository root.
   and `stats.py` (`just stats`).
 - `tools/gen_llms.py` : writes `llms.txt` and `llms.json` at the repository root,
   the AI agent index (`just llms`). Never hand-edit them.
-- `tools/gen_sitemap.py` : writes `sitemap.xml` at the repository root, with
-  hreflang alternates matched by `.locale-peer-id` (`just sitemap`). Never hand-edit it.
+- `tools/gen_sitemap.py` : writes the `sitemap.xml` index and one `sitemaps/<code>.xml` per locale at the repository root, with
+  hreflang alternates matched by `.locale-peer-id` (`just sitemap`). Build output: gitignored, never committed or hand-edited.
 - `tests/validate.py` : the enforcement suite (`just test`).
 - `styles/`, `.vale.ini` : Vale prose rules (`just lint`).
 - `.github/workflows/` : `test.yml` (PR checks), `links.yml` (weekly link check).

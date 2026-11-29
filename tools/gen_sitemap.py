@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Generate sitemap.xml for search engines.
+"""Generate the sitemap index and per-locale sitemaps for search engines.
 
 Run:  just sitemap   (or: python3 tools/gen_sitemap.py)
 
-Written to the repository root. Derived from the locale directories under
+Writes sitemap.xml (a sitemap index) and sitemaps/<code>.xml (one per locale,
+about 150 URLs each) to the repository root. One flat file would grow with the
+square of the locale count, because every URL lists every translation, and
+passes the 50 MB limit of the sitemap protocol. Derived from the locale directories under
 locales/ and the topics_slug column of
 spec/locales-for-global-sharing-with-svelte/locales.tsv; never hand-edit it.
 The separate software-engineering-guide.github.io repository serves it at the
@@ -53,24 +56,35 @@ def main():
             pages.append((url, pid))
             if pid:
                 by_peer.setdefault(pid, []).append((code, url))
-    out = ['<?xml version="1.0" encoding="UTF-8"?>',
-           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
-           'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+    os.makedirs(os.path.join(OUT, "sitemaps"), exist_ok=True)
+    by_locale = {code: [] for code, _ in table}
     for url, pid in pages:
-        out.append("  <url>")
-        out.append(f"    <loc>{escape(url)}</loc>")
-        alts = by_peer.get(pid, []) if pid else []
-        if len(alts) > 1:
-            for code, alt in alts:
-                out.append(f'    <xhtml:link rel="alternate" hreflang="{code}" href="{escape(alt)}"/>')
-            default = next((a for c, a in alts if c == DEFAULT_LOCALE), None)
-            if default:
-                out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{escape(default)}"/>')
-        out.append("  </url>")
-    out.append("</urlset>")
+        by_locale[url[len(SITE) + 1:].split("/")[0]].append((url, pid))
+    for code, entries in by_locale.items():
+        out = ['<?xml version="1.0" encoding="UTF-8"?>',
+               '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+               'xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+        for url, pid in entries:
+            out.append("  <url>")
+            out.append(f"    <loc>{escape(url)}</loc>")
+            alts = by_peer.get(pid, []) if pid else []
+            if len(alts) > 1:
+                for c, alt in alts:
+                    out.append(f'    <xhtml:link rel="alternate" hreflang="{c}" href="{escape(alt)}"/>')
+                default = next((a for c, a in alts if c == DEFAULT_LOCALE), None)
+                if default:
+                    out.append(f'    <xhtml:link rel="alternate" hreflang="x-default" href="{escape(default)}"/>')
+            out.append("  </url>")
+        out.append("</urlset>")
+        with open(os.path.join(OUT, "sitemaps", f"{code}.xml"), "w", encoding="utf-8") as f:
+            f.write("\n".join(out) + "\n")
+    idx = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    idx += [f"  <sitemap><loc>{SITE}/sitemaps/{code}.xml</loc></sitemap>" for code, _ in table]
+    idx.append("</sitemapindex>")
     with open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8") as f:
-        f.write("\n".join(out) + "\n")
-    print(f"Wrote sitemap.xml: {len(pages)} URLs across {len(table)} locale(s).")
+        f.write("\n".join(idx) + "\n")
+    print(f"Wrote sitemap.xml index and {len(table)} sitemaps/: {len(pages)} URLs.")
 
 
 if __name__ == "__main__":

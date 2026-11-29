@@ -309,14 +309,19 @@ with tempfile.TemporaryDirectory() as _tmp:
     check("llms.txt and llms.json are up to date (run `just llms`)", not _stale,
           f"{_stale} {_run.stderr[-200:]}")
 
-# 13. sitemap.xml is current: regenerating it into a scratch directory must
-# reproduce the committed file byte for byte.
+# 13. The sitemap index and per-locale sitemaps are build output (gitignored).
+# The generator must run, list every locale in the index, and keep every file
+# under the 50 MB and 50,000 URL limits of the sitemap protocol.
 with tempfile.TemporaryDirectory() as _tmp:
     _run = subprocess.run([sys.executable, os.path.join(ROOT, "tools", "gen_sitemap.py")],
                           env={**os.environ, "SITEMAP_OUT": _tmp}, capture_output=True, text=True)
-    _ok = (_run.returncode == 0 and os.path.exists(os.path.join(ROOT, "sitemap.xml"))
-           and read(os.path.join(ROOT, "sitemap.xml")) == read(os.path.join(_tmp, "sitemap.xml")))
-    check("sitemap.xml is up to date (run `just sitemap`)", _ok, _run.stderr[-200:])
+    _dir = os.path.join(_tmp, "sitemaps")
+    _files = sorted(os.listdir(_dir)) if os.path.isdir(_dir) else []
+    _idx = read(os.path.join(_tmp, "sitemap.xml")) if os.path.exists(os.path.join(_tmp, "sitemap.xml")) else ""
+    _ok = (_run.returncode == 0 and _files and _idx.count("<sitemap>") == len(_files)
+           and all(os.path.getsize(os.path.join(_dir, f)) < 50 * 1024 * 1024
+                   and read(os.path.join(_dir, f)).count("<url>") < 50000 for f in _files))
+    check("sitemap index and per-locale sitemaps generate within protocol limits", _ok, _run.stderr[-200:])
 
 print()
 if failures:
