@@ -28,15 +28,15 @@ Try these in order and use whichever succeeds first:
 1. **Local checkout.** If a `software-engineering-guide` repo is already
    present in the workspace (check the current project, its siblings, and
    any path the user gives you), read the chapter straight from
-   `locales/en-us/topics/<slug>/index.md`. This is the fastest and most reliable path.
+   `locales/en-us/topics/<slug>/index.md` (other locales use their own translated topics directory and slug; match topics across locales by the identical `.locale-peer-id`). This is the fastest and most reliable path.
 2. **Live site.** Otherwise, fetch
    `https://software-engineering-guide.github.io/en-us/topics/<slug>/` (WebFetch).
 3. **Clone.** If neither is available and the user wants sustained or
    offline use of the guide, offer to clone the repo rather than fetching
    pages one at a time.
 
-Read only the chapters relevant to the question. Each chapter follows a fixed
-template (definition, why it matters, practices, pitfalls, checklist,
+Read only the chapters relevant to the question. Each content chapter follows a fixed
+template defined in `docs/contributing/chapter-template.md` (definition, why it matters, practices, pitfalls, checklist,
 references), so it is safe to jump straight to the sections that answer the
 question.
 
@@ -61,3 +61,15 @@ This skill is for reading and applying the guide. If the user wants to fix,
 extend, or restructure the guide's own content or its website, hand off to
 `software-engineering-guide-maintainer-skill`, or point them at
 `CONTRIBUTING.md` in the source repo.
+
+## Repo map for readers
+
+- `README.md` and `index.md`: generated table of contents; `INDEX`-style subject index is topic 12.7.
+- `docs/front-matter/`: what software engineering is, introduction, table of contents. `docs/examples/`: an ADR example and an OKRs example.
+- `locales/en-us/topics/PP-CC-slug/`: 147 chapters in 12 parts (`PP` part, `CC` chapter, `00` is the part introduction); `llms.txt` / `llms.json` list them for agents.
+- `docs/contributing/style-rules.md` states the house style, which also tells you what to expect from the prose (warm, plain, opinionated; no em-dashes).
+
+## Troubleshooting
+
+- Chapter not found: slugs are number-prefixed (`01-04-ways-of-working`); take them from `reference/table-of-contents.md`, which is generated and may lag the repo, so prefer `docs/front-matter/table-of-contents.md` in a checkout.
+- The guide is practice guidance, not a standard; say when the user's context (regulation, scale) changes the answer.

@@ -1,78 +1,86 @@
 ---
 name: software-engineering-guide-maintainer-skill
-description: Use when working IN the software-engineering-guide repository (writing or editing chapters, changing spec/structure, regenerating navigation, running tests/lint/spell, updating the changelog) or IN the software-engineering-guide.github.io website repository (syncing content, regenerating the manifest, svelte-check). For maintainers of these two repositories only. For readers who just want to consult the guide's content, use software-engineering-guide-skill instead.
+description: Maintain the Software Engineering Guide repository, a spec-driven Markdown book (147 chapters in 12 parts, 58 locale directories) with its SvelteKit website folder inside the same repo. Use when writing or editing chapters, changing spec/structure.md, regenerating navigation, llms.txt or sitemaps, running just test/spell/lint, updating the changelog, syncing the site content, or publishing the site. Trigger on "just test", "just nav", "chapter template", "style rules", "em-dash", or any reference to AGENTS.md or spec/. For readers consulting the guide, see software-engineering-guide-skill.
 ---
 
-# Software Engineering Guide: maintainer
+# software-engineering-guide-maintainer-skill
 
-Two sibling repositories, each with its own `AGENTS.md` as the canonical,
-enforceable source of truth. Read the relevant one in full before editing;
-this skill is a map to it, not a replacement for it.
+The repo holds the book content plus its spec, and the website lives in the
+subfolder `software-engineering-guide.github.io/` (published to its own repo by
+subtree push). `AGENTS.md` is the canonical operating manual and `spec/` the
+source of truth: where any file disagrees with the spec, fix the file or change
+the spec deliberately and update the chapters in the same commit. This skill is a map.
 
-- **`software-engineering-guide`** owns the book's content and spec (100
-  chapters across 12 parts, front matter, appendices).
-- **`software-engineering-guide.github.io`** owns the SvelteKit site that
-  renders it. It never owns content; it copies it in.
+## Layout
 
-## Content repo: `software-engineering-guide`
+| Path | Role |
+|---|---|
+| `AGENTS.md`, `AGENTS/{layout,style,locales,workflow}.md` | Rules and topic guides (each kept well under 40 KB). |
+| `spec/` | `index.md`, `structure.md` (chapter manifest), `conventions.md` (style), `roadmap.md`, `oxford-spelling.md`, `maturity-models-and-maturity-levels.md`, plus search, contents, licenses, `locales-for-global-sharing-with-svelte/` (with `locales.tsv`). |
+| `docs/contributing/` | `authoring.md`, `navigation.md`, `testing.md`, `chapter-template.md`, `style-rules.md`, `part-index.md`. |
+| `docs/{front-matter,examples,project}/` | Opening essay, intro, generated table of contents; examples; `project/changelog.md`. |
+| `locales/<code>/<topics_slug>/PP-CC-slug/{index.md, README.md -> index.md, .locale-peer-id}` | Content: `locales/en-us/topics/` is English; other locales translate the topics segment (read `topics_slug` from `locales.tsv`, never hardcode `topics`) and each slug. |
+| `tests/validate.py` | The enforcement suite (stdlib Python only). |
+| `tools/` | `gen_nav.py`, `gen_llms.py`, `gen_sitemap.py`, `stats.py`. |
+| `styles/`, `.vale.ini`, `.pre-commit-config.yaml`, `.claude/` | Vale rules, hooks, and the SessionStart hook (`.claude/hooks/session-start.sh`). |
+| `software-engineering-guide.github.io/` | SvelteKit + adapter-static site; has its own `AGENTS.md`. |
+| `bin/publish`, `.github/workflows/{test,links,publish-site}.yml` | Site publish; PR checks; weekly link check; subtree push on site changes. |
+| `plan.md`, `tasks.md` | Planning notes. |
 
-Read `AGENTS.md` at the repo root first. Golden rules (enforced by
-`tests/validate.py` where marked "test" in
-`docs/contributing/style-rules.md`):
+Generated, never hand-edit: `README.md`, `docs/index.md`, `docs/front-matter/table-of-contents.md`,
+`locales/en-us/topics/12-07-index/index.md` (via `just nav`); `llms.txt`, `llms.json`
+(`just llms`); `sitemap.xml`, `sitemaps/` (`just sitemap`, gitignored build output).
 
-1. No em-dashes ("—"). En-dashes are fine only in numeric ranges (`4.1–4.6`).
-2. No stock LLM phrasing ("not only ... but also", "load-bearing", "It's
-   important to note", etc.).
-3. Content chapters follow the fixed section order in
-   `docs/contributing/chapter-template.md`.
-4. Define terms on first use; link key concepts to Wikipedia on first mention
-   in prose. Real references only, never fabricated.
-5. `spec/` (not `docs/`) is the source of truth for structure
-   (`spec/structure.md`) and conventions (`spec/conventions.md`). Change the
-   spec and the chapters together.
+## Golden rules (enforced in `tests/validate.py` where marked in `style-rules.md`)
 
-Workflow for any change:
+1. No em-dashes (U+2014); en-dashes only between digits (`4.1-4.6`).
+2. No stock phrasing: "not only ... but also", "but also", "load-bearing", "It's important to note".
+3. Chapters follow the fixed section order in `docs/contributing/chapter-template.md`; at least 2,000 words per content chapter.
+4. Define terms on first use; link key concepts to Wikipedia on first mention; real references only, never fabricated.
+5. Change `spec/structure.md` and the chapters together; every chapter's H1 must match it character for character.
 
-1. Read the matching task guide: `docs/contributing/authoring.md` (writing or
-   editing a chapter), `docs/contributing/navigation.md` (structure changes),
-   or `docs/contributing/testing.md` (understanding the test suite).
-2. Make the smallest change that satisfies the request.
-3. If the set of chapters changed, update `spec/structure.md` and run
-   `just nav` to regenerate the README TOC, site home page, contents page,
-   and subject index.
-4. Run `just test` (required), then `just spell` and `just lint` (CI runs all
-   three; `just lint` needs the `vale` binary on PATH). `just check` runs
-   `nav` then `test` in one step.
-5. Add a one-line entry to `docs/project/changelog.md` under **Unreleased**.
+## Commands
 
-Pre-commit hooks run the same checks automatically (`uv sync && uv run
-pre-commit install`); Claude Code sessions get this via the SessionStart hook
-in `.claude/hooks/session-start.sh`.
+```sh
+just test      # python3 tests/validate.py: expects exactly 147 chapters, numbering, H1s, sections, links, em-dashes
+just nav       # regenerate README TOC, docs/index.md, contents page, subject index
+just llms      # llms.txt, llms.json
+just sitemap   # sitemap.xml + sitemaps/<code>.xml
+just check     # nav, llms, sitemap, then test
+just spell     # codespell (uv run)
+just lint      # vale docs spec *.md (needs vale on PATH; warnings inform, errors fail)
+just emdash    # list leftover em-dashes
+just stats     # word counts, thin chapters, Wikipedia links
+```
 
-## Website repo: `software-engineering-guide.github.io`
+Workflow: read the matching guide in `docs/contributing/`; make the smallest change;
+if chapters were added, renamed, or removed, update `spec/structure.md`, the chapter-count
+constant in `tests/validate.py`, and run `just nav llms sitemap`; run `just test`, then
+`just spell` and `just lint` (CI runs all three); add a one-line entry under Unreleased in
+`docs/project/changelog.md`. Dependencies: `uv lock --upgrade`, then `just test` and `just spell`.
+Setup for hooks: `uv sync && uv run pre-commit install`.
 
-Read its `AGENTS.md` first. It is a SvelteKit static site
-(`@sveltejs/adapter-static`) that prerenders the book; it does not author
-content.
+## Website folder
 
-- `src/content/` is **generated** from the sibling content repo's `docs/` by
-  `scripts/sync-content.mjs`. Never hand-edit it. After editing the content
-  repo, run `pnpm run content` here to re-sync and rebuild the manifest.
-- `src/lib/manifest.json` is **generated** by `scripts/generate-manifest.mjs`.
-  Never hand-edit it.
-- New content sections follow the existing route pattern: a
-  `[slug]/+page.js` with `entries()` sourced from the manifest, dynamically
-  importing the matching `.md` file, and a `+page.svelte` rendering the
-  compiled content inside the page chrome.
-- Never touch the sibling content repo from here; it owns the book.
-- Run `pnpm run check` (svelte-check) before committing changes to `src/`.
+```sh
+cd software-engineering-guide.github.io
+pnpm install
+pnpm run content    # sync-content.mjs + generate-manifest.mjs; copies locales/ and docs/ into src/content/ (generated, committed)
+pnpm run check      # svelte-check, before committing src/ changes
+pnpm run build      # themes, manifest, vite build, search index, sitemaps
+```
 
-This repo assumes `software-engineering-guide` is checked out as a sibling
-directory (`../software-engineering-guide` relative to this repo).
+`src/content/` and `src/lib/manifest.json` are generated; never hand-edit. Re-run
+`pnpm run content` after any content change. Never change the book from the site folder.
 
-## When a change touches both repos
+## Git and publishing
 
-Edit the content repo first (chapters, spec, nav), finish its checklist
-above, then switch to the website repo and run `pnpm run content` to pull the
-change in before committing there. The two are independent git repos with
-independent commits; don't conflate their changelogs or checks.
+- `origin` pushes to three remotes (Codeberg, GitHub, GitLab); a push can succeed on some and fail on others, so confirm each with `git ls-remote`.
+- `.github/workflows/publish-site.yml` subtree-pushes the site folder on main when it changes (needs the `SITE_DEPLOY_KEY` secret); it fails rather than force-pushes on a non-fast-forward. `bin/publish` is the manual equivalent.
+- Pre-commit runs the em-dash check, codespell, and the validation suite.
+- The checkout may be on a non-main branch from another session; check `git branch` first.
+
+## Pitfalls
+
+- The previous maintainer skill described a separate website repo and "100 chapters"; the site is now a subfolder here and there are 147 chapters.
+- `skills/software-engineering-guide-skill/reference/table-of-contents.md` is a hand-kept copy; refresh it after structure changes.
