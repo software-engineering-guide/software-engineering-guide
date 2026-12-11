@@ -45596,6 +45596,11 @@
      "number": "3.14",
      "title": "Многонаемателска и SaaS архитектура",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-14-многонаемателска-и-saas-архитектура/"
+    },
+    {
+     "number": "3.15",
+     "title": "Кеширане и доставка на съдържание",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-15-кеширане-и-доставка-на-съдържание/"
     }
    ]
   }
