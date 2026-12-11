@@ -45811,6 +45811,11 @@
      "number": "7.7",
      "title": "Моделиране на данни и семантичен слой",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/07-07-моделиране-на-данни-и-семантичен-слой/"
+    },
+    {
+     "number": "7.8",
+     "title": "Качество и наблюдаемост на данните",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/07-08-качество-и-наблюдаемост-на-данните/"
     }
    ]
   }
