@@ -47230,6 +47230,11 @@
      "number": "4.1",
      "title": "Turbe alused ja kultuur",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-01-turbe-alused-ja-kultuur/"
+    },
+    {
+     "number": "4.2",
+     "title": "Rakenduse turve",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-02-rakenduse-turve/"
     }
    ]
   }
