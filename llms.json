@@ -47605,6 +47605,11 @@
      "number": "10.17",
      "title": "Organisatsiooni muutuste juhtimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-17-organisatsiooni-muutuste-juhtimine/"
+    },
+    {
+     "number": "10.18",
+     "title": "Avatud lähtekoodi programmikontor (OSPO) ja ülesvoolu panustamine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-18-avatud-lahtekoodi-programmikontor/"
     }
    ]
   }
