@@ -47515,6 +47515,11 @@
      "number": "9.8",
      "title": "Valve ja operatiivne valmisolek",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-08-valve-ja-operatiivne-valmisolek/"
+    },
+    {
+     "number": "10.0",
+     "title": "Sissejuhatus 10. ossa: projekti-, toote- ja programmijuhtimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-00-sissejuhatus-projekti-toote-ja-programmijuhtimine/"
     }
    ]
   }
