@@ -47640,6 +47640,11 @@
      "number": "11.5",
      "title": "Võtmetulemusnäitajad (KPI-d)",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/11-05-votmetulemusnaitajad/"
+    },
+    {
+     "number": "11.6",
+     "title": "Väärtusvoo kaardistamine ja viivituse hind",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/11-06-vaartusvoo-kaardistamine-ja-viivituse-hind/"
     }
    ]
   }
