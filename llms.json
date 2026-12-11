@@ -47485,6 +47485,11 @@
      "number": "9.2",
      "title": "Jälgitavus ja telemeetria",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-02-jalgitavus-ja-telemeetria/"
+    },
+    {
+     "number": "9.3",
+     "title": "Intsidendihaldus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-03-intsidendihaldus/"
     }
    ]
   }
