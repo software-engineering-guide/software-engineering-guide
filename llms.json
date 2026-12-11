@@ -47585,6 +47585,11 @@
      "number": "10.13",
      "title": "Organisatsioonidevaheline koostöö",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-13-organisatsioonidevaheline-koostoo/"
+    },
+    {
+     "number": "10.14",
+     "title": "Tootejuhtimine ja avastus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-14-tootejuhtimine-ja-avastus/"
     }
    ]
   }
