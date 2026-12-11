@@ -45421,6 +45421,16 @@
      "number": "2.1",
      "title": "Стандарти и стил на кодиране",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-01-стандарти-и-стил-на-кодиране/"
+    },
+    {
+     "number": "2.2",
+     "title": "Принципи на софтуерния дизайн",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-02-принципи-на-софтуерния-дизайн/"
+    },
+    {
+     "number": "2.3",
+     "title": "API и дизайн на интерфейси",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-03-api-и-дизайн-на-интерфейси/"
     }
    ]
   }
