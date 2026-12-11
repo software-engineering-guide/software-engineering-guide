@@ -47155,6 +47155,11 @@
      "number": "3.4",
      "title": "Andmearhitektuur ja -salvestus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-04-andmearhitektuur-ja-salvestus/"
+    },
+    {
+     "number": "3.5",
+     "title": "Skaleeritavus, jõudlus ja vastupidavus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-05-skaleeritavus-joudlus-vastupidavus/"
     }
    ]
   }
