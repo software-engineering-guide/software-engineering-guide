@@ -47580,6 +47580,11 @@
      "number": "10.12",
      "title": "Avatud lähtekood versus suletud lähtekood",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-12-avatud-lahtekood-versus-suletud-lahtekood/"
+    },
+    {
+     "number": "10.13",
+     "title": "Organisatsioonidevaheline koostöö",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-13-organisatsioonidevaheline-koostoo/"
     }
    ]
   }
