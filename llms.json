@@ -47045,6 +47045,11 @@
      "number": "2.4",
      "title": "Testimisstrateegia",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-04-testimisstrateegia/"
+    },
+    {
+     "number": "2.5",
+     "title": "Koodiülevaatus ja koostöö",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-05-koodiulevaatus-ja-koostoo/"
     }
    ]
   }
