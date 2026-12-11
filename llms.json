@@ -47410,6 +47410,11 @@
      "number": "7.5",
      "title": "Otsuseteadus ja andmepõhine kultuur",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-05-otsuseteadus-ja-andmepohine-kultuur/"
+    },
+    {
+     "number": "7.6",
+     "title": "Reaalajas ja voogedastatavad andmed",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-06-reaalajas-ja-voogedastatavad-andmed/"
     }
    ]
   }
