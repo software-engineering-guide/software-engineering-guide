@@ -45431,6 +45431,16 @@
      "number": "2.3",
      "title": "API и дизайн на интерфейси",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-03-api-и-дизайн-на-интерфейси/"
+    },
+    {
+     "number": "2.4",
+     "title": "Стратегия за тестване",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-04-стратегия-за-тестване/"
+    },
+    {
+     "number": "2.5",
+     "title": "Преглед на кода и сътрудничество",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-05-преглед-на-кода-и-сътрудничество/"
     }
    ]
   }
