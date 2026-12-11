@@ -46965,6 +46965,11 @@
      "number": "1.2",
      "title": "Meeskonnatopoloogiad ja organisatsiooni kujundamine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-02-meeskonnatopoloogiad-ja-organisatsiooni-kujundamine/"
+    },
+    {
+     "number": "1.3",
+     "title": "Rollid, karjääriredelid ja areng",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-03-rollid-karjaariredelid-ja-areng/"
     }
    ]
   }
