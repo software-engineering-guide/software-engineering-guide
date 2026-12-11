@@ -45461,6 +45461,11 @@
      "number": "2.9",
      "title": "Софтуерно конструиране",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-09-софтуерно-конструиране/"
+    },
+    {
+     "number": "2.10",
+     "title": "Управление на софтуерната конфигурация",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-10-управление-на-софтуерната-конфигурация/"
     }
    ]
   }
