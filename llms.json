@@ -46975,6 +46975,11 @@
      "number": "1.4",
      "title": "Töökorraldus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-04-tookorraldus/"
+    },
+    {
+     "number": "1.5",
+     "title": "Otsustamine ja valitsemine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-05-otsustamine-ja-valitsemine/"
     }
    ]
   }
