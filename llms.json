@@ -47010,6 +47010,11 @@
      "number": "1.11",
      "title": "Inseneride juhtimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-11-inseneride-juhtimine/"
+    },
+    {
+     "number": "1.12",
+     "title": "Mitmekesisus, võrdsus, kaasatus ja kuuluvustunne",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-12-mitmekesisus-vordsus-kaasatus-ja-kuuluvustunne/"
     }
    ]
   }
