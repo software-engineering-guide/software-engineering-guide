@@ -47505,6 +47505,11 @@
      "number": "9.6",
      "title": "Kaoseinseneeria ja vastupidavuse testimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-06-kaoseinseneeria-ja-vastupidavuse-testimine/"
+    },
+    {
+     "number": "9.7",
+     "title": "Mahutavuse planeerimine ja nõudluse prognoosimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-07-mahutavuse-planeerimine-ja-nouduse-prognoosimine/"
     }
    ]
   }
