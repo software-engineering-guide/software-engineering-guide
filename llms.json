@@ -47630,6 +47630,11 @@
      "number": "11.3",
      "title": "Järjekorrateooria",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/11-03-jarjekorrateooria/"
+    },
+    {
+     "number": "11.4",
+     "title": "Eesmärgid ja võtmetulemused (OKR-id)",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/11-04-eesmargid-ja-votmetulemused/"
     }
    ]
   }
