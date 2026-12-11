@@ -47280,6 +47280,11 @@
      "number": "5.0",
      "title": "Sissejuhatus 5. ossa: UI/UX disain",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-00-sissejuhatus-ui-ux-disain/"
+    },
+    {
+     "number": "5.1",
+     "title": "UX-i alused",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-01-uxi-alused/"
     }
    ]
   }
