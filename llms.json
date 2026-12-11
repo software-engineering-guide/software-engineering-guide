@@ -47430,6 +47430,11 @@
      "number": "7.9",
      "title": "Põhiandmete ja viiteandmete haldus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-09-pohiandmete-ja-viiteandmete-haldus/"
+    },
+    {
+     "number": "8.0",
+     "title": "Sissejuhatus 8. ossa: automatiseerimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-00-sissejuhatus-automatiseerimine/"
     }
    ]
   }
