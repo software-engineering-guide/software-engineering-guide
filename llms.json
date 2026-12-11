@@ -46960,6 +46960,11 @@
      "number": "1.1",
      "title": "Tarkvaratehnika väärtused",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-01-tarkvaratehnika-vaartused/"
+    },
+    {
+     "number": "1.2",
+     "title": "Meeskonnatopoloogiad ja organisatsiooni kujundamine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-02-meeskonnatopoloogiad-ja-organisatsiooni-kujundamine/"
     }
    ]
   }
