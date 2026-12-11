@@ -45581,6 +45581,11 @@
      "number": "3.11",
      "title": "Облачна архитектура",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-11-облачна-архитектура/"
+    },
+    {
+     "number": "3.12",
+     "title": "Архитектура, водена от събития, и обмен на съобщения",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-12-архитектура-водена-от-събития-и-съобщения/"
     }
    ]
   }
