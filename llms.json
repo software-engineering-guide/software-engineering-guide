@@ -47680,6 +47680,11 @@
      "number": "12.6",
      "title": "Kasutuselevõtu teekaart",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/12-06-kasutuselevotu-teekaart/"
+    },
+    {
+     "number": "12.7",
+     "title": "Register",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/12-07-register/"
     }
    ]
   }
