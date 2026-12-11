@@ -47365,6 +47365,11 @@
      "number": "6.6",
      "title": "Tehisintellekti infrastruktuur ja operatsioonid",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-06-tehisintellekti-infrastruktuur-ja-operatsioonid/"
+    },
+    {
+     "number": "6.7",
+     "title": "Tehisintellekti agendid ja agentsed süsteemid",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-07-tehisintellekti-agendid-ja-agentsed-susteemid/"
     }
    ]
   }
