@@ -45561,6 +45561,11 @@
      "number": "3.7",
      "title": "Поддръжка на софтуера",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-07-поддръжка-на-софтуера/"
+    },
+    {
+     "number": "3.8",
+     "title": "Оперативна съвместимост и отворени стандарти",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-08-оперативна-съвместимост-и-отворени-стандарти/"
     }
    ]
   }
