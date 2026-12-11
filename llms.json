@@ -45916,6 +45916,11 @@
      "number": "10.1",
      "title": "Управление на портфейл и програми",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/10-01-управление-на-портфейл-и-програми/"
+    },
+    {
+     "number": "10.2",
+     "title": "Риск, одит и увереност",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/10-02-риск-одит-и-увереност/"
     }
    ]
   }
