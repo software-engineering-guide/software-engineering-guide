@@ -47300,6 +47300,11 @@
      "number": "5.4",
      "title": "Sisu- ja kommunikatsioonidisain",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-04-sisu-ja-kommunikatsioonidisain/"
+    },
+    {
+     "number": "5.5",
+     "title": "Rahvusvahelistamine ja lokaliseerimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-05-rahvusvahelistamine-ja-lokaliseerimine/"
     }
    ]
   }
