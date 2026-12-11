@@ -47320,6 +47320,11 @@
      "number": "5.8",
      "title": "Disainiuuringud ja kasutatavuse testimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-08-disaini-uuringud-ja-kasutatavuse-testimine/"
+    },
+    {
+     "number": "5.9",
+     "title": "Teenusedisain",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-09-teenusedisain/"
     }
    ]
   }
