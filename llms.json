@@ -47445,6 +47445,11 @@
      "number": "8.2",
      "title": "Taristu koodina ja konfiguratsioon",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-02-taristu-koodina-ja-konfiguratsioon/"
+    },
+    {
+     "number": "8.3",
+     "title": "Konteinerid, orkestreerimine ja pilvenatiivne",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-03-konteinerid-orkestreerimine-pilvenatiivne/"
     }
    ]
   }
