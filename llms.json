@@ -45776,6 +45776,11 @@
      "number": "7.0",
      "title": "Въведение в част 7: Данни, аналитика и прозрения",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/07-00-данни-аналитика-и-прозрения/"
+    },
+    {
+     "number": "7.1",
+     "title": "Стратегия и управление на данните",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/07-01-стратегия-и-управление-на-данните/"
     }
    ]
   }
