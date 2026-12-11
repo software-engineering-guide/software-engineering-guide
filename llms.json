@@ -45486,6 +45486,11 @@
      "number": "2.14",
      "title": "Структура на проекта и хранилището",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-14-структура-на-проекта-и-хранилището/"
+    },
+    {
+     "number": "2.15",
+     "title": "Отстраняване на грешки и диагностика",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-15-отстраняване-на-грешки-и-диагностика/"
     }
    ]
   }
