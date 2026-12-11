@@ -45556,6 +45556,11 @@
      "number": "3.6",
      "title": "Модернизация на наследени системи",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-06-модернизация-на-наследени-системи/"
+    },
+    {
+     "number": "3.7",
+     "title": "Поддръжка на софтуера",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-07-поддръжка-на-софтуера/"
     }
    ]
   }
