@@ -47225,6 +47225,11 @@
      "number": "4.0",
      "title": "Sissejuhatus 4. ossa: turvalisus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-00-sissejuhatus-turvalisus/"
+    },
+    {
+     "number": "4.1",
+     "title": "Turbe alused ja kultuur",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-01-turbe-alused-ja-kultuur/"
     }
    ]
   }
