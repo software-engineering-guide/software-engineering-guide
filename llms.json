@@ -47570,6 +47570,11 @@
      "number": "10.10",
      "title": "Tarkvarainseneeria majandus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-10-tarkvarainseneeria-majandus/"
+    },
+    {
+     "number": "10.11",
+     "title": "Digitaalne suveräänsus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-11-digitaalne-suveraansus/"
     }
    ]
   }
