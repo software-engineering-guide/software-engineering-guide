@@ -46990,6 +46990,11 @@
      "number": "1.7",
      "title": "Insenerstandardid ja erandid",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-07-insenerstandardid-ja-erandid/"
+    },
+    {
+     "number": "1.8",
+     "title": "Värbamine, intervjueerimine ja sisseelamine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-08-varbamine-intervjueerimine-ja-sisseelamine/"
     }
    ]
   }
