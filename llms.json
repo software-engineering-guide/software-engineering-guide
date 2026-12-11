@@ -47595,6 +47595,11 @@
      "number": "10.15",
      "title": "Hindamine ja prognoosimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-15-hindamine-ja-prognoosimine/"
+    },
+    {
+     "number": "10.16",
+     "title": "Sidusrühmade juhtimine ja suhtlus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-16-sidusruhmade-juhtimine-ja-suhtlus/"
     }
    ]
   }
