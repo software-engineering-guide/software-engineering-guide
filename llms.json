@@ -45626,6 +45626,11 @@
      "number": "4.2",
      "title": "Сигурност на приложенията",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-02-сигурност-на-приложенията/"
+    },
+    {
+     "number": "4.3",
+     "title": "Сигурност на инфраструктурата и облака",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-03-сигурност-на-инфраструктурата-и-облака/"
     }
    ]
   }
