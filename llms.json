@@ -47165,6 +47165,11 @@
      "number": "3.6",
      "title": "Pärandsüsteemide moderniseerimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-06-parandsusteemide-moderniseerimine/"
+    },
+    {
+     "number": "3.7",
+     "title": "Tarkvara hooldus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-07-tarkvara-hooldus/"
     }
    ]
   }
