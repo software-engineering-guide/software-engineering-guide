@@ -47375,6 +47375,11 @@
      "number": "6.8",
      "title": "Tehisintellekti hindamine ja testimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-08-tehisintellekti-hindamine-ja-testimine/"
+    },
+    {
+     "number": "6.9",
+     "title": "Viiba inseneeria ja kontekstidisain",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-09-viiba-inseneeria-ja-kontekstidisain/"
     }
    ]
   }
