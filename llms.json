@@ -47070,6 +47070,11 @@
      "number": "2.9",
      "title": "Tarkvara konstrueerimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-09-tarkvara-konstrueerimine/"
+    },
+    {
+     "number": "2.10",
+     "title": "Tarkvara konfiguratsioonihaldus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-10-tarkvara-konfiguratsioonihaldus/"
     }
    ]
   }
