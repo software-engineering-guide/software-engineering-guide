@@ -47185,6 +47185,11 @@
      "number": "3.10",
      "title": "Sardsüsteemid ja reaalajasüsteemid",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-10-sardsusteemid-ja-reaalajasusteemid/"
+    },
+    {
+     "number": "3.11",
+     "title": "Pilvearhitektuur",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-11-pilvearhitektuur/"
     }
    ]
   }
