@@ -47610,6 +47610,11 @@
      "number": "10.18",
      "title": "Avatud lähtekoodi programmikontor (OSPO) ja ülesvoolu panustamine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-18-avatud-lahtekoodi-programmikontor/"
+    },
+    {
+     "number": "11.0",
+     "title": "Sissejuhatus 11. ossa: Voog: avastus- ja tarnetorustikud",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/11-00-sissejuhatus-voog-avastus-ja-tarne/"
     }
    ]
   }
