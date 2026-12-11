@@ -45656,6 +45656,11 @@
      "number": "4.8",
      "title": "Криптография и управление на ключове",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-08-криптография-и-управление-на-ключове/"
+    },
+    {
+     "number": "4.9",
+     "title": "Жизнен цикъл на сигурна разработка",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-09-жизнен-цикъл-на-сигурна-разработка/"
     }
    ]
   }
