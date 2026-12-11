@@ -47130,6 +47130,11 @@
      "number": "2.21",
      "title": "Tüübisüsteemid ja staatiline analüüs",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-21-tuubisusteemid-ja-staatiline-analuus/"
+    },
+    {
+     "number": "3.0",
+     "title": "Sissejuhatus 3. ossa: süsteemid",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-00-sissejuhatus-susteemid/"
     }
    ]
   }
