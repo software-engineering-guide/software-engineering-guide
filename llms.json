@@ -47105,6 +47105,11 @@
      "number": "2.16",
      "title": "Jõudlusinseneeria",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-16-joudlusinseneeria/"
+    },
+    {
+     "number": "2.17",
+     "title": "Samaaegsus ja paralleelsus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-17-samaaegsus-ja-paralleelsus/"
     }
    ]
   }
