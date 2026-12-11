@@ -45611,6 +45611,16 @@
      "number": "3.17",
      "title": "Търсене и извличане на информация",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-17-търсене-и-извличане-на-информация/"
+    },
+    {
+     "number": "4.0",
+     "title": "Въведение в Част 4: Сигурност",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-00-сигурност/"
+    },
+    {
+     "number": "4.1",
+     "title": "Основи и култура на сигурността",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-01-основи-и-култура-на-сигурността/"
     }
    ]
   }
