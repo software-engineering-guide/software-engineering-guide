@@ -7,6 +7,9 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Added
 
+- Locales `et-ee` (Estonian, Estonia) and `et-001` (Estonian): all 147 chapters translated, with Estonian
+  directory segments under `teemad/` and matching `.locale-peer-id` files; `et-001` is a copy of `et-ee`.
+  Both registered in `locales.tsv`, each with a `sitemap.xml`. Machine translated, not reviewed by native speakers.
 - Locales `bg-bg` (Bulgarian, Bulgaria) and `bg-001` (Bulgarian): all 147 chapters translated
   (`bg-001` is a copy of `bg-bg`). Machine translated, not reviewed by native speakers.
 - Locales `da-dk` (Danish, Denmark), `fr-be` (French, Belgium), and `ur-pk` (Urdu, Pakistan): sibling

@@ -259,6 +259,7 @@ The guide is published in several locales. The English locale below is the defau
 - [Български (bg-001)](https://software-engineering-guide.github.io/bg-001/)
 - [भोजपुरी - भारत (bho-in)](https://software-engineering-guide.github.io/bho-in/)
 - [Eesti - Eesti (et-ee)](https://software-engineering-guide.github.io/et-ee/)
+- [Eesti (et-001)](https://software-engineering-guide.github.io/et-001/)
 
 ## For contributors and agents
 

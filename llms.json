@@ -47687,6 +47687,749 @@
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/12-07-register/"
     }
    ]
+  },
+  {
+   "code": "et-001",
+   "label": "Eesti",
+   "home": "https://software-engineering-guide.github.io/et-001/",
+   "topicsSegment": "teemad",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Sissejuhatus 1. ossa: inimesed",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-00-sissejuhatus-inimesed/"
+    },
+    {
+     "number": "1.1",
+     "title": "Tarkvaratehnika väärtused",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-01-tarkvaratehnika-vaartused/"
+    },
+    {
+     "number": "1.2",
+     "title": "Meeskonnatopoloogiad ja organisatsiooni kujundamine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-02-meeskonnatopoloogiad-ja-organisatsiooni-kujundamine/"
+    },
+    {
+     "number": "1.3",
+     "title": "Rollid, karjääriredelid ja areng",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-03-rollid-karjaariredelid-ja-areng/"
+    },
+    {
+     "number": "1.4",
+     "title": "Töökorraldus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-04-tookorraldus/"
+    },
+    {
+     "number": "1.5",
+     "title": "Otsustamine ja valitsemine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-05-otsustamine-ja-valitsemine/"
+    },
+    {
+     "number": "1.6",
+     "title": "Otsuste kirjed",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-06-otsuste-kirjed/"
+    },
+    {
+     "number": "1.7",
+     "title": "Insenerstandardid ja erandid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-07-insenerstandardid-ja-erandid/"
+    },
+    {
+     "number": "1.8",
+     "title": "Värbamine, intervjueerimine ja sisseelamine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-08-varbamine-intervjueerimine-ja-sisseelamine/"
+    },
+    {
+     "number": "1.9",
+     "title": "Hajutatud ja kaugtöö",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-09-hajutatud-ja-kaugtoo/"
+    },
+    {
+     "number": "1.10",
+     "title": "Inseneritöö tulemuslikkus ja arendajate tootlikkus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-10-inseneritoo-tulemuslikkus-ja-arendajate-tootlikkus/"
+    },
+    {
+     "number": "1.11",
+     "title": "Inseneride juhtimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-11-inseneride-juhtimine/"
+    },
+    {
+     "number": "1.12",
+     "title": "Mitmekesisus, võrdsus, kaasatus ja kuuluvustunne",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-12-mitmekesisus-vordsus-kaasatus-ja-kuuluvustunne/"
+    },
+    {
+     "number": "1.13",
+     "title": "Mentorlus, juhendamine ja teadmiste jagamine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/01-13-mentorlus-juhendamine-ja-teadmiste-jagamine/"
+    },
+    {
+     "number": "2.0",
+     "title": "Sissejuhatus 2. ossa: tarkvara programmeerimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-00-sissejuhatus-tarkvara-programmeerimine/"
+    },
+    {
+     "number": "2.1",
+     "title": "Kodeerimisstandardid ja stiil",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-01-kodeerimisstandardid-ja-stiil/"
+    },
+    {
+     "number": "2.2",
+     "title": "Tarkvara kavandamise põhimõtted",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-02-tarkvara-kavandamise-pohimotted/"
+    },
+    {
+     "number": "2.3",
+     "title": "API-d ja liideste kavandamine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-03-api-d-ja-liideste-kavandamine/"
+    },
+    {
+     "number": "2.4",
+     "title": "Testimisstrateegia",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-04-testimisstrateegia/"
+    },
+    {
+     "number": "2.5",
+     "title": "Koodiülevaatus ja koostöö",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-05-koodiulevaatus-ja-koostoo/"
+    },
+    {
+     "number": "2.6",
+     "title": "Versioonihaldus ja lähtekoodi haldamine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-06-versioonihaldus-ja-lahtekoodi-haldamine/"
+    },
+    {
+     "number": "2.7",
+     "title": "Dokumentatsioon",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-07-dokumentatsioon/"
+    },
+    {
+     "number": "2.8",
+     "title": "Tarkvaranõuded",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-08-tarkvaranouded/"
+    },
+    {
+     "number": "2.9",
+     "title": "Tarkvara konstrueerimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-09-tarkvara-konstrueerimine/"
+    },
+    {
+     "number": "2.10",
+     "title": "Tarkvara konfiguratsioonihaldus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-10-tarkvara-konfiguratsioonihaldus/"
+    },
+    {
+     "number": "2.11",
+     "title": "Tarkvara kvaliteet",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-11-tarkvara-kvaliteet/"
+    },
+    {
+     "number": "2.12",
+     "title": "Tarkvaramudelid ja -meetodid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-12-tarkvaramudelid-ja-meetodid/"
+    },
+    {
+     "number": "2.13",
+     "title": "Arvutuslikud, matemaatilised ja inseneeria alused",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-13-arvutuslikud-matemaatilised-ja-inseneeria-alused/"
+    },
+    {
+     "number": "2.14",
+     "title": "Projekti ja hoidla struktuur",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-14-projekti-ja-hoidla-struktuur/"
+    },
+    {
+     "number": "2.15",
+     "title": "Silumine ja tõrkeotsing",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-15-silumine-ja-torkeotsing/"
+    },
+    {
+     "number": "2.16",
+     "title": "Jõudlusinseneeria",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-16-joudlusinseneeria/"
+    },
+    {
+     "number": "2.17",
+     "title": "Samaaegsus ja paralleelsus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-17-samaaegsus-ja-paralleelsus/"
+    },
+    {
+     "number": "2.18",
+     "title": "Sõltuvuste ja tarneahela haldamine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-18-soltuvuste-ja-tarneahela-haldamine/"
+    },
+    {
+     "number": "2.19",
+     "title": "Refaktoreerimine ja tehniline võlg",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-19-refaktoreerimine-ja-tehniline-volg/"
+    },
+    {
+     "number": "2.20",
+     "title": "Veakäsitlus ja vastupidavusmustrid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-20-veakasitlus-ja-vastupidavusmustrid/"
+    },
+    {
+     "number": "2.21",
+     "title": "Tüübisüsteemid ja staatiline analüüs",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/02-21-tuubisusteemid-ja-staatiline-analuus/"
+    },
+    {
+     "number": "3.0",
+     "title": "Sissejuhatus 3. ossa: süsteemid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-00-sissejuhatus-susteemid/"
+    },
+    {
+     "number": "3.1",
+     "title": "Arhitektuuri alused",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-01-arhitektuuri-alused/"
+    },
+    {
+     "number": "3.2",
+     "title": "Arhitektuuristiilid ja -mustrid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-02-arhitektuuristiilid-ja-mustrid/"
+    },
+    {
+     "number": "3.3",
+     "title": "Hajussüsteemid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-03-hajussusteemid/"
+    },
+    {
+     "number": "3.4",
+     "title": "Andmearhitektuur ja -salvestus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-04-andmearhitektuur-ja-salvestus/"
+    },
+    {
+     "number": "3.5",
+     "title": "Skaleeritavus, jõudlus ja vastupidavus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-05-skaleeritavus-joudlus-vastupidavus/"
+    },
+    {
+     "number": "3.6",
+     "title": "Pärandsüsteemide moderniseerimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-06-parandsusteemide-moderniseerimine/"
+    },
+    {
+     "number": "3.7",
+     "title": "Tarkvara hooldus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-07-tarkvara-hooldus/"
+    },
+    {
+     "number": "3.8",
+     "title": "Koostalitlusvõime ja avatud standardid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-08-koostalitlusvoime-ja-avatud-standardid/"
+    },
+    {
+     "number": "3.9",
+     "title": "Süsteemiinseneeria",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-09-susteemiinseneeria/"
+    },
+    {
+     "number": "3.10",
+     "title": "Sardsüsteemid ja reaalajasüsteemid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-10-sardsusteemid-ja-reaalajasusteemid/"
+    },
+    {
+     "number": "3.11",
+     "title": "Pilvearhitektuur",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-11-pilvearhitektuur/"
+    },
+    {
+     "number": "3.12",
+     "title": "Sündmuspõhine arhitektuur ja sõnumside",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-12-sundmuspohine-arhitektuur-ja-sonumside/"
+    },
+    {
+     "number": "3.13",
+     "title": "Võrgundus ja ühenduvus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-13-vorgundus-ja-uhenduvus/"
+    },
+    {
+     "number": "3.14",
+     "title": "Mitmikliendisus ja SaaS arhitektuur",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-14-mitmikliendisus-ja-saas-arhitektuur/"
+    },
+    {
+     "number": "3.15",
+     "title": "Vahemällu salvestamine ja sisuedastus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-15-vahemalu-ja-sisuedastus/"
+    },
+    {
+     "number": "3.16",
+     "title": "API lüüsid ja teenusevõrk",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-16-api-luusid-ja-teenusevork/"
+    },
+    {
+     "number": "3.17",
+     "title": "Otsing ja infootsing",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/03-17-otsing-ja-infootsing/"
+    },
+    {
+     "number": "4.0",
+     "title": "Sissejuhatus 4. ossa: turvalisus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-00-sissejuhatus-turvalisus/"
+    },
+    {
+     "number": "4.1",
+     "title": "Turbe alused ja kultuur",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-01-turbe-alused-ja-kultuur/"
+    },
+    {
+     "number": "4.2",
+     "title": "Rakenduse turve",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-02-rakenduse-turve/"
+    },
+    {
+     "number": "4.3",
+     "title": "Taristu ja pilveturve",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-03-taristu-ja-pilveturve/"
+    },
+    {
+     "number": "4.4",
+     "title": "Turvaoperatsioonid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-04-turvaoperatsioonid/"
+    },
+    {
+     "number": "4.5",
+     "title": "Privaatsus ja andmekaitse",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-05-privaatsus-ja-andmekaitse/"
+    },
+    {
+     "number": "4.6",
+     "title": "Vastavus ja valitsemine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-06-vastavus-ja-valitsemine/"
+    },
+    {
+     "number": "4.7",
+     "title": "Identiteedi- ja juurdepääsuhaldus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-07-identiteedi-ja-juurdepaasuhaldus/"
+    },
+    {
+     "number": "4.8",
+     "title": "Krüptograafia ja võtmehaldus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-08-kruptograafia-ja-votmehaldus/"
+    },
+    {
+     "number": "4.9",
+     "title": "Turvaline tarkvaraarenduse elutsükkel",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-09-turvaline-tarkvaraarenduse-elutsukkel/"
+    },
+    {
+     "number": "4.10",
+     "title": "Läbiviimistestimine ja punane meeskond",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/04-10-labiviimistestimine-ja-punane-meeskond/"
+    },
+    {
+     "number": "5.0",
+     "title": "Sissejuhatus 5. ossa: UI/UX disain",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-00-sissejuhatus-ui-ux-disain/"
+    },
+    {
+     "number": "5.1",
+     "title": "UX-i alused",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-01-uxi-alused/"
+    },
+    {
+     "number": "5.2",
+     "title": "UI disain ja disainisüsteemid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-02-ui-disain-ja-disainisusteemid/"
+    },
+    {
+     "number": "5.3",
+     "title": "Ligipääsetavus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-03-ligipaasetavus/"
+    },
+    {
+     "number": "5.4",
+     "title": "Sisu- ja kommunikatsioonidisain",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-04-sisu-ja-kommunikatsioonidisain/"
+    },
+    {
+     "number": "5.5",
+     "title": "Rahvusvahelistamine ja lokaliseerimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-05-rahvusvahelistamine-ja-lokaliseerimine/"
+    },
+    {
+     "number": "5.6",
+     "title": "Esirakenduse inseneeria",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-06-esirakenduse-inseneeria/"
+    },
+    {
+     "number": "5.7",
+     "title": "Mobiilirakenduste arendus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-07-mobiilirakenduste-arendus/"
+    },
+    {
+     "number": "5.8",
+     "title": "Disainiuuringud ja kasutatavuse testimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-08-disaini-uuringud-ja-kasutatavuse-testimine/"
+    },
+    {
+     "number": "5.9",
+     "title": "Teenusedisain",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-09-teenusedisain/"
+    },
+    {
+     "number": "5.10",
+     "title": "Andmete visualiseerimise disain",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/05-10-andmete-visualiseerimise-disain/"
+    },
+    {
+     "number": "6.0",
+     "title": "Sissejuhatus 6. ossa: tehisintellekt",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/06-00-sissejuhatus-tehisintellekt/"
+    },
+    {
+     "number": "6.1",
+     "title": "Tehisintellekti strateegia ja valmisolek",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/06-01-tehisintellekti-strateegia-ja-valmisolek/"
+    },
+    {
+     "number": "6.2",
+     "title": "Masinõppe inseneeria (MLOps)",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/06-02-masinoppe-inseneeria-mlops/"
+    },
+    {
+     "number": "6.3",
+     "title": "Generatiivne tehisintellekt ja LLM-rakendused",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/06-03-generatiivne-tehisintellekt-ja-llm-rakendused/"
+    },
+    {
+     "number": "6.4",
+     "title": "Tehisintellekti abil tarkvaraarendus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/06-04-tehisintellekti-abil-tarkvaraarendus/"
+    },
+    {
+     "number": "6.5",
+     "title": "Vastutustundlik ja usaldusväärne tehisintellekt",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/06-05-vastutustundlik-ja-usaldusvaarne-tehisintellekt/"
+    },
+    {
+     "number": "6.6",
+     "title": "Tehisintellekti infrastruktuur ja operatsioonid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/06-06-tehisintellekti-infrastruktuur-ja-operatsioonid/"
+    },
+    {
+     "number": "6.7",
+     "title": "Tehisintellekti agendid ja agentsed süsteemid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/06-07-tehisintellekti-agendid-ja-agentsed-susteemid/"
+    },
+    {
+     "number": "6.8",
+     "title": "Tehisintellekti hindamine ja testimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/06-08-tehisintellekti-hindamine-ja-testimine/"
+    },
+    {
+     "number": "6.9",
+     "title": "Viiba inseneeria ja kontekstidisain",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/06-09-viiba-inseneeria-ja-kontekstidisain/"
+    },
+    {
+     "number": "7.0",
+     "title": "Sissejuhatus 7. ossa: andmed, analüütika ja sisenägemus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/07-00-sissejuhatus-andmed-analuutika-ja-sisenagemus/"
+    },
+    {
+     "number": "7.1",
+     "title": "Andmestrateegia ja valitsemine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/07-01-andmestrateegia-ja-valitsemine/"
+    },
+    {
+     "number": "7.2",
+     "title": "Andmeinseneeria",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/07-02-andmeinseneeria/"
+    },
+    {
+     "number": "7.3",
+     "title": "Analüütika ja ärianalüüs",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/07-03-analuutika-ja-arianaluus/"
+    },
+    {
+     "number": "7.4",
+     "title": "Tooteanalüütika ja eksperimenteerimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/07-04-tooteanaluutika-ja-eksperimenteerimine/"
+    },
+    {
+     "number": "7.5",
+     "title": "Otsuseteadus ja andmepõhine kultuur",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/07-05-otsuseteadus-ja-andmepohine-kultuur/"
+    },
+    {
+     "number": "7.6",
+     "title": "Reaalajas ja voogedastatavad andmed",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/07-06-reaalajas-ja-voogedastatavad-andmed/"
+    },
+    {
+     "number": "7.7",
+     "title": "Andmemodelleerimine ja semantiline kiht",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/07-07-andmemodelleerimine-ja-semantiline-kiht/"
+    },
+    {
+     "number": "7.8",
+     "title": "Andmekvaliteet ja jälgitavus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/07-08-andmekvaliteet-ja-jalgitavus/"
+    },
+    {
+     "number": "7.9",
+     "title": "Põhiandmete ja viiteandmete haldus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/07-09-pohiandmete-ja-viiteandmete-haldus/"
+    },
+    {
+     "number": "8.0",
+     "title": "Sissejuhatus 8. ossa: automatiseerimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/08-00-sissejuhatus-automatiseerimine/"
+    },
+    {
+     "number": "8.1",
+     "title": "CI/CD ja tarne",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/08-01-ci-cd-ja-tarne/"
+    },
+    {
+     "number": "8.2",
+     "title": "Taristu koodina ja konfiguratsioon",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/08-02-taristu-koodina-ja-konfiguratsioon/"
+    },
+    {
+     "number": "8.3",
+     "title": "Konteinerid, orkestreerimine ja pilvenatiivne",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/08-03-konteinerid-orkestreerimine-pilvenatiivne/"
+    },
+    {
+     "number": "8.4",
+     "title": "Platvormiinseneeria ja arendajakogemus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/08-04-platvormiinseneeria-ja-arendajakogemus/"
+    },
+    {
+     "number": "8.5",
+     "title": "Testi- ja protsessiautomatiseerimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/08-05-testi-ja-protsessiautomatiseerimine/"
+    },
+    {
+     "number": "8.6",
+     "title": "Väljalasete haldus ja progressiivne tarne",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/08-06-valjalasete-haldus-ja-progressiivne-tarne/"
+    },
+    {
+     "number": "8.7",
+     "title": "Ehitussüsteemid ja artefaktide haldus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/08-07-ehitussusteemid-ja-artefaktide-haldus/"
+    },
+    {
+     "number": "9.0",
+     "title": "Sissejuhatus 9. ossa: operatsioonid, töökindlus ja jälgitavus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/09-00-sissejuhatus-operatsioonid-tookindlus-ja-jalgitavus/"
+    },
+    {
+     "number": "9.1",
+     "title": "Töökindlusinseneeria (SRE)",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/09-01-tookindlusinseneeria/"
+    },
+    {
+     "number": "9.2",
+     "title": "Jälgitavus ja telemeetria",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/09-02-jalgitavus-ja-telemeetria/"
+    },
+    {
+     "number": "9.3",
+     "title": "Intsidendihaldus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/09-03-intsidendihaldus/"
+    },
+    {
+     "number": "9.4",
+     "title": "Kulu, kestlikkus ja roheline tarkvara",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/09-04-kulu-kestlikkus-ja-roheline-tarkvara/"
+    },
+    {
+     "number": "9.5",
+     "title": "Katastroofitaaste ja talitluspidevus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/09-05-katastroofitaaste-ja-talitluspidevus/"
+    },
+    {
+     "number": "9.6",
+     "title": "Kaoseinseneeria ja vastupidavuse testimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/09-06-kaoseinseneeria-ja-vastupidavuse-testimine/"
+    },
+    {
+     "number": "9.7",
+     "title": "Mahutavuse planeerimine ja nõudluse prognoosimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/09-07-mahutavuse-planeerimine-ja-nouduse-prognoosimine/"
+    },
+    {
+     "number": "9.8",
+     "title": "Valve ja operatiivne valmisolek",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/09-08-valve-ja-operatiivne-valmisolek/"
+    },
+    {
+     "number": "10.0",
+     "title": "Sissejuhatus 10. ossa: projekti-, toote- ja programmijuhtimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-00-sissejuhatus-projekti-toote-ja-programmijuhtimine/"
+    },
+    {
+     "number": "10.1",
+     "title": "Portfelli- ja programmijuhtimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-01-portfelli-ja-programmijuhtimine/"
+    },
+    {
+     "number": "10.2",
+     "title": "Risk, audit ja tagatis",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-02-risk-audit-ja-tagatis/"
+    },
+    {
+     "number": "10.3",
+     "title": "Hange, avatud lähtekood ja litsentsimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-03-hange-avatud-lahtekood-ja-litsentsimine/"
+    },
+    {
+     "number": "10.4",
+     "title": "Suurte ja pikaealiste süsteemide säilitamine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-04-suurte-ja-pikaealiste-susteemide-sailitamine/"
+    },
+    {
+     "number": "10.5",
+     "title": "Eetika, vastutus ja avalik huvi",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-05-eetika-vastutus-avalik-huvi/"
+    },
+    {
+     "number": "10.6",
+     "title": "Projektijuhtimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-06-projektijuhtimine/"
+    },
+    {
+     "number": "10.7",
+     "title": "Agiilne",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-07-agiilne/"
+    },
+    {
+     "number": "10.8",
+     "title": "Küpsusmudelid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-08-kupsusmudelid/"
+    },
+    {
+     "number": "10.9",
+     "title": "Innovatsioonipartnerlus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-09-innovatsioonipartnerlus/"
+    },
+    {
+     "number": "10.10",
+     "title": "Tarkvarainseneeria majandus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-10-tarkvarainseneeria-majandus/"
+    },
+    {
+     "number": "10.11",
+     "title": "Digitaalne suveräänsus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-11-digitaalne-suveraansus/"
+    },
+    {
+     "number": "10.12",
+     "title": "Avatud lähtekood versus suletud lähtekood",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-12-avatud-lahtekood-versus-suletud-lahtekood/"
+    },
+    {
+     "number": "10.13",
+     "title": "Organisatsioonidevaheline koostöö",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-13-organisatsioonidevaheline-koostoo/"
+    },
+    {
+     "number": "10.14",
+     "title": "Tootejuhtimine ja avastus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-14-tootejuhtimine-ja-avastus/"
+    },
+    {
+     "number": "10.15",
+     "title": "Hindamine ja prognoosimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-15-hindamine-ja-prognoosimine/"
+    },
+    {
+     "number": "10.16",
+     "title": "Sidusrühmade juhtimine ja suhtlus",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-16-sidusruhmade-juhtimine-ja-suhtlus/"
+    },
+    {
+     "number": "10.17",
+     "title": "Organisatsiooni muutuste juhtimine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-17-organisatsiooni-muutuste-juhtimine/"
+    },
+    {
+     "number": "10.18",
+     "title": "Avatud lähtekoodi programmikontor (OSPO) ja ülesvoolu panustamine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/10-18-avatud-lahtekoodi-programmikontor/"
+    },
+    {
+     "number": "11.0",
+     "title": "Sissejuhatus 11. ossa: Voog: avastus- ja tarnetorustikud",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/11-00-sissejuhatus-voog-avastus-ja-tarne/"
+    },
+    {
+     "number": "11.1",
+     "title": "Avastustorustik",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/11-01-avastustorustik/"
+    },
+    {
+     "number": "11.2",
+     "title": "Tarnetorustik",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/11-02-tarnetorustik/"
+    },
+    {
+     "number": "11.3",
+     "title": "Järjekorrateooria",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/11-03-jarjekorrateooria/"
+    },
+    {
+     "number": "11.4",
+     "title": "Eesmärgid ja võtmetulemused (OKR-id)",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/11-04-eesmargid-ja-votmetulemused/"
+    },
+    {
+     "number": "11.5",
+     "title": "Võtmetulemusnäitajad (KPI-d)",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/11-05-votmetulemusnaitajad/"
+    },
+    {
+     "number": "11.6",
+     "title": "Väärtusvoo kaardistamine ja viivituse hind",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/11-06-vaartusvoo-kaardistamine-ja-viivituse-hind/"
+    },
+    {
+     "number": "12.0",
+     "title": "Lisad",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/12-00-lisad/"
+    },
+    {
+     "number": "12.1",
+     "title": "Sõnastik",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/12-01-sonastik/"
+    },
+    {
+     "number": "12.2",
+     "title": "Kontrollnimekirjad",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/12-02-kontrollnimekirjad/"
+    },
+    {
+     "number": "12.3",
+     "title": "Mallid",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/12-03-mallid/"
+    },
+    {
+     "number": "12.4",
+     "title": "Küpsuse enesehindamine",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/12-04-kupsuse-enesehindamine/"
+    },
+    {
+     "number": "12.5",
+     "title": "Viited",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/12-05-viited/"
+    },
+    {
+     "number": "12.6",
+     "title": "Kasutuselevõtu teekaart",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/12-06-kasutuselevotu-teekaart/"
+    },
+    {
+     "number": "12.7",
+     "title": "Register",
+     "url": "https://software-engineering-guide.github.io/et-001/teemad/12-07-register/"
+    }
+   ]
   }
  ]
 }
