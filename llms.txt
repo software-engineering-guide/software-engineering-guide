@@ -252,6 +252,9 @@ The guide is published in several locales. The English locale below is the defau
 - [Deutsch (de-at)](https://software-engineering-guide.github.io/de-at/)
 - [ไทย (th-th)](https://software-engineering-guide.github.io/th-th/)
 - [ไทย (th-001)](https://software-engineering-guide.github.io/th-001/)
+- [Dansk - Danmark (da-dk)](https://software-engineering-guide.github.io/da-dk/)
+- [Français - Belgique (fr-be)](https://software-engineering-guide.github.io/fr-be/)
+- [اردو - پاکستان (ur-pk)](https://software-engineering-guide.github.io/ur-pk/)
 
 ## For contributors and agents
 
