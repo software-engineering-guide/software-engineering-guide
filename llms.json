@@ -46944,6 +46944,19 @@
      "url": "https://software-engineering-guide.github.io/bho-in/विषय/02-08-सॉफ्टवेयर-जरूरत/"
     }
    ]
+  },
+  {
+   "code": "et-ee",
+   "label": "Eesti - Eesti",
+   "home": "https://software-engineering-guide.github.io/et-ee/",
+   "topicsSegment": "teemad",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Sissejuhatus 1. ossa: inimesed",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-00-sissejuhatus-inimesed/"
+    }
+   ]
   }
  ]
 }
