@@ -47345,6 +47345,11 @@
      "number": "6.2",
      "title": "Masinõppe inseneeria (MLOps)",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-02-masinoppe-inseneeria-mlops/"
+    },
+    {
+     "number": "6.3",
+     "title": "Generatiivne tehisintellekt ja LLM-rakendused",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-03-generatiivne-tehisintellekt-ja-llm-rakendused/"
     }
    ]
   }
