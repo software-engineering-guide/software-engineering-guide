@@ -45871,6 +45871,11 @@
      "number": "9.1",
      "title": "Инженерство на надеждността на сайтове",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/09-01-инженерство-на-надеждността-на-сайтове/"
+    },
+    {
+     "number": "9.2",
+     "title": "Наблюдаемост и телеметрия",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/09-02-наблюдаемост-и-телеметрия/"
     }
    ]
   }
