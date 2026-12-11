@@ -47295,6 +47295,11 @@
      "number": "5.3",
      "title": "Ligipääsetavus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-03-ligipaasetavus/"
+    },
+    {
+     "number": "5.4",
+     "title": "Sisu- ja kommunikatsioonidisain",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-04-sisu-ja-kommunikatsioonidisain/"
     }
    ]
   }
