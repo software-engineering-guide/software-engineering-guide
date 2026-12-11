@@ -45641,6 +45641,11 @@
      "number": "4.5",
      "title": "Поверителност и защита на данните",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-05-поверителност-и-защита-на-данните/"
+    },
+    {
+     "number": "4.6",
+     "title": "Съответствие и управление",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-06-съответствие-и-управление/"
     }
    ]
   }
