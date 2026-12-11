@@ -47200,6 +47200,11 @@
      "number": "3.13",
      "title": "Võrgundus ja ühenduvus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-13-vorgundus-ja-uhenduvus/"
+    },
+    {
+     "number": "3.14",
+     "title": "Mitmikliendisus ja SaaS arhitektuur",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-14-mitmikliendisus-ja-saas-arhitektuur/"
     }
    ]
   }
