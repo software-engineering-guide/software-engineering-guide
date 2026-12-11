@@ -45601,6 +45601,11 @@
      "number": "3.15",
      "title": "Кеширане и доставка на съдържание",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-15-кеширане-и-доставка-на-съдържание/"
+    },
+    {
+     "number": "3.16",
+     "title": "API шлюзове и service mesh",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-16-api-шлюзове-и-service-mesh/"
     }
    ]
   }
