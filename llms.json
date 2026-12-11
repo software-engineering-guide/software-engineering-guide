@@ -45726,6 +45726,11 @@
      "number": "6.0",
      "title": "Въведение в Част 6: Изкуствен интелект",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/06-00-изкуствен-интелект/"
+    },
+    {
+     "number": "6.1",
+     "title": "AI стратегия и готовност",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/06-01-ai-стратегия-и-готовност/"
     }
    ]
   }
