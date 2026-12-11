@@ -47420,6 +47420,11 @@
      "number": "7.7",
      "title": "Andmemodelleerimine ja semantiline kiht",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-07-andmemodelleerimine-ja-semantiline-kiht/"
+    },
+    {
+     "number": "7.8",
+     "title": "Andmekvaliteet ja jälgitavus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-08-andmekvaliteet-ja-jalgitavus/"
     }
    ]
   }
