@@ -47305,6 +47305,11 @@
      "number": "5.5",
      "title": "Rahvusvahelistamine ja lokaliseerimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-05-rahvusvahelistamine-ja-lokaliseerimine/"
+    },
+    {
+     "number": "5.6",
+     "title": "Esirakenduse inseneeria",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-06-esirakenduse-inseneeria/"
     }
    ]
   }
