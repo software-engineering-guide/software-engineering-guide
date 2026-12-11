@@ -46006,6 +46006,11 @@
      "number": "11.0",
      "title": "Въведение в Част 11: Поток: конвейери за откриване и доставка",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/11-00-поток-откриване-и-доставка/"
+    },
+    {
+     "number": "11.1",
+     "title": "Конвейерът за откриване",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/11-01-конвейер-за-откриване/"
     }
    ]
   }
