@@ -45816,6 +45816,11 @@
      "number": "7.8",
      "title": "Качество и наблюдаемост на данните",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/07-08-качество-и-наблюдаемост-на-данните/"
+    },
+    {
+     "number": "7.9",
+     "title": "Управление на основни и референтни данни",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/07-09-управление-на-основни-и-референтни-данни/"
     }
    ]
   }
