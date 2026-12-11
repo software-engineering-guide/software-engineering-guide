@@ -47100,6 +47100,11 @@
      "number": "2.15",
      "title": "Silumine ja tõrkeotsing",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-15-silumine-ja-torkeotsing/"
+    },
+    {
+     "number": "2.16",
+     "title": "Jõudlusinseneeria",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-16-joudlusinseneeria/"
     }
    ]
   }
