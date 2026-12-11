@@ -45696,6 +45696,11 @@
      "number": "5.5",
      "title": "Интернационализация и локализация",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/05-05-интернационализация-и-локализация/"
+    },
+    {
+     "number": "5.6",
+     "title": "Фронтенд инженерство",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/05-06-фронтенд-инженерство/"
     }
    ]
   }
