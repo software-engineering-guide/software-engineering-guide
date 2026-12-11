@@ -47620,6 +47620,11 @@
      "number": "11.1",
      "title": "Avastustorustik",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/11-01-avastustorustik/"
+    },
+    {
+     "number": "11.2",
+     "title": "Tarnetorustik",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/11-02-tarnetorustik/"
     }
    ]
   }
