@@ -47495,6 +47495,11 @@
      "number": "9.4",
      "title": "Kulu, kestlikkus ja roheline tarkvara",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-04-kulu-kestlikkus-ja-roheline-tarkvara/"
+    },
+    {
+     "number": "9.5",
+     "title": "Katastroofitaaste ja talitluspidevus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-05-katastroofitaaste-ja-talitluspidevus/"
     }
    ]
   }
