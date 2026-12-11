@@ -47465,6 +47465,11 @@
      "number": "8.6",
      "title": "Väljalasete haldus ja progressiivne tarne",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-06-valjalasete-haldus-ja-progressiivne-tarne/"
+    },
+    {
+     "number": "8.7",
+     "title": "Ehitussüsteemid ja artefaktide haldus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-07-ehitussusteemid-ja-artefaktide-haldus/"
     }
    ]
   }
