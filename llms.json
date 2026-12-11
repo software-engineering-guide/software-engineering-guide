@@ -45756,6 +45756,11 @@
      "number": "6.6",
      "title": "AI инфраструктура и операции",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/06-06-ai-инфраструктура-и-операции/"
+    },
+    {
+     "number": "6.7",
+     "title": "AI агенти и агентни системи",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/06-07-ai-агенти-и-агентни-системи/"
     }
    ]
   }
