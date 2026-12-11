@@ -45376,6 +45376,11 @@
      "number": "1.6",
      "title": "Записи на решения",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/01-06-записи-на-решения/"
+    },
+    {
+     "number": "1.7",
+     "title": "Инженерни стандарти и изключения",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/01-07-инженерни-стандарти-и-изключения/"
     }
    ]
   }
