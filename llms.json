@@ -46078,6 +46078,749 @@
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/12-07-индекс/"
     }
    ]
+  },
+  {
+   "code": "bg-001",
+   "label": "Български",
+   "home": "https://software-engineering-guide.github.io/bg-001/",
+   "topicsSegment": "теми",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Въведение в Част 1: Хора",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-00-хора/"
+    },
+    {
+     "number": "1.1",
+     "title": "Ценности на софтуерното инженерство",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-01-ценности-на-софтуерното-инженерство/"
+    },
+    {
+     "number": "1.2",
+     "title": "Топологии на екипите и организационен дизайн",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-02-топологии-на-екипите-и-организационен-дизайн/"
+    },
+    {
+     "number": "1.3",
+     "title": "Роли, кариерни стълби и растеж",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-03-роли-кариерни-стълби-и-растеж/"
+    },
+    {
+     "number": "1.4",
+     "title": "Начини на работа",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-04-начини-на-работа/"
+    },
+    {
+     "number": "1.5",
+     "title": "Вземане на решения и управление",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-05-вземане-на-решения-и-управление/"
+    },
+    {
+     "number": "1.6",
+     "title": "Записи на решения",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-06-записи-на-решения/"
+    },
+    {
+     "number": "1.7",
+     "title": "Инженерни стандарти и изключения",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-07-инженерни-стандарти-и-изключения/"
+    },
+    {
+     "number": "1.8",
+     "title": "Наемане, интервюиране и въвеждане в работата",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-08-наемане-интервюиране-и-въвеждане-в-работата/"
+    },
+    {
+     "number": "1.9",
+     "title": "Разпределена и дистанционна работа",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-09-разпределена-и-дистанционна-работа/"
+    },
+    {
+     "number": "1.10",
+     "title": "Инженерна ефективност и продуктивност на разработчиците",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-10-инженерна-ефективност-и-продуктивност-на-разработчиците/"
+    },
+    {
+     "number": "1.11",
+     "title": "Инженерно управление",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-11-инженерно-управление/"
+    },
+    {
+     "number": "1.12",
+     "title": "Разнообразие, равенство, приобщаване и принадлежност",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-12-разнообразие-равенство-приобщаване-и-принадлежност/"
+    },
+    {
+     "number": "1.13",
+     "title": "Наставничество, коучинг и споделяне на знания",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/01-13-наставничество-коучинг-и-споделяне-на-знания/"
+    },
+    {
+     "number": "2.0",
+     "title": "Въведение в Част 2: Софтуерно програмиране",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-00-софтуерно-програмиране/"
+    },
+    {
+     "number": "2.1",
+     "title": "Стандарти и стил на кодиране",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-01-стандарти-и-стил-на-кодиране/"
+    },
+    {
+     "number": "2.2",
+     "title": "Принципи на софтуерния дизайн",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-02-принципи-на-софтуерния-дизайн/"
+    },
+    {
+     "number": "2.3",
+     "title": "API и дизайн на интерфейси",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-03-api-и-дизайн-на-интерфейси/"
+    },
+    {
+     "number": "2.4",
+     "title": "Стратегия за тестване",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-04-стратегия-за-тестване/"
+    },
+    {
+     "number": "2.5",
+     "title": "Преглед на кода и сътрудничество",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-05-преглед-на-кода-и-сътрудничество/"
+    },
+    {
+     "number": "2.6",
+     "title": "Контрол на версиите и управление на изходния код",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-06-контрол-на-версиите-и-управление-на-изходния-код/"
+    },
+    {
+     "number": "2.7",
+     "title": "Документация",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-07-документация/"
+    },
+    {
+     "number": "2.8",
+     "title": "Софтуерни изисквания",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-08-софтуерни-изисквания/"
+    },
+    {
+     "number": "2.9",
+     "title": "Софтуерно конструиране",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-09-софтуерно-конструиране/"
+    },
+    {
+     "number": "2.10",
+     "title": "Управление на софтуерната конфигурация",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-10-управление-на-софтуерната-конфигурация/"
+    },
+    {
+     "number": "2.11",
+     "title": "Софтуерно качество",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-11-софтуерно-качество/"
+    },
+    {
+     "number": "2.12",
+     "title": "Софтуерни модели и методи",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-12-софтуерни-модели-и-методи/"
+    },
+    {
+     "number": "2.13",
+     "title": "Изчислителни, математически и инженерни основи",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-13-изчислителни-математически-и-инженерни-основи/"
+    },
+    {
+     "number": "2.14",
+     "title": "Структура на проекта и хранилището",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-14-структура-на-проекта-и-хранилището/"
+    },
+    {
+     "number": "2.15",
+     "title": "Отстраняване на грешки и диагностика",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-15-отстраняване-на-грешки-и-диагностика/"
+    },
+    {
+     "number": "2.16",
+     "title": "Инженерство на производителността",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-16-инженерство-на-производителността/"
+    },
+    {
+     "number": "2.17",
+     "title": "Конкурентност и паралелизъм",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-17-конкурентност-и-паралелизъм/"
+    },
+    {
+     "number": "2.18",
+     "title": "Управление на зависимостите и веригата на доставки",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-18-управление-на-зависимостите-и-веригата-на-доставки/"
+    },
+    {
+     "number": "2.19",
+     "title": "Рефакториране и технически дълг",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-19-рефакториране-и-технически-дълг/"
+    },
+    {
+     "number": "2.20",
+     "title": "Обработка на грешки и модели за устойчивост",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-20-обработка-на-грешки-и-модели-за-устойчивост/"
+    },
+    {
+     "number": "2.21",
+     "title": "Типови системи и статичен анализ",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/02-21-типови-системи-и-статичен-анализ/"
+    },
+    {
+     "number": "3.0",
+     "title": "Въведение в Част 3: Системи",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-00-системи/"
+    },
+    {
+     "number": "3.1",
+     "title": "Основи на архитектурата",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-01-основи-на-архитектурата/"
+    },
+    {
+     "number": "3.2",
+     "title": "Архитектурни стилове и модели",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-02-архитектурни-стилове-и-модели/"
+    },
+    {
+     "number": "3.3",
+     "title": "Разпределени системи",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-03-разпределени-системи/"
+    },
+    {
+     "number": "3.4",
+     "title": "Архитектура на данните и съхранение",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-04-архитектура-на-данните-и-съхранение/"
+    },
+    {
+     "number": "3.5",
+     "title": "Мащабируемост, производителност и устойчивост",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-05-мащабируемост-производителност-и-устойчивост/"
+    },
+    {
+     "number": "3.6",
+     "title": "Модернизация на наследени системи",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-06-модернизация-на-наследени-системи/"
+    },
+    {
+     "number": "3.7",
+     "title": "Поддръжка на софтуера",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-07-поддръжка-на-софтуера/"
+    },
+    {
+     "number": "3.8",
+     "title": "Оперативна съвместимост и отворени стандарти",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-08-оперативна-съвместимост-и-отворени-стандарти/"
+    },
+    {
+     "number": "3.9",
+     "title": "Системно инженерство",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-09-системно-инженерство/"
+    },
+    {
+     "number": "3.10",
+     "title": "Вградени системи и системи в реално време",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-10-вградени-системи-и-системи-в-реално-време/"
+    },
+    {
+     "number": "3.11",
+     "title": "Облачна архитектура",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-11-облачна-архитектура/"
+    },
+    {
+     "number": "3.12",
+     "title": "Архитектура, водена от събития, и обмен на съобщения",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-12-архитектура-водена-от-събития-и-съобщения/"
+    },
+    {
+     "number": "3.13",
+     "title": "Мрежи и свързаност",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-13-мрежи-и-свързаност/"
+    },
+    {
+     "number": "3.14",
+     "title": "Многонаемателска и SaaS архитектура",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-14-многонаемателска-и-saas-архитектура/"
+    },
+    {
+     "number": "3.15",
+     "title": "Кеширане и доставка на съдържание",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-15-кеширане-и-доставка-на-съдържание/"
+    },
+    {
+     "number": "3.16",
+     "title": "API шлюзове и service mesh",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-16-api-шлюзове-и-service-mesh/"
+    },
+    {
+     "number": "3.17",
+     "title": "Търсене и извличане на информация",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/03-17-търсене-и-извличане-на-информация/"
+    },
+    {
+     "number": "4.0",
+     "title": "Въведение в Част 4: Сигурност",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-00-сигурност/"
+    },
+    {
+     "number": "4.1",
+     "title": "Основи и култура на сигурността",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-01-основи-и-култура-на-сигурността/"
+    },
+    {
+     "number": "4.2",
+     "title": "Сигурност на приложенията",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-02-сигурност-на-приложенията/"
+    },
+    {
+     "number": "4.3",
+     "title": "Сигурност на инфраструктурата и облака",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-03-сигурност-на-инфраструктурата-и-облака/"
+    },
+    {
+     "number": "4.4",
+     "title": "Операции по сигурността",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-04-операции-по-сигурността/"
+    },
+    {
+     "number": "4.5",
+     "title": "Поверителност и защита на данните",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-05-поверителност-и-защита-на-данните/"
+    },
+    {
+     "number": "4.6",
+     "title": "Съответствие и управление",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-06-съответствие-и-управление/"
+    },
+    {
+     "number": "4.7",
+     "title": "Управление на самоличност и достъп",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-07-управление-на-самоличност-и-достъп/"
+    },
+    {
+     "number": "4.8",
+     "title": "Криптография и управление на ключове",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-08-криптография-и-управление-на-ключове/"
+    },
+    {
+     "number": "4.9",
+     "title": "Жизнен цикъл на сигурна разработка",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-09-жизнен-цикъл-на-сигурна-разработка/"
+    },
+    {
+     "number": "4.10",
+     "title": "Тестване за проникване и червени екипи",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/04-10-тестване-за-проникване-и-червени-екипи/"
+    },
+    {
+     "number": "5.0",
+     "title": "Въведение в Част 5: UI/UX дизайн",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-00-ui-ux-дизайн/"
+    },
+    {
+     "number": "5.1",
+     "title": "Основи на потребителското преживяване",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-01-основи-на-потребителското-преживяване/"
+    },
+    {
+     "number": "5.2",
+     "title": "UI дизайн и дизайн системи",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-02-ui-дизайн-и-дизайн-системи/"
+    },
+    {
+     "number": "5.3",
+     "title": "Достъпност",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-03-достъпност/"
+    },
+    {
+     "number": "5.4",
+     "title": "Дизайн на съдържание и комуникация",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-04-дизайн-на-съдържание-и-комуникация/"
+    },
+    {
+     "number": "5.5",
+     "title": "Интернационализация и локализация",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-05-интернационализация-и-локализация/"
+    },
+    {
+     "number": "5.6",
+     "title": "Фронтенд инженерство",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-06-фронтенд-инженерство/"
+    },
+    {
+     "number": "5.7",
+     "title": "Разработка на мобилни приложения",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-07-разработка-на-мобилни-приложения/"
+    },
+    {
+     "number": "5.8",
+     "title": "Дизайн изследвания и тестване на ползваемостта",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-08-дизайн-изследвания-и-тестване-на-ползваемостта/"
+    },
+    {
+     "number": "5.9",
+     "title": "Дизайн на услуги",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-09-дизайн-на-услуги/"
+    },
+    {
+     "number": "5.10",
+     "title": "Дизайн на визуализация на данни",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/05-10-дизайн-на-визуализация-на-данни/"
+    },
+    {
+     "number": "6.0",
+     "title": "Въведение в Част 6: Изкуствен интелект",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/06-00-изкуствен-интелект/"
+    },
+    {
+     "number": "6.1",
+     "title": "AI стратегия и готовност",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/06-01-ai-стратегия-и-готовност/"
+    },
+    {
+     "number": "6.2",
+     "title": "Инженерство на машинното обучение (MLOps)",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/06-02-инженерство-на-машинното-обучение/"
+    },
+    {
+     "number": "6.3",
+     "title": "Генеративен AI и приложения с LLM",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/06-03-генеративен-ai-и-приложения-с-llm/"
+    },
+    {
+     "number": "6.4",
+     "title": "Разработка на софтуер с помощта на AI",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/06-04-разработка-на-софтуер-с-помощта-на-ai/"
+    },
+    {
+     "number": "6.5",
+     "title": "Отговорен и достоверен AI",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/06-05-отговорен-и-достоверен-ai/"
+    },
+    {
+     "number": "6.6",
+     "title": "AI инфраструктура и операции",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/06-06-ai-инфраструктура-и-операции/"
+    },
+    {
+     "number": "6.7",
+     "title": "AI агенти и агентни системи",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/06-07-ai-агенти-и-агентни-системи/"
+    },
+    {
+     "number": "6.8",
+     "title": "Оценка и тестване на AI",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/06-08-оценка-и-тестване-на-ai/"
+    },
+    {
+     "number": "6.9",
+     "title": "Инженеринг на подкани и проектиране на контекст",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/06-09-инженеринг-на-подкани-и-проектиране-на-контекст/"
+    },
+    {
+     "number": "7.0",
+     "title": "Въведение в част 7: Данни, аналитика и прозрения",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/07-00-данни-аналитика-и-прозрения/"
+    },
+    {
+     "number": "7.1",
+     "title": "Стратегия и управление на данните",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/07-01-стратегия-и-управление-на-данните/"
+    },
+    {
+     "number": "7.2",
+     "title": "Инженерство на данните",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/07-02-инженерство-на-данните/"
+    },
+    {
+     "number": "7.3",
+     "title": "Аналитика и бизнес разузнаване",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/07-03-аналитика-и-бизнес-разузнаване/"
+    },
+    {
+     "number": "7.4",
+     "title": "Продуктови аналитики и експериментиране",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/07-04-продуктови-аналитики-и-експериментиране/"
+    },
+    {
+     "number": "7.5",
+     "title": "Наука за решенията и култура, информирана от данни",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/07-05-наука-за-решенията-и-култура-информирана-от-данни/"
+    },
+    {
+     "number": "7.6",
+     "title": "Данни в реално време и потокова обработка",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/07-06-данни-в-реално-време-и-потокова-обработка/"
+    },
+    {
+     "number": "7.7",
+     "title": "Моделиране на данни и семантичен слой",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/07-07-моделиране-на-данни-и-семантичен-слой/"
+    },
+    {
+     "number": "7.8",
+     "title": "Качество и наблюдаемост на данните",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/07-08-качество-и-наблюдаемост-на-данните/"
+    },
+    {
+     "number": "7.9",
+     "title": "Управление на основни и референтни данни",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/07-09-управление-на-основни-и-референтни-данни/"
+    },
+    {
+     "number": "8.0",
+     "title": "Въведение в част 8: Автоматизация",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/08-00-автоматизация/"
+    },
+    {
+     "number": "8.1",
+     "title": "CI/CD и доставка",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/08-01-ci-cd-и-доставка/"
+    },
+    {
+     "number": "8.2",
+     "title": "Инфраструктура като код и конфигурация",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/08-02-инфраструктура-като-код-и-конфигурация/"
+    },
+    {
+     "number": "8.3",
+     "title": "Контейнери, оркестрация и cloud-native",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/08-03-контейнери-оркестрация-и-cloud-native/"
+    },
+    {
+     "number": "8.4",
+     "title": "Платформено инженерство и опит на разработчиците",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/08-04-платформено-инженерство-и-опит-на-разработчиците/"
+    },
+    {
+     "number": "8.5",
+     "title": "Автоматизация на тестове и процеси",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/08-05-автоматизация-на-тестове-и-процеси/"
+    },
+    {
+     "number": "8.6",
+     "title": "Управление на релийзи и прогресивна доставка",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/08-06-управление-на-релийзи-и-прогресивна-доставка/"
+    },
+    {
+     "number": "8.7",
+     "title": "Системи за изграждане и управление на артефакти",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/08-07-системи-за-изграждане-и-управление-на-артефакти/"
+    },
+    {
+     "number": "9.0",
+     "title": "Въведение в част 9: Операции, надеждност и наблюдаемост",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/09-00-операции-и-надеждност/"
+    },
+    {
+     "number": "9.1",
+     "title": "Инженерство на надеждността на сайтове",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/09-01-инженерство-на-надеждността-на-сайтове/"
+    },
+    {
+     "number": "9.2",
+     "title": "Наблюдаемост и телеметрия",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/09-02-наблюдаемост-и-телеметрия/"
+    },
+    {
+     "number": "9.3",
+     "title": "Управление на инциденти",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/09-03-управление-на-инциденти/"
+    },
+    {
+     "number": "9.4",
+     "title": "Разход, устойчивост и зелен софтуер",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/09-04-разход-устойчивост-и-зелен-софтуер/"
+    },
+    {
+     "number": "9.5",
+     "title": "Възстановяване след бедствия и непрекъснатост на бизнеса",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/09-05-възстановяване-след-бедствия-и-непрекъснатост-на-бизнеса/"
+    },
+    {
+     "number": "9.6",
+     "title": "Инженерство на хаоса и тестване на устойчивостта",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/09-06-инженерство-на-хаоса-и-тестване-на-устойчивостта/"
+    },
+    {
+     "number": "9.7",
+     "title": "Планиране на капацитет и прогнозиране на търсенето",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/09-07-планиране-на-капацитет-и-прогнозиране-на-търсенето/"
+    },
+    {
+     "number": "9.8",
+     "title": "Дежурства и оперативна готовност",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/09-08-дежурства-и-оперативна-готовност/"
+    },
+    {
+     "number": "10.0",
+     "title": "Въведение в част 10: Управление на проекти, продукти и програми",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-00-управление-на-проекти-продукти-и-програми/"
+    },
+    {
+     "number": "10.1",
+     "title": "Управление на портфейл и програми",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-01-управление-на-портфейл-и-програми/"
+    },
+    {
+     "number": "10.2",
+     "title": "Риск, одит и увереност",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-02-риск-одит-и-увереност/"
+    },
+    {
+     "number": "10.3",
+     "title": "Поръчки, отворен код и лицензиране",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-03-поръчки-отворен-код-и-лицензиране/"
+    },
+    {
+     "number": "10.4",
+     "title": "Поддържане на големи и дългоживеещи системи",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-04-поддържане-на-големи-и-дългоживеещи-системи/"
+    },
+    {
+     "number": "10.5",
+     "title": "Етика, отчетност и обществен интерес",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-05-етика-отчетност-и-обществен-интерес/"
+    },
+    {
+     "number": "10.6",
+     "title": "Управление на проекти",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-06-управление-на-проекти/"
+    },
+    {
+     "number": "10.7",
+     "title": "Agile",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-07-agile/"
+    },
+    {
+     "number": "10.8",
+     "title": "Модели на зрялост",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-08-модели-на-зрялост/"
+    },
+    {
+     "number": "10.9",
+     "title": "Партньорство за иновации",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-09-партньорство-за-иновации/"
+    },
+    {
+     "number": "10.10",
+     "title": "Икономика на софтуерното инженерство",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-10-икономика-на-софтуерното-инженерство/"
+    },
+    {
+     "number": "10.11",
+     "title": "Дигитален суверенитет",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-11-дигитален-суверенитет/"
+    },
+    {
+     "number": "10.12",
+     "title": "Отворен срещу затворен код",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-12-отворен-срещу-затворен-код/"
+    },
+    {
+     "number": "10.13",
+     "title": "Сътрудничество между организации",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-13-сътрудничество-между-организации/"
+    },
+    {
+     "number": "10.14",
+     "title": "Управление на продукти и откриване",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-14-управление-на-продукти-и-откриване/"
+    },
+    {
+     "number": "10.15",
+     "title": "Оценяване и прогнозиране",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-15-оценяване-и-прогнозиране/"
+    },
+    {
+     "number": "10.16",
+     "title": "Управление на заинтересованите и комуникация",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-16-управление-на-заинтересованите-и-комуникация/"
+    },
+    {
+     "number": "10.17",
+     "title": "Управление на организационните промени",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-17-управление-на-организационните-промени/"
+    },
+    {
+     "number": "10.18",
+     "title": "Офис за програми с отворен код (OSPO) и принос нагоре",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/10-18-офис-за-програми-с-отворен-код-и-принос-нагоре/"
+    },
+    {
+     "number": "11.0",
+     "title": "Въведение в Част 11: Поток: конвейери за откриване и доставка",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/11-00-поток-откриване-и-доставка/"
+    },
+    {
+     "number": "11.1",
+     "title": "Конвейерът за откриване",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/11-01-конвейер-за-откриване/"
+    },
+    {
+     "number": "11.2",
+     "title": "Конвейерът за доставка",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/11-02-конвейер-за-доставка/"
+    },
+    {
+     "number": "11.3",
+     "title": "Теория на опашките",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/11-03-теория-на-опашките/"
+    },
+    {
+     "number": "11.4",
+     "title": "Цели и ключови резултати (OKR)",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/11-04-цели-и-ключови-резултати/"
+    },
+    {
+     "number": "11.5",
+     "title": "Ключови показатели за изпълнение (KPI)",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/11-05-ключови-показатели-за-изпълнение/"
+    },
+    {
+     "number": "11.6",
+     "title": "Картографиране на потока на стойност и цена на забавянето",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/11-06-картографиране-на-потока-на-стойност-и-цена-на-забавянето/"
+    },
+    {
+     "number": "12.0",
+     "title": "Приложения",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/12-00-приложения/"
+    },
+    {
+     "number": "12.1",
+     "title": "Речник",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/12-01-речник/"
+    },
+    {
+     "number": "12.2",
+     "title": "Чеклисти",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/12-02-чеклисти/"
+    },
+    {
+     "number": "12.3",
+     "title": "Шаблони",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/12-03-шаблони/"
+    },
+    {
+     "number": "12.4",
+     "title": "Самооценка на зрялостта",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/12-04-самооценка-на-зрялостта/"
+    },
+    {
+     "number": "12.5",
+     "title": "Източници",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/12-05-източници/"
+    },
+    {
+     "number": "12.6",
+     "title": "Пътна карта за приемане",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/12-06-пътна-карта-за-приемане/"
+    },
+    {
+     "number": "12.7",
+     "title": "Индекс",
+     "url": "https://software-engineering-guide.github.io/bg-001/теми/12-07-индекс/"
+    }
+   ]
   }
  ]
 }
