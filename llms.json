@@ -47080,6 +47080,11 @@
      "number": "2.11",
      "title": "Tarkvara kvaliteet",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-11-tarkvara-kvaliteet/"
+    },
+    {
+     "number": "2.12",
+     "title": "Tarkvaramudelid ja -meetodid",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-12-tarkvaramudelid-ja-meetodid/"
     }
    ]
   }
