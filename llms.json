@@ -45751,6 +45751,11 @@
      "number": "6.5",
      "title": "Отговорен и достоверен AI",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/06-05-отговорен-и-достоверен-ai/"
+    },
+    {
+     "number": "6.6",
+     "title": "AI инфраструктура и операции",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/06-06-ai-инфраструктура-и-операции/"
     }
    ]
   }
