@@ -47175,6 +47175,11 @@
      "number": "3.8",
      "title": "Koostalitlusvõime ja avatud standardid",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-08-koostalitlusvoime-ja-avatud-standardid/"
+    },
+    {
+     "number": "3.9",
+     "title": "Süsteemiinseneeria",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-09-susteemiinseneeria/"
     }
    ]
   }
