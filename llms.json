@@ -47660,6 +47660,11 @@
      "number": "12.2",
      "title": "Kontrollnimekirjad",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/12-02-kontrollnimekirjad/"
+    },
+    {
+     "number": "12.3",
+     "title": "Mallid",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/12-03-mallid/"
     }
    ]
   }
