@@ -47040,6 +47040,11 @@
      "number": "2.3",
      "title": "API-d ja liideste kavandamine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-03-api-d-ja-liideste-kavandamine/"
+    },
+    {
+     "number": "2.4",
+     "title": "Testimisstrateegia",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-04-testimisstrateegia/"
     }
    ]
   }
