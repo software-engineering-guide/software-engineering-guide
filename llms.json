@@ -45586,6 +45586,11 @@
      "number": "3.12",
      "title": "Архитектура, водена от събития, и обмен на съобщения",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-12-архитектура-водена-от-събития-и-съобщения/"
+    },
+    {
+     "number": "3.13",
+     "title": "Мрежи и свързаност",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-13-мрежи-и-свързаност/"
     }
    ]
   }
