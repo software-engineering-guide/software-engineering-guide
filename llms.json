@@ -47380,6 +47380,11 @@
      "number": "6.9",
      "title": "Viiba inseneeria ja kontekstidisain",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-09-viiba-inseneeria-ja-kontekstidisain/"
+    },
+    {
+     "number": "7.0",
+     "title": "Sissejuhatus 7. ossa: andmed, analüütika ja sisenägemus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-00-sissejuhatus-andmed-analuutika-ja-sisenagemus/"
     }
    ]
   }
