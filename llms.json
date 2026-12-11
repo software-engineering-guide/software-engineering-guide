@@ -47460,6 +47460,11 @@
      "number": "8.5",
      "title": "Testi- ja protsessiautomatiseerimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-05-testi-ja-protsessiautomatiseerimine/"
+    },
+    {
+     "number": "8.6",
+     "title": "Väljalasete haldus ja progressiivne tarne",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-06-valjalasete-haldus-ja-progressiivne-tarne/"
     }
    ]
   }
