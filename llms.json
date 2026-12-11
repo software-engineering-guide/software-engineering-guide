@@ -47590,6 +47590,11 @@
      "number": "10.14",
      "title": "Tootejuhtimine ja avastus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-14-tootejuhtimine-ja-avastus/"
+    },
+    {
+     "number": "10.15",
+     "title": "Hindamine ja prognoosimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-15-hindamine-ja-prognoosimine/"
     }
    ]
   }
