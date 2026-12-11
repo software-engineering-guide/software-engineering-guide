@@ -47270,6 +47270,11 @@
      "number": "4.9",
      "title": "Turvaline tarkvaraarenduse elutsükkel",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-09-turvaline-tarkvaraarenduse-elutsukkel/"
+    },
+    {
+     "number": "4.10",
+     "title": "Läbiviimistestimine ja punane meeskond",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-10-labiviimistestimine-ja-punane-meeskond/"
     }
    ]
   }
