@@ -45711,6 +45711,11 @@
      "number": "5.8",
      "title": "Дизайн изследвания и тестване на ползваемостта",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/05-08-дизайн-изследвания-и-тестване-на-ползваемостта/"
+    },
+    {
+     "number": "5.9",
+     "title": "Дизайн на услуги",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/05-09-дизайн-на-услуги/"
     }
    ]
   }
