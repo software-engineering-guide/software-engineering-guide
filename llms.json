@@ -45661,6 +45661,11 @@
      "number": "4.9",
      "title": "Жизнен цикъл на сигурна разработка",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-09-жизнен-цикъл-на-сигурна-разработка/"
+    },
+    {
+     "number": "4.10",
+     "title": "Тестване за проникване и червени екипи",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-10-тестване-за-проникване-и-червени-екипи/"
     }
    ]
   }
