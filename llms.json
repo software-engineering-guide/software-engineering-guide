@@ -47645,6 +47645,11 @@
      "number": "11.6",
      "title": "Väärtusvoo kaardistamine ja viivituse hind",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/11-06-vaartusvoo-kaardistamine-ja-viivituse-hind/"
+    },
+    {
+     "number": "12.0",
+     "title": "Lisad",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/12-00-lisad/"
     }
    ]
   }
