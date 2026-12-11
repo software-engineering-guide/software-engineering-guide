@@ -47474,7 +47474,12 @@
     {
      "number": "9.0",
      "title": "Sissejuhatus 9. ossa: operatsioonid, töökindlus ja jälgitavus",
-     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-00-sissejuhatus-operatsioonid-ja-toökindlus/"
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-00-sissejuhatus-operatsioonid-tookindlus-ja-jalgitavus/"
+    },
+    {
+     "number": "9.1",
+     "title": "Töökindlusinseneeria (SRE)",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-01-tookindlusinseneeria/"
     }
    ]
   }
