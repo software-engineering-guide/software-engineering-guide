@@ -45451,6 +45451,16 @@
      "number": "2.7",
      "title": "Документация",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-07-документация/"
+    },
+    {
+     "number": "2.8",
+     "title": "Софтуерни изисквания",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-08-софтуерни-изисквания/"
+    },
+    {
+     "number": "2.9",
+     "title": "Софтуерно конструиране",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-09-софтуерно-конструиране/"
     }
    ]
   }
