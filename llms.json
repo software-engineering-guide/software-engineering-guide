@@ -45841,6 +45841,11 @@
      "number": "8.3",
      "title": "Контейнери, оркестрация и cloud-native",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/08-03-контейнери-оркестрация-и-cloud-native/"
+    },
+    {
+     "number": "8.4",
+     "title": "Платформено инженерство и опит на разработчиците",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/08-04-платформено-инженерство-и-опит-на-разработчиците/"
     }
    ]
   }
