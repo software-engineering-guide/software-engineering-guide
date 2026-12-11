@@ -45761,6 +45761,11 @@
      "number": "6.7",
      "title": "AI агенти и агентни системи",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/06-07-ai-агенти-и-агентни-системи/"
+    },
+    {
+     "number": "6.8",
+     "title": "Оценка и тестване на AI",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/06-08-оценка-и-тестване-на-ai/"
     }
    ]
   }
