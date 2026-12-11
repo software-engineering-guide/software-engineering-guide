@@ -47180,6 +47180,11 @@
      "number": "3.9",
      "title": "Süsteemiinseneeria",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-09-susteemiinseneeria/"
+    },
+    {
+     "number": "3.10",
+     "title": "Sardsüsteemid ja reaalajasüsteemid",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-10-sardsusteemid-ja-reaalajasusteemid/"
     }
    ]
   }
