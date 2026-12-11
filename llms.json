@@ -47500,6 +47500,11 @@
      "number": "9.5",
      "title": "Katastroofitaaste ja talitluspidevus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-05-katastroofitaaste-ja-talitluspidevus/"
+    },
+    {
+     "number": "9.6",
+     "title": "Kaoseinseneeria ja vastupidavuse testimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-06-kaoseinseneeria-ja-vastupidavuse-testimine/"
     }
    ]
   }
