@@ -47030,6 +47030,11 @@
      "number": "2.1",
      "title": "Kodeerimisstandardid ja stiil",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-01-kodeerimisstandardid-ja-stiil/"
+    },
+    {
+     "number": "2.2",
+     "title": "Tarkvara kavandamise põhimõtted",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-02-tarkvara-kavandamise-pohimotted/"
     }
    ]
   }
