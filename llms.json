@@ -46995,6 +46995,11 @@
      "number": "1.8",
      "title": "Värbamine, intervjueerimine ja sisseelamine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-08-varbamine-intervjueerimine-ja-sisseelamine/"
+    },
+    {
+     "number": "1.9",
+     "title": "Hajutatud ja kaugtöö",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-09-hajutatud-ja-kaugtoo/"
     }
    ]
   }
