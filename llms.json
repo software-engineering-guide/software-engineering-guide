@@ -47350,6 +47350,11 @@
      "number": "6.3",
      "title": "Generatiivne tehisintellekt ja LLM-rakendused",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-03-generatiivne-tehisintellekt-ja-llm-rakendused/"
+    },
+    {
+     "number": "6.4",
+     "title": "Tehisintellekti abil tarkvaraarendus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-04-tehisintellekti-abil-tarkvaraarendus/"
     }
    ]
   }
