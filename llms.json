@@ -47125,6 +47125,11 @@
      "number": "2.20",
      "title": "Veakäsitlus ja vastupidavusmustrid",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-20-veakasitlus-ja-vastupidavusmustrid/"
+    },
+    {
+     "number": "2.21",
+     "title": "Tüübisüsteemid ja staatiline analüüs",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-21-tuubisusteemid-ja-staatiline-analuus/"
     }
    ]
   }
