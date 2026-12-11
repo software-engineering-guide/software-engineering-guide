@@ -45491,6 +45491,11 @@
      "number": "2.15",
      "title": "Отстраняване на грешки и диагностика",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-15-отстраняване-на-грешки-и-диагностика/"
+    },
+    {
+     "number": "2.16",
+     "title": "Инженерство на производителността",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-16-инженерство-на-производителността/"
     }
    ]
   }
