@@ -47455,6 +47455,11 @@
      "number": "8.4",
      "title": "Platvormiinseneeria ja arendajakogemus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-04-platvormiinseneeria-ja-arendajakogemus/"
+    },
+    {
+     "number": "8.5",
+     "title": "Testi- ja protsessiautomatiseerimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-05-testi-ja-protsessiautomatiseerimine/"
     }
    ]
   }
