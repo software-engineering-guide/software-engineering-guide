@@ -47035,6 +47035,11 @@
      "number": "2.2",
      "title": "Tarkvara kavandamise põhimõtted",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-02-tarkvara-kavandamise-pohimotted/"
+    },
+    {
+     "number": "2.3",
+     "title": "API-d ja liideste kavandamine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-03-api-d-ja-liideste-kavandamine/"
     }
    ]
   }
