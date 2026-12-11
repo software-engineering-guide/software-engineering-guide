@@ -47315,6 +47315,11 @@
      "number": "5.7",
      "title": "Mobiilirakenduste arendus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-07-mobiilirakenduste-arendus/"
+    },
+    {
+     "number": "5.8",
+     "title": "Disainiuuringud ja kasutatavuse testimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-08-disaini-uuringud-ja-kasutatavuse-testimine/"
     }
    ]
   }
