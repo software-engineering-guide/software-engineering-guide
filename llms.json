@@ -45441,6 +45441,16 @@
      "number": "2.5",
      "title": "Преглед на кода и сътрудничество",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-05-преглед-на-кода-и-сътрудничество/"
+    },
+    {
+     "number": "2.6",
+     "title": "Контрол на версиите и управление на изходния код",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-06-контрол-на-версиите-и-управление-на-изходния-код/"
+    },
+    {
+     "number": "2.7",
+     "title": "Документация",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-07-документация/"
     }
    ]
   }
