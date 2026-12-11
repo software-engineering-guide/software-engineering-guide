@@ -45826,6 +45826,11 @@
      "number": "8.0",
      "title": "Въведение в част 8: Автоматизация",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/08-00-автоматизация/"
+    },
+    {
+     "number": "8.1",
+     "title": "CI/CD и доставка",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/08-01-ci-cd-и-доставка/"
     }
    ]
   }
