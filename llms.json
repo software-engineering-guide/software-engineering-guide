@@ -47530,6 +47530,11 @@
      "number": "10.2",
      "title": "Risk, audit ja tagatis",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-02-risk-audit-ja-tagatis/"
+    },
+    {
+     "number": "10.3",
+     "title": "Hange, avatud lähtekood ja litsentsimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-03-hange-avatud-lahtekood-ja-litsentsimine/"
     }
    ]
   }
