@@ -47095,6 +47095,11 @@
      "number": "2.14",
      "title": "Projekti ja hoidla struktuur",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-14-projekti-ja-hoidla-struktuur/"
+    },
+    {
+     "number": "2.15",
+     "title": "Silumine ja tõrkeotsing",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-15-silumine-ja-torkeotsing/"
     }
    ]
   }
