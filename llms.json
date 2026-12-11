@@ -47195,6 +47195,11 @@
      "number": "3.12",
      "title": "Sündmuspõhine arhitektuur ja sõnumside",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-12-sundmuspohine-arhitektuur-ja-sonumside/"
+    },
+    {
+     "number": "3.13",
+     "title": "Võrgundus ja ühenduvus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-13-vorgundus-ja-uhenduvus/"
     }
    ]
   }
