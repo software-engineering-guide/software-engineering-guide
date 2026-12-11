@@ -47390,6 +47390,11 @@
      "number": "7.1",
      "title": "Andmestrateegia ja valitsemine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-01-andmestrateegia-ja-valitsemine/"
+    },
+    {
+     "number": "7.2",
+     "title": "Andmeinseneeria",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-02-andmeinseneeria/"
     }
    ]
   }
