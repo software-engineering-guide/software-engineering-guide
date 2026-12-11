@@ -47415,6 +47415,11 @@
      "number": "7.6",
      "title": "Reaalajas ja voogedastatavad andmed",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-06-reaalajas-ja-voogedastatavad-andmed/"
+    },
+    {
+     "number": "7.7",
+     "title": "Andmemodelleerimine ja semantiline kiht",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-07-andmemodelleerimine-ja-semantiline-kiht/"
     }
    ]
   }
