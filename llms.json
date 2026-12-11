@@ -46051,6 +46051,11 @@
      "number": "12.2",
      "title": "Чеклисти",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/12-02-чеклисти/"
+    },
+    {
+     "number": "12.3",
+     "title": "Шаблони",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/12-03-шаблони/"
     }
    ]
   }
