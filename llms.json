@@ -47330,6 +47330,11 @@
      "number": "5.10",
      "title": "Andmete visualiseerimise disain",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-10-andmete-visualiseerimise-disain/"
+    },
+    {
+     "number": "6.0",
+     "title": "Sissejuhatus 6. ossa: tehisintellekt",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-00-sissejuhatus-tehisintellekt/"
     }
    ]
   }
