@@ -46917,6 +46917,11 @@
      "number": "2.3",
      "title": "API आ interface डिजाइन",
      "url": "https://software-engineering-guide.github.io/bho-in/विषय/02-03-API-आ-इंटरफेस-डिजाइन/"
+    },
+    {
+     "number": "2.4",
+     "title": "टेस्टिंग रणनीति",
+     "url": "https://software-engineering-guide.github.io/bho-in/विषय/02-04-टेस्टिंग-रणनीति/"
     }
    ]
   }
