@@ -47540,6 +47540,11 @@
      "number": "10.4",
      "title": "Suurte ja pikaealiste süsteemide säilitamine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-04-suurte-ja-pikaealiste-susteemide-sailitamine/"
+    },
+    {
+     "number": "10.5",
+     "title": "Eetika, vastutus ja avalik huvi",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-05-eetika-vastutus-avalik-huvi/"
     }
    ]
   }
