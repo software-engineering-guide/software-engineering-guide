@@ -47140,6 +47140,11 @@
      "number": "3.1",
      "title": "Arhitektuuri alused",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-01-arhitektuuri-alused/"
+    },
+    {
+     "number": "3.2",
+     "title": "Arhitektuuristiilid ja -mustrid",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-02-arhitektuuristiilid-ja-mustrid/"
     }
    ]
   }
