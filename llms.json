@@ -47370,6 +47370,11 @@
      "number": "6.7",
      "title": "Tehisintellekti agendid ja agentsed süsteemid",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-07-tehisintellekti-agendid-ja-agentsed-susteemid/"
+    },
+    {
+     "number": "6.8",
+     "title": "Tehisintellekti hindamine ja testimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-08-tehisintellekti-hindamine-ja-testimine/"
     }
    ]
   }
