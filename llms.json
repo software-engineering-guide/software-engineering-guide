@@ -47260,6 +47260,11 @@
      "number": "4.7",
      "title": "Identiteedi- ja juurdepääsuhaldus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-07-identiteedi-ja-juurdepaasuhaldus/"
+    },
+    {
+     "number": "4.8",
+     "title": "Krüptograafia ja võtmehaldus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-08-kruptograafia-ja-votmehaldus/"
     }
    ]
   }
