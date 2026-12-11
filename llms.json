@@ -47065,6 +47065,11 @@
      "number": "2.8",
      "title": "Tarkvaranõuded",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-08-tarkvaranouded/"
+    },
+    {
+     "number": "2.9",
+     "title": "Tarkvara konstrueerimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-09-tarkvara-konstrueerimine/"
     }
    ]
   }
