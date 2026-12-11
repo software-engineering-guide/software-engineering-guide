@@ -46011,6 +46011,11 @@
      "number": "11.1",
      "title": "Конвейерът за откриване",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/11-01-конвейер-за-откриване/"
+    },
+    {
+     "number": "11.2",
+     "title": "Конвейерът за доставка",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/11-02-конвейер-за-доставка/"
     }
    ]
   }
