@@ -47115,6 +47115,11 @@
      "number": "2.18",
      "title": "Sõltuvuste ja tarneahela haldamine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-18-soltuvuste-ja-tarneahela-haldamine/"
+    },
+    {
+     "number": "2.19",
+     "title": "Refaktoreerimine ja tehniline võlg",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-19-refaktoreerimine-ja-tehniline-volg/"
     }
    ]
   }
