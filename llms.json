@@ -45606,6 +45606,11 @@
      "number": "3.16",
      "title": "API шлюзове и service mesh",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-16-api-шлюзове-и-service-mesh/"
+    },
+    {
+     "number": "3.17",
+     "title": "Търсене и извличане на информация",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-17-търсене-и-извличане-на-информация/"
     }
    ]
   }
