@@ -47000,6 +47000,11 @@
      "number": "1.9",
      "title": "Hajutatud ja kaugtöö",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-09-hajutatud-ja-kaugtoo/"
+    },
+    {
+     "number": "1.10",
+     "title": "Inseneritöö tulemuslikkus ja arendajate tootlikkus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-10-inseneritoo-tulemuslikkus-ja-arendajate-tootlikkus/"
     }
    ]
   }
