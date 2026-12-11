@@ -47655,6 +47655,11 @@
      "number": "12.1",
      "title": "Sõnastik",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/12-01-sonastik/"
+    },
+    {
+     "number": "12.2",
+     "title": "Kontrollnimekirjad",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/12-02-kontrollnimekirjad/"
     }
    ]
   }
