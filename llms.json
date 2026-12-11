@@ -45646,6 +45646,11 @@
      "number": "4.6",
      "title": "Съответствие и управление",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-06-съответствие-и-управление/"
+    },
+    {
+     "number": "4.7",
+     "title": "Управление на самоличност и достъп",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-07-управление-на-самоличност-и-достъп/"
     }
    ]
   }
