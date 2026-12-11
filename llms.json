@@ -47510,6 +47510,11 @@
      "number": "9.7",
      "title": "Mahutavuse planeerimine ja nõudluse prognoosimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-07-mahutavuse-planeerimine-ja-nouduse-prognoosimine/"
+    },
+    {
+     "number": "9.8",
+     "title": "Valve ja operatiivne valmisolek",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-08-valve-ja-operatiivne-valmisolek/"
     }
    ]
   }
