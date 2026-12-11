@@ -47240,6 +47240,11 @@
      "number": "4.3",
      "title": "Taristu ja pilveturve",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-03-taristu-ja-pilveturve/"
+    },
+    {
+     "number": "4.4",
+     "title": "Turvaoperatsioonid",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-04-turvaoperatsioonid/"
     }
    ]
   }
