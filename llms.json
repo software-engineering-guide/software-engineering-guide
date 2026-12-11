@@ -45496,6 +45496,11 @@
      "number": "2.16",
      "title": "Инженерство на производителността",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-16-инженерство-на-производителността/"
+    },
+    {
+     "number": "2.17",
+     "title": "Конкурентност и паралелизъм",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-17-конкурентност-и-паралелизъм/"
     }
    ]
   }
