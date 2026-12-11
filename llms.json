@@ -47020,6 +47020,11 @@
      "number": "1.13",
      "title": "Mentorlus, juhendamine ja teadmiste jagamine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-13-mentorlus-juhendamine-ja-teadmiste-jagamine/"
+    },
+    {
+     "number": "2.0",
+     "title": "Sissejuhatus 2. ossa: tarkvara programmeerimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-00-sissejuhatus-tarkvara-programmeerimine/"
     }
    ]
   }
