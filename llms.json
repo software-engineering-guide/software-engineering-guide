@@ -47325,6 +47325,11 @@
      "number": "5.9",
      "title": "Teenusedisain",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-09-teenusedisain/"
+    },
+    {
+     "number": "5.10",
+     "title": "Andmete visualiseerimise disain",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-10-andmete-visualiseerimise-disain/"
     }
    ]
   }
