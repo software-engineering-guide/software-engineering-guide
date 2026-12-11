@@ -47470,6 +47470,11 @@
      "number": "8.7",
      "title": "Ehitussüsteemid ja artefaktide haldus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-07-ehitussusteemid-ja-artefaktide-haldus/"
+    },
+    {
+     "number": "9.0",
+     "title": "Sissejuhatus 9. ossa: operatsioonid, töökindlus ja jälgitavus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-00-sissejuhatus-operatsioonid-ja-toökindlus/"
     }
    ]
   }
