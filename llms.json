@@ -47400,6 +47400,11 @@
      "number": "7.3",
      "title": "Analüütika ja ärianalüüs",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-03-analuutika-ja-arianaluus/"
+    },
+    {
+     "number": "7.4",
+     "title": "Tooteanalüütika ja eksperimenteerimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/07-04-tooteanaluutika-ja-eksperimenteerimine/"
     }
    ]
   }
