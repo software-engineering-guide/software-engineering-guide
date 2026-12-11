@@ -45536,6 +45536,11 @@
      "number": "3.2",
      "title": "Архитектурни стилове и модели",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-02-архитектурни-стилове-и-модели/"
+    },
+    {
+     "number": "3.3",
+     "title": "Разпределени системи",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-03-разпределени-системи/"
     }
    ]
   }
