@@ -47440,6 +47440,11 @@
      "number": "8.1",
      "title": "CI/CD ja tarne",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-01-ci-cd-ja-tarne/"
+    },
+    {
+     "number": "8.2",
+     "title": "Taristu koodina ja konfiguratsioon",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/08-02-taristu-koodina-ja-konfiguratsioon/"
     }
    ]
   }
