@@ -45571,6 +45571,11 @@
      "number": "3.9",
      "title": "Системно инженерство",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-09-системно-инженерство/"
+    },
+    {
+     "number": "3.10",
+     "title": "Вградени системи и системи в реално време",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-10-вградени-системи-и-системи-в-реално-време/"
     }
    ]
   }
