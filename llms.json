@@ -47480,6 +47480,11 @@
      "number": "9.1",
      "title": "Töökindlusinseneeria (SRE)",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-01-tookindlusinseneeria/"
+    },
+    {
+     "number": "9.2",
+     "title": "Jälgitavus ja telemeetria",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-02-jalgitavus-ja-telemeetria/"
     }
    ]
   }
