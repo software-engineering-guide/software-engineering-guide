@@ -46985,6 +46985,11 @@
      "number": "1.6",
      "title": "Otsuste kirjed",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-06-otsuste-kirjed/"
+    },
+    {
+     "number": "1.7",
+     "title": "Insenerstandardid ja erandid",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-07-insenerstandardid-ja-erandid/"
     }
    ]
   }
