@@ -45621,6 +45621,11 @@
      "number": "4.1",
      "title": "Основи и култура на сигурността",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-01-основи-и-култура-на-сигурността/"
+    },
+    {
+     "number": "4.2",
+     "title": "Сигурност на приложенията",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-02-сигурност-на-приложенията/"
     }
    ]
   }
