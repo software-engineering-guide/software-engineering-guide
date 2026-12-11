@@ -47490,6 +47490,11 @@
      "number": "9.3",
      "title": "Intsidendihaldus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-03-intsidendihaldus/"
+    },
+    {
+     "number": "9.4",
+     "title": "Kulu, kestlikkus ja roheline tarkvara",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/09-04-kulu-kestlikkus-ja-roheline-tarkvara/"
     }
    ]
   }
