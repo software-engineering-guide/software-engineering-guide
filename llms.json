@@ -45576,6 +45576,11 @@
      "number": "3.10",
      "title": "Вградени системи и системи в реално време",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-10-вградени-системи-и-системи-в-реално-време/"
+    },
+    {
+     "number": "3.11",
+     "title": "Облачна архитектура",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/03-11-облачна-архитектура/"
     }
    ]
   }
