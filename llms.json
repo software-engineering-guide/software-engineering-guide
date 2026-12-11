@@ -47055,6 +47055,11 @@
      "number": "2.6",
      "title": "Versioonihaldus ja lähtekoodi haldamine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-06-versioonihaldus-ja-lahtekoodi-haldamine/"
+    },
+    {
+     "number": "2.7",
+     "title": "Dokumentatsioon",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-07-dokumentatsioon/"
     }
    ]
   }
