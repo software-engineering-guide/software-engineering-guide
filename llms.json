@@ -47025,6 +47025,11 @@
      "number": "2.0",
      "title": "Sissejuhatus 2. ossa: tarkvara programmeerimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-00-sissejuhatus-tarkvara-programmeerimine/"
+    },
+    {
+     "number": "2.1",
+     "title": "Kodeerimisstandardid ja stiil",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-01-kodeerimisstandardid-ja-stiil/"
     }
    ]
   }
