@@ -47600,6 +47600,11 @@
      "number": "10.16",
      "title": "Sidusrühmade juhtimine ja suhtlus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-16-sidusruhmade-juhtimine-ja-suhtlus/"
+    },
+    {
+     "number": "10.17",
+     "title": "Organisatsiooni muutuste juhtimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-17-organisatsiooni-muutuste-juhtimine/"
     }
    ]
   }
