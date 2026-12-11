@@ -45831,6 +45831,11 @@
      "number": "8.1",
      "title": "CI/CD и доставка",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/08-01-ci-cd-и-доставка/"
+    },
+    {
+     "number": "8.2",
+     "title": "Инфраструктура като код и конфигурация",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/08-02-инфраструктура-като-код-и-конфигурация/"
     }
    ]
   }
