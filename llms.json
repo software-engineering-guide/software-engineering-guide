@@ -47275,6 +47275,11 @@
      "number": "4.10",
      "title": "Läbiviimistestimine ja punane meeskond",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/04-10-labiviimistestimine-ja-punane-meeskond/"
+    },
+    {
+     "number": "5.0",
+     "title": "Sissejuhatus 5. ossa: UI/UX disain",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-00-sissejuhatus-ui-ux-disain/"
     }
    ]
   }
