@@ -47290,6 +47290,11 @@
      "number": "5.2",
      "title": "UI disain ja disainisüsteemid",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-02-ui-disain-ja-disainisusteemid/"
+    },
+    {
+     "number": "5.3",
+     "title": "Ligipääsetavus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/05-03-ligipaasetavus/"
     }
    ]
   }
