@@ -47120,6 +47120,11 @@
      "number": "2.19",
      "title": "Refaktoreerimine ja tehniline võlg",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-19-refaktoreerimine-ja-tehniline-volg/"
+    },
+    {
+     "number": "2.20",
+     "title": "Veakäsitlus ja vastupidavusmustrid",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-20-veakasitlus-ja-vastupidavusmustrid/"
     }
    ]
   }
