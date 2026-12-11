@@ -47525,6 +47525,11 @@
      "number": "10.1",
      "title": "Portfelli- ja programmijuhtimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-01-portfelli-ja-programmijuhtimine/"
+    },
+    {
+     "number": "10.2",
+     "title": "Risk, audit ja tagatis",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-02-risk-audit-ja-tagatis/"
     }
    ]
   }
