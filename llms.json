@@ -47060,6 +47060,11 @@
      "number": "2.7",
      "title": "Dokumentatsioon",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-07-dokumentatsioon/"
+    },
+    {
+     "number": "2.8",
+     "title": "Tarkvaranõuded",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-08-tarkvaranouded/"
     }
    ]
   }
