@@ -47215,6 +47215,11 @@
      "number": "3.16",
      "title": "API lüüsid ja teenusevõrk",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-16-api-luusid-ja-teenusevork/"
+    },
+    {
+     "number": "3.17",
+     "title": "Otsing ja infootsing",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-17-otsing-ja-infootsing/"
     }
    ]
   }
