@@ -47520,6 +47520,11 @@
      "number": "10.0",
      "title": "Sissejuhatus 10. ossa: projekti-, toote- ja programmijuhtimine",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-00-sissejuhatus-projekti-toote-ja-programmijuhtimine/"
+    },
+    {
+     "number": "10.1",
+     "title": "Portfelli- ja programmijuhtimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/10-01-portfelli-ja-programmijuhtimine/"
     }
    ]
   }
