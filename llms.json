@@ -47160,6 +47160,11 @@
      "number": "3.5",
      "title": "Skaleeritavus, jõudlus ja vastupidavus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-05-skaleeritavus-joudlus-vastupidavus/"
+    },
+    {
+     "number": "3.6",
+     "title": "Pärandsüsteemide moderniseerimine",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-06-parandsusteemide-moderniseerimine/"
     }
    ]
   }
