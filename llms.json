@@ -45411,6 +45411,16 @@
      "number": "1.13",
      "title": "Наставничество, коучинг и споделяне на знания",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/01-13-наставничество-коучинг-и-споделяне-на-знания/"
+    },
+    {
+     "number": "2.0",
+     "title": "Въведение в Част 2: Софтуерно програмиране",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-00-софтуерно-програмиране/"
+    },
+    {
+     "number": "2.1",
+     "title": "Стандарти и стил на кодиране",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/02-01-стандарти-и-стил-на-кодиране/"
     }
    ]
   }
