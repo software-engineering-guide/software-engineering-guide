@@ -45691,6 +45691,11 @@
      "number": "5.4",
      "title": "Дизайн на съдържание и комуникация",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/05-04-дизайн-на-съдържание-и-комуникация/"
+    },
+    {
+     "number": "5.5",
+     "title": "Интернационализация и локализация",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/05-05-интернационализация-и-локализация/"
     }
    ]
   }
