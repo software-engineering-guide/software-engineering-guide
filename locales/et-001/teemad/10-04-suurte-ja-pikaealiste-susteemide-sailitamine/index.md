@@ -48,7 +48,7 @@ Eristage oma varade osi, kus uudsus loob väärtust, osadest, kus stabiilsus on 
 
 | Lähenemine | Plussid | Miinused |
 |---|---|---|
-| Hoia ja hooldа vana süsteemi | Säilitab institutsionaalse teadmise; väike häiring; tõestatud töökindlus | Vananev pinu; napid oskused; kasvav risk, kui hooldamata |
+| Hoia ja hoolda vana süsteemi | Säilitab institutsionaalse teadmise; väike häiring; tõestatud töökindlus | Vananev pinu; napid oskused; kasvav risk, kui hooldamata |
 | Suure paugu ümberkirjutamine | Värske pinu; vabaneb kogunenud rämpsust | Väga kõrge ebaõnnestumise määr; kaotab rasketööga saadud äärejuhtumite teadmise |
 | Järkjärguline moderniseerimine | Pidev riski vähendamine; hoiab töös | Aeglane; nõuab püsivat rahastust ja distsipliini |
 | Dokumentatsioonirohke edastamine | Selge, otsitav kirje | Laguneb, kui hooldamata; jätab märkamata vaikiva teadmise |

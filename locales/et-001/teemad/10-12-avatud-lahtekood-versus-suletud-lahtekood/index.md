@@ -14,7 +14,7 @@ See peatükk vaatleb valikut kahelt poolelt. **Tarbijana** otsustate, kas võtta
 - **Kumbki mudel ei ole olemuslikult turvalisem.** Mõlemad võivad olla suurepärased või hooletud; koodi ümber olevad praktikad loevad rohkem kui selle avatus.
 - **Avatus on sõltuvuse vähendamise hoob.** Juurdepääs lähtekoodile on lõplik kaitse [tarnijalukustuse](https://en.wikipedia.org/wiki/Vendor_lock-in) vastu.
 - **Teile kuulub alati operatiivkoormus.** Tasuta hankida ei tähenda iial tasuta käitada; [omamise kogukulu](https://en.wikipedia.org/wiki/Total_cost_of_ownership) räägib tõelist lugu.
-- **Eristajad jäävad suletuks; kaubad võivad avaneda.** Tehke avatud lähtekoodiks see, mis teid ei eristа; valvake seda, mis eristab.
+- **Eristajad jäävad suletuks; kaubad võivad avaneda.** Tehke avatud lähtekoodiks see, mis teid ei erista; valvake seda, mis eristab.
 - **Copyleftil on tagajärjed.** Mõistke vastastikkuse kohustusi enne, kui manustate copyleft-koodi tootesse, mida levitate.
 - **Elav kogukond on vara; hüljatud hoidla on kohustus.** Hinnake projekti, mitte ainult litsentsi.
 
@@ -40,7 +40,7 @@ Eelistage komponente, mis räägivad avatud standardeid ja teisaldatavaid andmev
 
 Võrrelge võimalusi **omamise kogukulu (TCO)** põhjal, kogu eluea täiskulu, sealhulgas omandamine, integreerimine, käitamine, tugi, koolitus, uuendused ja lõplik asendamine, mitte ainult litsentsitasude põhjal. Avatud lähtekood vahetab sageli litsentsikulu kõrgema operatiiv- ja personalikulu vastu. Patenteeritud tarkvara vahetab sageli ennustatavad tellimustasud lukustuse ja vähema kontrolli vastu. Arvestage mudeli enda kulu: ise toetatud avatud lähtekood vajab sisemisi oskusi, samal ajal kui patenteeritud tarkvara vajab tarnijahalduse võimekust.
 
-### Tootjana tehke avatud lähtekoodiks see, mis teid ei eristа
+### Tootjana tehke avatud lähtekoodiks see, mis teid ei erista
 
 Klassifitseerige oma tarkvara selle järgi, mis annab teile konkurentsi- või missiooni eelise ja mis on eristamata torustik. Hoidke eristajad patenteeritud. Kaaluge kaubataristu avatud lähtekoodiks tegemist, kus kogukond saab hooldust ja parendust jagada. Valitsuse jaoks kaaluge **„avalik raha, avalik kood“** (põhimõte, et maksumaksjate rahastatud tarkvara peaks vaikimisi olema avalikkusele kättesaadav) läbipaistvuse, taaskasutuse ja suveräänsuse ajendina (peatükid 10.5, 10.11). Valige litsents tahtlikult: lubav kasutuselevõtu maksimeerimiseks, copyleft ökosüsteemi avatuna hoidmiseks.
 
