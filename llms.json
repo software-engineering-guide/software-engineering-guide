@@ -47090,6 +47090,11 @@
      "number": "2.13",
      "title": "Arvutuslikud, matemaatilised ja inseneeria alused",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-13-arvutuslikud-matemaatilised-ja-inseneeria-alused/"
+    },
+    {
+     "number": "2.14",
+     "title": "Projekti ja hoidla struktuur",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/02-14-projekti-ja-hoidla-struktuur/"
     }
    ]
   }
