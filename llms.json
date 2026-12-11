@@ -45876,6 +45876,11 @@
      "number": "9.2",
      "title": "Наблюдаемост и телеметрия",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/09-02-наблюдаемост-и-телеметрия/"
+    },
+    {
+     "number": "9.3",
+     "title": "Управление на инциденти",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/09-03-управление-на-инциденти/"
     }
    ]
   }
