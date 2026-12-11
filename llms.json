@@ -45946,6 +45946,11 @@
      "number": "10.7",
      "title": "Agile",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/10-07-agile/"
+    },
+    {
+     "number": "10.8",
+     "title": "Модели на зрялост",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/10-08-модели-на-зрялост/"
     }
    ]
   }
