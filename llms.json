@@ -47150,6 +47150,11 @@
      "number": "3.3",
      "title": "Hajussüsteemid",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-03-hajussusteemid/"
+    },
+    {
+     "number": "3.4",
+     "title": "Andmearhitektuur ja -salvestus",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/03-04-andmearhitektuur-ja-salvestus/"
     }
    ]
   }
