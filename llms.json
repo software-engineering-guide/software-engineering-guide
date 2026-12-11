@@ -47355,6 +47355,11 @@
      "number": "6.4",
      "title": "Tehisintellekti abil tarkvaraarendus",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-04-tehisintellekti-abil-tarkvaraarendus/"
+    },
+    {
+     "number": "6.5",
+     "title": "Vastutustundlik ja usaldusväärne tehisintellekt",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-05-vastutustundlik-ja-usaldusvaarne-tehisintellekt/"
     }
    ]
   }
