@@ -47360,6 +47360,11 @@
      "number": "6.5",
      "title": "Vastutustundlik ja usaldusväärne tehisintellekt",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-05-vastutustundlik-ja-usaldusvaarne-tehisintellekt/"
+    },
+    {
+     "number": "6.6",
+     "title": "Tehisintellekti infrastruktuur ja operatsioonid",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/06-06-tehisintellekti-infrastruktuur-ja-operatsioonid/"
     }
    ]
   }
