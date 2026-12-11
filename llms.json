@@ -45636,6 +45636,11 @@
      "number": "4.4",
      "title": "Операции по сигурността",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-04-операции-по-сигурността/"
+    },
+    {
+     "number": "4.5",
+     "title": "Поверителност и защита на данните",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-05-поверителност-и-защита-на-данните/"
     }
    ]
   }
