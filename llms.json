@@ -46955,6 +46955,11 @@
      "number": "1.0",
      "title": "Sissejuhatus 1. ossa: inimesed",
      "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-00-sissejuhatus-inimesed/"
+    },
+    {
+     "number": "1.1",
+     "title": "Tarkvaratehnika väärtused",
+     "url": "https://software-engineering-guide.github.io/et-ee/teemad/01-01-tarkvaratehnika-vaartused/"
     }
    ]
   }
