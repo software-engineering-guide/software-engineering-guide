@@ -46912,6 +46912,11 @@
      "number": "2.2",
      "title": "सॉफ्टवेयर डिजाइन सिद्धांत",
      "url": "https://software-engineering-guide.github.io/bho-in/विषय/02-02-सॉफ्टवेयर-डिजाइन-सिद्धांत/"
+    },
+    {
+     "number": "2.3",
+     "title": "API आ interface डिजाइन",
+     "url": "https://software-engineering-guide.github.io/bho-in/विषय/02-03-API-आ-इंटरफेस-डिजाइन/"
     }
    ]
   }
