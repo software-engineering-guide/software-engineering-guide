@@ -45666,6 +45666,16 @@
      "number": "4.10",
      "title": "Тестване за проникване и червени екипи",
      "url": "https://software-engineering-guide.github.io/bg-bg/теми/04-10-тестване-за-проникване-и-червени-екипи/"
+    },
+    {
+     "number": "5.0",
+     "title": "Въведение в Част 5: UI/UX дизайн",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/05-00-ui-ux-дизайн/"
+    },
+    {
+     "number": "5.1",
+     "title": "Основи на потребителското преживяване",
+     "url": "https://software-engineering-guide.github.io/bg-bg/теми/05-01-основи-на-потребителското-преживяване/"
     }
    ]
   }
