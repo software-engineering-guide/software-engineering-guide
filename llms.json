@@ -50219,6 +50219,11 @@
      "number": "8.3",
      "title": "Kontejnery, orchestrace a cloud-native",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-03-kontejnery-orchestrace-a-cloud-native/"
+    },
+    {
+     "number": "8.4",
+     "title": "Platformové inženýrství a vývojářská zkušenost",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-04-platformove-inzenyrstvi-a-vyvojarska-zkusenost/"
     }
    ]
   }
