@@ -50379,6 +50379,11 @@
      "number": "10.18",
      "title": "Kancelář programu open source (OSPO) a příspěvky proti proudu",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-18-kancelar-programu-open-source/"
+    },
+    {
+     "number": "11.0",
+     "title": "Úvod do části 11: Tok: pipeline discovery a dodávání",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/11-00-tok-discovery-a-dodavani/"
     }
    ]
   }
