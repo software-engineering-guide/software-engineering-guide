@@ -50019,6 +50019,11 @@
      "number": "4.5",
      "title": "Soukromí a ochrana dat",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-05-soukromi-a-ochrana-dat/"
+    },
+    {
+     "number": "4.6",
+     "title": "Soulad a správa",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-06-soulad-a-sprava/"
     }
    ]
   }
