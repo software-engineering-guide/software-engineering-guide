@@ -49864,6 +49864,11 @@
      "number": "2.5",
      "title": "Revize kódu a spolupráce",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-05-revize-kodu-a-spoluprace/"
+    },
+    {
+     "number": "2.6",
+     "title": "Správa verzí a zdrojového kódu",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-06-sprava-verzi-a-zdrojoveho-kodu/"
     }
    ]
   }
