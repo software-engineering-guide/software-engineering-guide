@@ -49874,6 +49874,11 @@
      "number": "2.7",
      "title": "Dokumentace",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-07-dokumentace/"
+    },
+    {
+     "number": "2.8",
+     "title": "Softwarové požadavky",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-08-softwarove-pozadavky/"
     }
    ]
   }
