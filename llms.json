@@ -50139,6 +50139,11 @@
      "number": "6.7",
      "title": "Agenti AI a agentní systémy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-07-agenti-ai-a-agentni-systemy/"
+    },
+    {
+     "number": "6.8",
+     "title": "Hodnocení a testování AI",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-08-hodnoceni-a-testovani-ai/"
     }
    ]
   }
