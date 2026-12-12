@@ -50004,6 +50004,11 @@
      "number": "4.2",
      "title": "Aplikační bezpečnost",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-02-aplikacni-bezpecnost/"
+    },
+    {
+     "number": "4.3",
+     "title": "Bezpečnost infrastruktury a cloudu",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-03-bezpecnost-infrastruktury-a-cloudu/"
     }
    ]
   }
