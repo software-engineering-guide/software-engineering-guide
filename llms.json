@@ -47312,6 +47312,11 @@
      "number": "8.0",
      "title": "भाग 8 के परिचय: स्वचालन",
      "url": "https://software-engineering-guide.github.io/bho-in/विषय/08-00-स्वचालन/"
+    },
+    {
+     "number": "8.1",
+     "title": "CI/CD आ डिलीवरी",
+     "url": "https://software-engineering-guide.github.io/bho-in/विषय/08-01-CI-CD-आ-डिलीवरी/"
     }
    ]
   },
