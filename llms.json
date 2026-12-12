@@ -50194,6 +50194,11 @@
      "number": "7.8",
      "title": "Kvalita dat a observabilita",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-08-kvalita-dat-a-observabilita/"
+    },
+    {
+     "number": "7.9",
+     "title": "Správa kmenových a referenčních dat",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-09-sprava-kmenovych-a-referencnich-dat/"
     }
    ]
   }
