@@ -50409,6 +50409,11 @@
      "number": "11.5",
      "title": "Klíčové ukazatele výkonnosti (KPI)",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/11-05-klicove-ukazatele-vykonnosti/"
+    },
+    {
+     "number": "11.6",
+     "title": "Mapování hodnotového toku a náklady zpoždění",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/11-06-mapovani-hodnotoveho-toku-a-naklady-zpozdeni/"
     }
    ]
   }
