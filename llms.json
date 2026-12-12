@@ -50064,6 +50064,11 @@
      "number": "5.3",
      "title": "Přístupnost",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-03-pristupnost/"
+    },
+    {
+     "number": "5.4",
+     "title": "Návrh obsahu a komunikace",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-04-navrh-obsahu-a-komunikace/"
     }
    ]
   }
