@@ -50054,6 +50054,11 @@
      "number": "5.1",
      "title": "Základy UX",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-01-zaklady-ux/"
+    },
+    {
+     "number": "5.2",
+     "title": "Návrh UI a design systémy",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-02-navrh-ui-a-design-systemy/"
     }
    ]
   }
