@@ -49854,6 +49854,11 @@
      "number": "2.3",
      "title": "API a návrh rozhraní",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-03-api-a-navrh-rozhrani/"
+    },
+    {
+     "number": "2.4",
+     "title": "Strategie testování",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-04-strategie-testovani/"
     }
    ]
   }
