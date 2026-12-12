@@ -49904,6 +49904,11 @@
      "number": "3.0",
      "title": "Úvod do části 3: Systémy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-00-uvod-systemy/"
+    },
+    {
+     "number": "3.1",
+     "title": "Základy architektury",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-01-zaklady-architektury/"
     }
    ]
   }
