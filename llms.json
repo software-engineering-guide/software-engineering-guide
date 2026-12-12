@@ -50299,6 +50299,11 @@
      "number": "10.2",
      "title": "Rizika, audit a ujištění",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-02-rizika-audit-a-ujisteni/"
+    },
+    {
+     "number": "10.3",
+     "title": "Nákup, open source a licencování",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-03-nakup-open-source-a-licencovani/"
     }
    ]
   }
