@@ -49956,6 +49956,11 @@
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-16-vykonnostni-inzenyrstvi/"
     },
     {
+     "number": "2.17",
+     "title": "Souběžnost a paralelismus",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-17-soubeznost-a-paralelismus/"
+    },
+    {
      "number": "3.0",
      "title": "Úvod do části 3: Systémy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-00-uvod-systemy/"
