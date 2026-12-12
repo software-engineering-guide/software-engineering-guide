@@ -50134,6 +50134,11 @@
      "number": "6.6",
      "title": "Infrastruktura a provoz AI",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-06-infrastruktura-a-provoz-ai/"
+    },
+    {
+     "number": "6.7",
+     "title": "Agenti AI a agentní systémy",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-07-agenti-ai-a-agentni-systemy/"
     }
    ]
   }
