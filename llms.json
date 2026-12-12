@@ -49969,6 +49969,11 @@
      "number": "3.13",
      "title": "Sítě a konektivita",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-13-site-a-konektivita/"
+    },
+    {
+     "number": "3.14",
+     "title": "Více nájemců a architektura SaaS",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-14-vice-najemcu-a-architektura-saas/"
     }
    ]
   }
