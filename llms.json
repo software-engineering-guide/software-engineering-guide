@@ -50114,6 +50114,11 @@
      "number": "6.2",
      "title": "Inženýrství strojového učení (MLOps)",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-02-inzenyrstvi-strojoveho-uceni-mlops/"
+    },
+    {
+     "number": "6.3",
+     "title": "Generativní AI a aplikace LLM",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-03-generativni-ai-a-aplikace-llm/"
     }
    ]
   }
