@@ -50044,6 +50044,11 @@
      "number": "4.10",
      "title": "Penetrační testování a red teaming",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-10-penetracni-testovani-a-red-teaming/"
+    },
+    {
+     "number": "5.0",
+     "title": "Úvod k části 5: UI/UX design",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-00-uvod-k-casti-5-ui-ux-design/"
     }
    ]
   }
