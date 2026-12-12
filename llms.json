@@ -49839,6 +49839,11 @@
      "number": "2.0",
      "title": "Úvod do části 2: Programování softwaru",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-00-programovani-softwaru/"
+    },
+    {
+     "number": "2.1",
+     "title": "Standardy kódování a styl",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-01-standardy-kodovani-a-styl/"
     }
    ]
   }
