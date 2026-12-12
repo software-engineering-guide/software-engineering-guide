@@ -50104,6 +50104,11 @@
      "number": "6.0",
      "title": "Úvod k části 6: Umělá inteligence",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-00-umela-inteligence/"
+    },
+    {
+     "number": "6.1",
+     "title": "Strategie a připravenost na AI",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-01-strategie-a-pripravenost-na-ai/"
     }
    ]
   }
