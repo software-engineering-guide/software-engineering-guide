@@ -49944,6 +49944,11 @@
      "number": "3.8",
      "title": "Interoperabilita a otevřené standardy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-08-interoperabilita-a-otevrene-standardy/"
+    },
+    {
+     "number": "3.9",
+     "title": "Systémové inženýrství",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-09-systemove-inzenyrstvi/"
     }
    ]
   }
