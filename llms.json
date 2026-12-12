@@ -49829,6 +49829,11 @@
      "number": "1.5",
      "title": "Rozhodování a správa",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/01-05-rozhodovani-a-sprava/"
+    },
+    {
+     "number": "1.6",
+     "title": "Záznamy o rozhodnutích",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/01-06-zaznamy-o-rozhodnutich/"
     }
    ]
   }
