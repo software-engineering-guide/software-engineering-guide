@@ -49834,6 +49834,11 @@
      "number": "1.6",
      "title": "Záznamy o rozhodnutích",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/01-06-zaznamy-o-rozhodnutich/"
+    },
+    {
+     "number": "2.0",
+     "title": "Úvod do části 2: Programování softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-00-programovani-softwaru/"
     }
    ]
   }
