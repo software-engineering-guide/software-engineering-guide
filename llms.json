@@ -50359,6 +50359,11 @@
      "number": "10.14",
      "title": "Produktové řízení a discovery",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-14-produktove-rizeni-a-discovery/"
+    },
+    {
+     "number": "10.15",
+     "title": "Odhadování a prognózování",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-15-odhadovani-a-prognozovani/"
     }
    ]
   }
