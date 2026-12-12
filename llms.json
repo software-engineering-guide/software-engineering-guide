@@ -50304,6 +50304,11 @@
      "number": "10.3",
      "title": "Nákup, open source a licencování",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-03-nakup-open-source-a-licencovani/"
+    },
+    {
+     "number": "10.4",
+     "title": "Udržování velkých a dlouhověkých systémů",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-04-udrzovani-velkych-a-dlouhovekych-systemu/"
     }
    ]
   }
