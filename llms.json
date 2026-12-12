@@ -49793,6 +49793,19 @@
      "url": "https://software-engineering-guide.github.io/bho-001/विषय/12-07-सूचकांक/"
     }
    ]
+  },
+  {
+   "code": "cs-cz",
+   "label": "Čeština - Česko",
+   "home": "https://software-engineering-guide.github.io/cs-cz/",
+   "topicsSegment": "temata",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Úvod k části 1: Lidé",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/01-00-uvod-lide/"
+    }
+   ]
   }
  ]
 }
