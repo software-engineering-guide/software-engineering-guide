@@ -50009,6 +50009,11 @@
      "number": "4.3",
      "title": "Bezpečnost infrastruktury a cloudu",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-03-bezpecnost-infrastruktury-a-cloudu/"
+    },
+    {
+     "number": "4.4",
+     "title": "Bezpečnostní provoz",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-04-bezpecnostni-provoz/"
     }
    ]
   }
