@@ -49974,6 +49974,11 @@
      "number": "3.14",
      "title": "Více nájemců a architektura SaaS",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-14-vice-najemcu-a-architektura-saas/"
+    },
+    {
+     "number": "3.15",
+     "title": "Ukládání do mezipaměti a doručování obsahu",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-15-ukladani-do-mezipameti-a-dorucovani-obsahu/"
     }
    ]
   }
