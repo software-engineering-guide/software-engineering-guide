@@ -49824,6 +49824,11 @@
      "number": "1.4",
      "title": "Způsoby práce",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/01-04-zpusoby-prace/"
+    },
+    {
+     "number": "1.5",
+     "title": "Rozhodování a správa",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/01-05-rozhodovani-a-sprava/"
     }
    ]
   }
