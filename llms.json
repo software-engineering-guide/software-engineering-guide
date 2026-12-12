@@ -50384,6 +50384,11 @@
      "number": "11.0",
      "title": "Úvod do části 11: Tok: pipeline discovery a dodávání",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/11-00-tok-discovery-a-dodavani/"
+    },
+    {
+     "number": "11.1",
+     "title": "Pipeline discovery",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/11-01-pipeline-discovery/"
     }
    ]
   }
