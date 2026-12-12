@@ -8,7 +8,7 @@ U velkých týmů je řízení incidentů místem, kde složitost organizace sku
 
 Podnikové a státní sázky jsou vysoké. Finanční služby čelí regulatorním lhůtám pro hlášení velkých výpadků. Zdravotnické incidenty mohou ovlivnit bezpečí pacientů. Selhání státních služeb mohou občanům zabránit v přístupu k dávkám, podání daní nebo dovolání se záchranných služeb. Veřejná odpovědnost znamená, že výpadky jsou vidět a zkoumají se. Udržitelná pohotovostní praxe je také povinností péče: poddimenzované a špatně řízené rozpisy působí [vyhoření](https://en.wikipedia.org/wiki/Occupational_burnout) a odchody lidí, což nakonec spolehlivost zhoršuje. Řízení incidentů proto stojí tam, kde se potkává provozní excelence, lidská pohoda a důvěra v instituci.
 
-*Viz také:* kapitolu 9.1 (site reliability engineering), kapitolu 9.2 (observabilita a monitorování) a kapitolu 1.1 (inženýrská kultura: bezviná kultura incidentů orientovaná na učení).
+*Viz také:* kapitolu 9.1 (site reliability engineering), kapitolu 9.2 (observabilita a monitorování) a kapitolu 1.1 (inženýrská kultura: bezvinná kultura incidentů orientovaná na učení).
 
 ## Klíčové zásady
 
@@ -17,7 +17,7 @@ Podnikové a státní sázky jsou vysoké. Finanční služby čelí regulatorn�
 - **Komunikujte brzy a často.** Časté a poctivé aktualizace zainteresovaným stranám budují důvěru, i když jsou zprávy špatné; mlčení ji ničí.
 - **Oddělte koordinaci od vyšetřování.** Kdo vede incident, neměl by zároveň ponořený ladit.
 - **Pohotovost musí být udržitelná.** Rozpisy, odměňování a limity zátěže chrání lidi, kteří chrání systém.
-- **Bezvinost jako výchozí.** Lidé jednají rozumně podle toho, co věděli; obviňování skrývá skutečné systémové příčiny.
+- **Bezvinnost jako výchozí.** Lidé jednají rozumně podle toho, co věděli; obviňování skrývá skutečné systémové příčiny.
 - **Cílem je učení.** Incident, který nepřinese trvalé zlepšení, byl promarněným utrpením.
 - **Uchovávejte organizační paměť.** [Postmortemy](https://en.wikipedia.org/wiki/Postmortem_documentation) a jejich opatření musejí být dohledatelné a znovu používané, ne ztracené po týdnu.
 
@@ -35,9 +35,9 @@ Přijměte [systém velení incidentu](https://en.wikipedia.org/wiki/Incident_Co
 
 Zřiďte jediný koordinační kanál jako zdroj pravdy a aktualizace posílejte v pevném rytmu, i když aktualizací je jen „stále vyšetřujeme“. Interně informujte vedení a dotčené týmy prostřednictvím vedoucího komunikace, aby řešitelé nebyli vyrušováni. Navenek používejte stavovou stránku a u významných incidentů oznámení zákazníkům nebo veřejnosti, která poctivě popisují dopad a očekávané řešení, aniž by slibovala příliš. U regulovaných a státních služeb znejte povinné oznamovací povinnosti a lhůty předem a mějte připravené šablony. Cílem je, aby od vás zainteresované strany slyšely vždy víc než z drbů.
 
-### Pořádejte bezviné postmortemy a dotahujte nápravná opatření
+### Pořádejte bezvinné postmortemy a dotahujte nápravná opatření
 
-Po každém významném incidentu napište **bezviný postmortem**: věcnou časovou osu, dopad, přispívající faktory, co šlo dobře, co špatně a kde jste měli štěstí. Bezviný znamená, že se soustředí na to, jak systém a proces dovolily selhání, ne na to, koho potrestat, protože [psychologické bezpečí](https://en.wikipedia.org/wiki/Psychological_safety) je to, co vede k poctivým výpovědím a skutečnému učení. Každý postmortem vede k **nápravným opatřením** s vlastníky a termíny, seřazeným podle účinku na budoucí riziko. Sledujte je do dokončení v běžném inženýrském backlogu. Postmortem, jehož opatření se nikdy neprovedou, je jen divadlo.
+Po každém významném incidentu napište **bezvinný postmortem**: věcnou časovou osu, dopad, přispívající faktory, co šlo dobře, co špatně a kde jste měli štěstí. Bezvinný znamená, že se soustředí na to, jak systém a proces dovolily selhání, ne na to, koho potrestat, protože [psychologické bezpečí](https://en.wikipedia.org/wiki/Psychological_safety) je to, co vede k poctivým výpovědím a skutečnému učení. Každý postmortem vede k **nápravným opatřením** s vlastníky a termíny, seřazeným podle účinku na budoucí riziko. Sledujte je do dokončení v běžném inženýrském backlogu. Postmortem, jehož opatření se nikdy neprovedou, je jen divadlo.
 
 ### Učte se z incidentů a budujte organizační paměť
 
@@ -50,10 +50,10 @@ Jednotlivé postmortemy jsou nutné, ale samy nestačí. Přezkoumávejte incide
 | Formální velení incidentu | Koordinovaná a škálovatelná reakce | Režie u malých incidentů |
 | Nízká laťka pro vyhlášení | Zachytí problémy brzy | Občasné falešné poplachy |
 | Transparentní veřejný stav | Buduje důvěru, omezuje drby | Odhaluje selhání, zve ke zkoumání |
-| Bezviné postmortemy | Poctivé učení, bezpečí | Při zneužití může působit jako nulová odpovědnost |
+| Bezvinné postmortemy | Poctivé učení, bezpečí | Při zneužití může působit jako nulová odpovědnost |
 | Velké rozpisy pohotovosti | Udržitelné, méně vyhoření | Potřebuje víc vyškolených lidí, ředí kontext |
 
-Ústředním kompromisem je režie procesu proti přínosu koordinace. Těžkopádná struktura incidentu je neocenitelná u SEV1 napříč mnoha týmy, ale u drobného zaškobrtnutí je zbytečná, proto proces laďte podle závažnosti. Transparentnost směňuje krátkodobé rozpaky za dlouhodobou důvěru. Organizace, které během výpadků komunikují otevřeně, si obvykle udrží víc dobré vůle než ty, které zmlknou. Bezvinost se někdy mylně čte jako nedostatek odpovědnosti, ale odpovědnost, kterou vyžaduje, je kolektivní a systémová: tým vlastní nápravu podmínek, které selhání dovolily, což funguje mnohem lépe než hledání obětního beránka.
+Ústředním kompromisem je režie procesu proti přínosu koordinace. Těžkopádná struktura incidentu je neocenitelná u SEV1 napříč mnoha týmy, ale u drobného zaškobrtnutí je zbytečná, proto proces laďte podle závažnosti. Transparentnost směňuje krátkodobé rozpaky za dlouhodobou důvěru. Organizace, které během výpadků komunikují otevřeně, si obvykle udrží víc dobré vůle než ty, které zmlknou. Bezvinnost se někdy mylně čte jako nedostatek odpovědnosti, ale odpovědnost, kterou vyžaduje, je kolektivní a systémová: tým vlastní nápravu podmínek, které selhání dovolily, což funguje mnohem lépe než hledání obětního beránka.
 
 ## Otázky k diskusi s týmem
 
@@ -67,11 +67,11 @@ Jednotlivé postmortemy jsou nutné, ale samy nestačí. Přezkoumávejte incide
 
 5. **Jaký podíl nápravných opatření z minulého čtvrtletí je skutečně hotov a kdo odpovídá, když nejsou?** Postmortem, jehož opatření se nikdy neprovedou, vyrobí týž incident znovu, takže disciplínou, která odděluje skutečné učení od divadla, je, zda se opravy dodají, ne zda se zápisy dobře čtou. Napětím je, že nápravná opatření soutěží s funkční prací v témže backlogu a bez jmenovaného vlastníka, termínu a rytmu přezkumu potichu prohrávají každý boj o prioritu. Přineste účetní knihu: každé opatření z nedávných postmortemů, jeho vlastníka, termín a stav a k tomu počet incidentů, které se zopakovaly, protože oprava uvázla. Sledujte je v běžném inženýrském backlogu a přezkoumávejte plnění jako metriku proti základní hodnotě, aby stárnoucí nebo zahozená opatření vyplula, místo aby zmizela. V podnikovém a státním prostředí je nedokončené nápravné opatření po nahlášeném výpadku přesně druhem zjištění, na které auditor nebo dozorový orgán skočí, takže dokončení je zároveň inženýrskou pojistkou i věcí prokazatelné odpovědnosti.
 
-6. **Cítí se každý bezpečně vyhlásit incident brzy a v postmortemu mluvit upřímně, nebo ho strach z obvinění zpomaluje?** Bezviná kultura je to, co vede k poctivým výpovědím odhalujícím systémové příčiny, a nízká laťka pro vyhlášení je to, co zachytí problémy, dokud jsou malé, takže obojí závisí na tom, že se lidé nebojí, že zvednutá ruka jim bude přičtena k tíži. Protilehlá obava je, že bezvinnost se čte jako nedostatek odpovědnosti, ale odpovědnost, kterou vyžaduje, je kolektivní: tým vlastní nápravu podmínek, které selhání dovolily, místo aby hledal obětního beránka v tom, kdo se jich dotkl naposledy. Přineste doklady, které lze skutečně pozorovat: jak rychle se incidenty vyhlašují oproti tomu, jak dlouho problémy nejprve bublají, zda vyhlašují i juniorní inženýři a zda postmortemy jmenují přispívající podmínky, nebo potichu jmenují osobu. U velké nebo veřejné organizace je psychologické bezpečí křehké a snadno ho zničí jedna revize poháněná obviňováním nebo jeden vedoucí, který trestá posla, proto hlídejte signál, že lidé proces obcházejí, a poctivé včasné vyhlášení berte jako chování k ochraně, ne riziko k řízení.
+6. **Cítí se každý bezpečně vyhlásit incident brzy a v postmortemu mluvit upřímně, nebo ho strach z obvinění zpomaluje?** Bezvinná kultura je to, co vede k poctivým výpovědím odhalujícím systémové příčiny, a nízká laťka pro vyhlášení je to, co zachytí problémy, dokud jsou malé, takže obojí závisí na tom, že se lidé nebojí, že zvednutá ruka jim bude přičtena k tíži. Protilehlá obava je, že bezvinnost se čte jako nedostatek odpovědnosti, ale odpovědnost, kterou vyžaduje, je kolektivní: tým vlastní nápravu podmínek, které selhání dovolily, místo aby hledal obětního beránka v tom, kdo se jich dotkl naposledy. Přineste doklady, které lze skutečně pozorovat: jak rychle se incidenty vyhlašují oproti tomu, jak dlouho problémy nejprve bublají, zda vyhlašují i juniorní inženýři a zda postmortemy jmenují přispívající podmínky, nebo potichu jmenují osobu. U velké nebo veřejné organizace je psychologické bezpečí křehké a snadno ho zničí jedna revize poháněná obviňováním nebo jeden vedoucí, který trestá posla, proto hlídejte signál, že lidé proces obcházejí, a poctivé včasné vyhlášení berte jako chování k ochraně, ne riziko k řízení.
 
 ## Pohled podle sektoru
 
-**Startup.** S hrstkou inženýrů a bez rezervy držte proces na jedné stránce: kdo si všimne, vyhlásí, jeden koordinuje, jeden vyšetřuje, jeden informuje zákazníky a nikdo jiný se produkce nedotýká. Vynechte formální úrovně závažnosti a vyhrazené role, které neumíte obsadit, ale bezviný jednostránkový zápis napište, protože ve vaší velikosti vás může potopit jediné opakující se selhání. Místo budování koordinačních nástrojů se opřete o hostovanou stavovou stránku a pagingový nástroj.
+**Startup.** S hrstkou inženýrů a bez rezervy držte proces na jedné stránce: kdo si všimne, vyhlásí, jeden koordinuje, jeden vyšetřuje, jeden informuje zákazníky a nikdo jiný se produkce nedotýká. Vynechte formální úrovně závažnosti a vyhrazené role, které neumíte obsadit, ale bezvinný jednostránkový zápis napište, protože ve vaší velikosti vás může potopit jediné opakující se selhání. Místo budování koordinačních nástrojů se opřete o hostovanou stavovou stránku a pagingový nástroj.
 
 **Malá firma.** Nemáte vyhrazeného specialistu na spolehlivost a rozpočet je těsný, proto kupujte nástroje na incidenty vestavěné do monitorovacích a pagingových služeb, za které už platíte, místo abyste stavěli vlastní. Pohotovost berte jako sdílenou povinnost s jasnými humánními limity, aby nevyčerpala ty jednoho či dva lidi, kteří systému rozumějí. Pište krátké postmortemy a opravy skutečně dokončujte, protože u malého týmu vás opakovaný výpadek stojí zákazníky, které snadno nenahradíte.
 
@@ -81,11 +81,11 @@ Jednotlivé postmortemy jsou nutné, ale samy nestačí. Přezkoumávejte incide
 
 ## Příklady
 
-**Startup.** Šestičlenný startup se probudí do API vracejícího chyby a všichni se najednou nahrnou do téhož chatu. Popálený chaosem sepíše jednu stránku základů incidentu: kdo si všimne, vyhlásí incident a stane se koordinátorem, jeden člověk vyšetřuje, jeden pošle zákazníkům srozumitelnou aktualizaci a nikdo jiný se produkce nedotýká. Další výpadek běží v klidu a vyřeší se za čtyřicet minut. Krátký bezviný zápis zjistí migraci, která proběhla bez kroku zálohy, a tutéž kontrolu přidají do skriptu nasazení ještě týž den.
+**Startup.** Šestičlenný startup se probudí do API vracejícího chyby a všichni se najednou nahrnou do téhož chatu. Popálený chaosem sepíše jednu stránku základů incidentu: kdo si všimne, vyhlásí incident a stane se koordinátorem, jeden člověk vyšetřuje, jeden pošle zákazníkům srozumitelnou aktualizaci a nikdo jiný se produkce nedotýká. Další výpadek běží v klidu a vyřeší se za čtyřicet minut. Krátký bezvinný zápis zjistí migraci, která proběhla bez kroku zálohy, a tutéž kontrolu přidají do skriptu nasazení ještě týž den.
 
-**Podnik.** Velký poskytovatel softwaru jako služby narazí na částečný výpadek v pracovní době. Pohotovostní inženýr vyhlásí SEV1 a velitel incidentu převezme koordinaci, zatímco technický vedoucí vyšetřuje a vedoucí komunikace každých dvacet minut posílá aktualizace na veřejnou stavovou stránku. Vedení sleduje kanál pro vedoucí, místo aby vyrušovalo řešitele. Služba se vrátí za devadesát minut. Bezviný postmortem následující týden najde chybějící pojistku v nasazovací pipeline a vede ke třem nápravným opatřením s vlastníky. Souhrnný přezkum později ukáže, že to byl za čtvrtletí třetí incident spojený s nasazením, což spustí strukturální investici do bezpečnějšího zavádění.
+**Podnik.** Velký poskytovatel softwaru jako služby narazí na částečný výpadek v pracovní době. Pohotovostní inženýr vyhlásí SEV1 a velitel incidentu převezme koordinaci, zatímco technický vedoucí vyšetřuje a vedoucí komunikace každých dvacet minut posílá aktualizace na veřejnou stavovou stránku. Vedení sleduje kanál pro vedoucí, místo aby vyrušovalo řešitele. Služba se vrátí za devadesát minut. Bezvinný postmortem následující týden najde chybějící pojistku v nasazovací pipeline a vede ke třem nápravným opatřením s vlastníky. Souhrnný přezkum později ukáže, že to byl za čtvrtletí třetí incident spojený s nasazením, což spustí strukturální investici do bezpečnějšího zavádění.
 
-**Státní správa.** Platební systém úřadu dávek selže v den s vysokým objemem a brání občanům přijímat podporu. Proces incidentů úřadu zmobilizuje velitele, technické řešitele a vedoucího komunikace, který koordinuje veřejná sdělení a splní regulatorní požadavek hlásit velké výpadky v pevném okně. Stavová stránka a scénáře pro call centrum informují občany i pracovníky. Bezviný postmortem sdílený napříč úřadem zavede poučení do runbooků a revize produkční připravenosti a soubor minulých incidentů informuje plánování kapacity a odolnosti pro špičková období následujícího roku.
+**Státní správa.** Platební systém úřadu dávek selže v den s vysokým objemem a brání občanům přijímat podporu. Proces incidentů úřadu zmobilizuje velitele, technické řešitele a vedoucího komunikace, který koordinuje veřejná sdělení a splní regulatorní požadavek hlásit velké výpadky v pevném okně. Stavová stránka a scénáře pro call centrum informují občany i pracovníky. Bezvinný postmortem sdílený napříč úřadem zavede poučení do runbooků a revize produkční připravenosti a soubor minulých incidentů informuje plánování kapacity a odolnosti pro špičková období následujícího roku.
 
 ## Obchodní zdůvodnění: motivace, ROI a TCO
 
@@ -109,7 +109,7 @@ Náklady přijetí jsou ve srovnání s přínosem skromné: školení velení i
 
 **Úroveň 2: Rozvoj.** Existují základní rozpisy pohotovosti a definice závažnosti a některé incidenty dostanou postmortem, ale praxe je napříč týmy nekonzistentní. Role jsou během reakce nejasné, jeden tým může vést disciplinovaný incident, zatímco další propadne chaosu, a nápravná opatření se sledují nahodile, pokud vůbec.
 
-**Úroveň 3: Standardizace.** Formální systém velení incidentu s jasnými rolemi a kritérii závažnosti je zdokumentovaný a konzistentně používaný v celé organizaci. Bezviné postmortemy jsou u významných incidentů standardem, nápravná opatření se zaznamenávají s vlastníky a termíny, pohotovost se odměňuje a jediný koordinační kanál a praxe stavové stránky se vynucují v celé organizaci, místo aby se ponechaly každému týmu.
+**Úroveň 3: Standardizace.** Formální systém velení incidentu s jasnými rolemi a kritérii závažnosti je zdokumentovaný a konzistentně používaný v celé organizaci. Bezvinné postmortemy jsou u významných incidentů standardem, nápravná opatření se zaznamenávají s vlastníky a termíny, pohotovost se odměňuje a jediný koordinační kanál a praxe stavové stránky se vynucují v celé organizaci, místo aby se ponechaly každému týmu.
 
 **Úroveň 4: Řízení.** Program incidentů se měří a řídí proti základním hodnotám. Sledujete dobu do odhalení, do potvrzení a do vyřešení, probuzení na směnu, míru dokončení nápravných opatření a míru opakovaných incidentů a tyto metriky v rytmu přezkoumáváte, abyste zachytili regrese. Úrovně závažnosti se uplatňují dost konzistentně, aby data byla důvěryhodná, zátěž upozorněními se drží pod výslovným stropem a rozhodnutí během incidentů i po nich se opírají o doklady, ne o instinkt.
 
@@ -130,7 +130,7 @@ Náklady přijetí jsou ve srovnání s přínosem skromné: školení velení i
 - Jasná struktura velení incidentu s definovanými rolemi a úrovněmi závažnosti umožňuje velkým skupinám koordinovat se pod tlakem.
 - Komunikujte brzy, často a poctivě s interními i externími zainteresovanými stranami; mlčení ničí důvěru.
 - Pohotovost udržujte udržitelnou férovými rozpisy, odměňováním a neúnavným omezováním hlučných upozornění.
-- Pořádejte bezviné postmortemy, které vedou k nápravným opatřením s vlastníky a sledováním, a dokončujte je.
+- Pořádejte bezvinné postmortemy, které vedou k nápravným opatřením s vlastníky a sledováním, a dokončujte je.
 - Souhrnné učení a prohledávatelná organizační paměť mění jednotlivé incidenty v trvalé zlepšení.
 
 ## Reference a další četba

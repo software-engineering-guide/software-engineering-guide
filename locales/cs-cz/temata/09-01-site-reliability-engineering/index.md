@@ -18,7 +18,7 @@ Podnikové a státní prostředí přidává další váhu. Regulovaná odvětv�
 - **Rozpočty chyb slaďují pobídky.** Mezera mezi SLO a 100 procenty je rozpočet rizika, který sdílejí vývojáři i provozovatelé a který nahrazuje hádky aritmetikou.
 - **Dřina je nepřítel.** Opakovaná, ruční, automatizovatelná provozní práce se má měřit, omezit stropem a systematicky odstraňovat.
 - **Automatizujte záměrně.** Automatizace je způsob, jak malý tým provozuje velký systém; investice do ní je plnohodnotnou inženýrskou činností.
-- **Bezviné učení.** Selhání se berou jako příležitost zlepšit systémy a procesy, ne trestat jednotlivce.
+- **Bezvinné učení.** Selhání se berou jako příležitost zlepšit systémy a procesy, ne trestat jednotlivce.
 
 ## Doporučení
 
@@ -80,7 +80,7 @@ Inženýrství spolehlivosti je ve skutečnosti o moudrém utrácení konečnýc
 
 **Podnik.** Výzvou je konzistence napříč mnoha týmy: sdílený slovník SLO, společné pravidlo rozpočtu chyb a laťka produkční připravenosti, kterou každá služba překoná, než ji SRE vezme do pohotovosti. Centrální skupina pro platformu a standardy plus vestavění inženýři spolehlivosti udržují praxi jednotnou, aniž by se staly úzkým hrdlem, a správa potřebuje, aby se rozpočty chyb hlásily a vynucovaly všude stejně. Observability infrastrukturu a investici do automatizace rozpočtujte výslovně a spolehlivost řiďte jako portfolio s metrikami, které vedení vidí.
 
-**Státní správa.** Veřejné služby často nesou zveřejněné cíle dostupnosti, zákonné závazky a auditní povinnosti, takže SLO a rozhodnutí o rozpočtu chyb se stávají záznamy, které hájíte před dozorovými orgány. Pravidla zadávání zakázek mohou omezit, jaké monitorování a hosting smíte použít, a očekávání transparentnosti vás tlačí zveřejňovat data o spolehlivosti na veřejném stavovém dashboardu. Extrémní sezonní špičky, jako daňové termíny a období přihlašování k dávkám, plánujte týdny dopředu a udržujte bezvinou kulturu postmortemů, aby veřejná selhání vedla ke zlepšení systému, ne k obviňování jednotlivců.
+**Státní správa.** Veřejné služby často nesou zveřejněné cíle dostupnosti, zákonné závazky a auditní povinnosti, takže SLO a rozhodnutí o rozpočtu chyb se stávají záznamy, které hájíte před dozorovými orgány. Pravidla zadávání zakázek mohou omezit, jaké monitorování a hosting smíte použít, a očekávání transparentnosti vás tlačí zveřejňovat data o spolehlivosti na veřejném stavovém dashboardu. Extrémní sezonní špičky, jako daňové termíny a období přihlašování k dávkám, plánujte týdny dopředu a udržujte bezvinnou kulturu postmortemů, aby veřejná selhání vedla ke zlepšení systému, ne k obviňování jednotlivců.
 
 ## Příklady
 
@@ -88,7 +88,7 @@ Inženýrství spolehlivosti je ve skutečnosti o moudrém utrácení konečnýc
 
 **Podnik.** Globální platební firma nastaví pro své transakční API SLO dostupnosti 99,99 procenta, což dává rozpočet chyb zhruba čtyři minuty za měsíc. Centrální platformový tým SRE vlastní sdílenou [observabilitu](https://en.wikipedia.org/wiki/Observability_(software)), nástroje pro incidenty a pravidlo rozpočtu chyb, zatímco vestavění inženýři spolehlivosti pracují uvnitř každé produktové skupiny. Když nová funkce pro odhalování podvodů spálí za týden polovinu měsíčního rozpočtu, předem dohodnuté pravidlo zmrazí nekritická vydání, dokud práce na spolehlivosti neobnoví rezervu. Vedoucí to přijmou bez diskuse, protože pravidlo předem schválili.
 
-**Státní správa.** Národní daňový úřad provozuje online službu podávání přiznání s extrémními sezonními špičkami kolem ročního termínu. Jeho tým SRE prognózuje poptávku z minulých let plus změny populace a politiky, zátěžově testuje na několikanásobek běžné špičky a kapacitu předzřizuje týdny dopředu. Veřejná SLO pro dostupnost a latenci stránek jdou na stavový dashboard. Bezviná kultura [postmortemů](https://en.wikipedia.org/wiki/Postmortem_documentation) (přezkoumávání selhání za účelem zlepšit systémy, ne přiřadit vinu jednotlivcům) a mandát k automatizaci vytrvale snižují ruční zásahy, které kdysi ovládaly období podávání, a uvolňují lidi, aby systém zlepšovali, místo aby ho jen ošetřovali od termínu k termínu.
+**Státní správa.** Národní daňový úřad provozuje online službu podávání přiznání s extrémními sezonními špičkami kolem ročního termínu. Jeho tým SRE prognózuje poptávku z minulých let plus změny populace a politiky, zátěžově testuje na několikanásobek běžné špičky a kapacitu předzřizuje týdny dopředu. Veřejná SLO pro dostupnost a latenci stránek jdou na stavový dashboard. Bezvinná kultura [postmortemů](https://en.wikipedia.org/wiki/Postmortem_documentation) (přezkoumávání selhání za účelem zlepšit systémy, ne přiřadit vinu jednotlivcům) a mandát k automatizaci vytrvale snižují ruční zásahy, které kdysi ovládaly období podávání, a uvolňují lidi, aby systém zlepšovali, místo aby ho jen ošetřovali od termínu k termínu.
 
 ## Obchodní zdůvodnění: motivace, ROI a TCO
 
