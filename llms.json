@@ -49804,6 +49804,11 @@
      "number": "1.0",
      "title": "Úvod k části 1: Lidé",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/01-00-uvod-lide/"
+    },
+    {
+     "number": "1.1",
+     "title": "Hodnoty softwarového inženýrství",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/01-01-hodnoty-softwaroveho-inzenyrstvi/"
     }
    ]
   }
