@@ -50424,6 +50424,11 @@
      "number": "12.1",
      "title": "Slovníček",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-01-slovnicek/"
+    },
+    {
+     "number": "12.2",
+     "title": "Kontrolní seznamy",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-02-kontrolni-seznamy/"
     }
    ]
   }
