@@ -50314,6 +50314,11 @@
      "number": "10.5",
      "title": "Etika, odpovědnost a veřejný zájem",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-05-etika-odpovednost-a-verejny-zajem/"
+    },
+    {
+     "number": "10.6",
+     "title": "Řízení projektů",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-06-rizeni-projektu/"
     }
    ]
   }
