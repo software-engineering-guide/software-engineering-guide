@@ -50319,6 +50319,11 @@
      "number": "10.6",
      "title": "Řízení projektů",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-06-rizeni-projektu/"
+    },
+    {
+     "number": "10.7",
+     "title": "Agile",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-07-agile/"
     }
    ]
   }
