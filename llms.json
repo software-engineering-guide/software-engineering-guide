@@ -50024,6 +50024,11 @@
      "number": "4.6",
      "title": "Soulad a správa",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-06-soulad-a-sprava/"
+    },
+    {
+     "number": "4.7",
+     "title": "Správa identit a přístupu",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-07-sprava-identit-a-pristupu/"
     }
    ]
   }
