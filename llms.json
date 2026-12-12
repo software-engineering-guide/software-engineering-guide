@@ -50354,6 +50354,11 @@
      "number": "10.13",
      "title": "Meziorganizační spolupráce",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-13-meziorganizacni-spoluprace/"
+    },
+    {
+     "number": "10.14",
+     "title": "Produktové řízení a discovery",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-14-produktove-rizeni-a-discovery/"
     }
    ]
   }
