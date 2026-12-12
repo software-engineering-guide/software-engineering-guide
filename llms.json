@@ -49050,6 +49050,749 @@
      "url": "https://software-engineering-guide.github.io/et-001/teemad/12-07-register/"
     }
    ]
+  },
+  {
+   "code": "bho-001",
+   "label": "भोजपुरी",
+   "home": "https://software-engineering-guide.github.io/bho-001/",
+   "topicsSegment": "विषय",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "भाग 1 के परिचय: लोग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-00-लोग/"
+    },
+    {
+     "number": "1.1",
+     "title": "सॉफ्टवेयर इंजीनियरिंग के मूल्य",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-01-सॉफ्टवेयर-इंजीनियरिंग-के-मूल्य/"
+    },
+    {
+     "number": "1.2",
+     "title": "टीम टोपोलॉजी आ संगठन के डिजाइन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-02-टीम-टोपोलॉजी-आ-संगठन-डिजाइन/"
+    },
+    {
+     "number": "1.3",
+     "title": "भूमिका, करियर सीढ़ी आ विकास",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-03-भूमिका-करियर-सीढ़ी-आ-विकास/"
+    },
+    {
+     "number": "1.4",
+     "title": "काम करे के तरीका",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-04-काम-करे-के-तरीका/"
+    },
+    {
+     "number": "1.5",
+     "title": "निर्णय आ शासन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-05-निर्णय-आ-शासन/"
+    },
+    {
+     "number": "1.6",
+     "title": "निर्णय अभिलेख",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-06-निर्णय-अभिलेख/"
+    },
+    {
+     "number": "1.7",
+     "title": "इंजीनियरिंग मानक आ अपवाद",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-07-इंजीनियरिंग-मानक-आ-अपवाद/"
+    },
+    {
+     "number": "1.8",
+     "title": "भर्ती, साक्षात्कार आ ऑनबोर्डिंग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-08-भर्ती-साक्षात्कार-आ-ऑनबोर्डिंग/"
+    },
+    {
+     "number": "1.9",
+     "title": "बिखरल आ दूर से काम",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-09-बिखरल-आ-दूर-से-काम/"
+    },
+    {
+     "number": "1.10",
+     "title": "इंजीनियरिंग असरदारी आ डेवलपर उत्पादकता",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-10-इंजीनियरिंग-असरदारी-आ-डेवलपर-उत्पादकता/"
+    },
+    {
+     "number": "1.11",
+     "title": "इंजीनियरिंग प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-11-इंजीनियरिंग-प्रबंधन/"
+    },
+    {
+     "number": "1.12",
+     "title": "विविधता, बराबरी, समावेश आ अपनापन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-12-विविधता-बराबरी-समावेश-आ-अपनापन/"
+    },
+    {
+     "number": "1.13",
+     "title": "mentoring, coaching आ ज्ञान साझा करल",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/01-13-मेंटरिंग-कोचिंग-आ-ज्ञान-साझा/"
+    },
+    {
+     "number": "2.0",
+     "title": "भाग 2 के परिचय: सॉफ्टवेयर प्रोग्रामिंग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-00-सॉफ्टवेयर-प्रोग्रामिंग/"
+    },
+    {
+     "number": "2.1",
+     "title": "कोडिंग मानक आ शैली",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-01-कोडिंग-मानक-आ-शैली/"
+    },
+    {
+     "number": "2.2",
+     "title": "सॉफ्टवेयर डिजाइन सिद्धांत",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-02-सॉफ्टवेयर-डिजाइन-सिद्धांत/"
+    },
+    {
+     "number": "2.3",
+     "title": "API आ interface डिजाइन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-03-API-आ-इंटरफेस-डिजाइन/"
+    },
+    {
+     "number": "2.4",
+     "title": "टेस्टिंग रणनीति",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-04-टेस्टिंग-रणनीति/"
+    },
+    {
+     "number": "2.5",
+     "title": "कोड समीक्षा आ सहयोग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-05-कोड-समीक्षा-आ-सहयोग/"
+    },
+    {
+     "number": "2.6",
+     "title": "संस्करण नियंत्रण आ source प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-06-संस्करण-नियंत्रण-आ-स्रोत-प्रबंधन/"
+    },
+    {
+     "number": "2.7",
+     "title": "दस्तावेज",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-07-दस्तावेज/"
+    },
+    {
+     "number": "2.8",
+     "title": "सॉफ्टवेयर जरूरत",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-08-सॉफ्टवेयर-जरूरत/"
+    },
+    {
+     "number": "2.9",
+     "title": "सॉफ्टवेयर निर्माण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-09-सॉफ्टवेयर-निर्माण/"
+    },
+    {
+     "number": "2.10",
+     "title": "सॉफ्टवेयर कॉन्फिगरेशन प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-10-सॉफ्टवेयर-कॉन्फिगरेशन-प्रबंधन/"
+    },
+    {
+     "number": "2.11",
+     "title": "सॉफ्टवेयर गुणवत्ता",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-11-सॉफ्टवेयर-गुणवत्ता/"
+    },
+    {
+     "number": "2.12",
+     "title": "सॉफ्टवेयर मॉडल आ तरीका",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-12-सॉफ्टवेयर-मॉडल-आ-तरीका/"
+    },
+    {
+     "number": "2.13",
+     "title": "कंप्यूटिंग, गणितीय आ इंजीनियरिंग बुनियाद",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-13-कंप्यूटिंग-गणितीय-आ-इंजीनियरिंग-बुनियाद/"
+    },
+    {
+     "number": "2.14",
+     "title": "परियोजना आ रिपॉजिटरी के संरचना",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-14-परियोजना-आ-रिपॉजिटरी-संरचना/"
+    },
+    {
+     "number": "2.15",
+     "title": "डिबगिंग आ समस्या-निवारण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-15-डिबगिंग-आ-समस्या-निवारण/"
+    },
+    {
+     "number": "2.16",
+     "title": "प्रदर्शन इंजीनियरिंग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-16-प्रदर्शन-इंजीनियरिंग/"
+    },
+    {
+     "number": "2.17",
+     "title": "समवर्तिता आ समानांतरता",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-17-समवर्तिता-आ-समानांतरता/"
+    },
+    {
+     "number": "2.18",
+     "title": "निर्भरता आ आपूर्ति-शृंखला प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-18-निर्भरता-आ-आपूर्ति-शृंखला-प्रबंधन/"
+    },
+    {
+     "number": "2.19",
+     "title": "रिफैक्टरिंग आ तकनीकी ऋण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-19-रिफैक्टरिंग-आ-तकनीकी-ऋण/"
+    },
+    {
+     "number": "2.20",
+     "title": "त्रुटि संभार आ लचीलापन पैटर्न",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-20-त्रुटि-संभार-आ-लचीलापन-पैटर्न/"
+    },
+    {
+     "number": "2.21",
+     "title": "टाइप सिस्टम आ स्थिर विश्लेषण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/02-21-टाइप-सिस्टम-आ-स्थिर-विश्लेषण/"
+    },
+    {
+     "number": "3.0",
+     "title": "भाग 3 के परिचय: सिस्टम",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-00-सिस्टम/"
+    },
+    {
+     "number": "3.1",
+     "title": "आर्किटेक्चर के बुनियाद",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-01-आर्किटेक्चर-के-बुनियाद/"
+    },
+    {
+     "number": "3.2",
+     "title": "आर्किटेक्चरल शैली आ पैटर्न",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-02-आर्किटेक्चरल-शैली-आ-पैटर्न/"
+    },
+    {
+     "number": "3.3",
+     "title": "वितरित सिस्टम",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-03-वितरित-सिस्टम/"
+    },
+    {
+     "number": "3.4",
+     "title": "डेटा आर्किटेक्चर आ भंडारण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-04-डेटा-आर्किटेक्चर-आ-भंडारण/"
+    },
+    {
+     "number": "3.5",
+     "title": "स्केलेबिलिटी, प्रदर्शन आ लचीलापन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-05-स्केलेबिलिटी-प्रदर्शन-आ-लचीलापन/"
+    },
+    {
+     "number": "3.6",
+     "title": "लेगेसी आधुनिकीकरण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-06-लेगेसी-आधुनिकीकरण/"
+    },
+    {
+     "number": "3.7",
+     "title": "सॉफ्टवेयर रखरखाव",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-07-सॉफ्टवेयर-रखरखाव/"
+    },
+    {
+     "number": "3.8",
+     "title": "अंतर-संचालनीयता आ खुला मानक",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-08-अंतर-संचालनीयता-आ-खुला-मानक/"
+    },
+    {
+     "number": "3.9",
+     "title": "सिस्टम इंजीनियरिंग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-09-सिस्टम-इंजीनियरिंग/"
+    },
+    {
+     "number": "3.10",
+     "title": "एम्बेडेड आ रियल-टाइम सिस्टम",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-10-एम्बेडेड-आ-रियल-टाइम-सिस्टम/"
+    },
+    {
+     "number": "3.11",
+     "title": "क्लाउड आर्किटेक्चर",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-11-क्लाउड-आर्किटेक्चर/"
+    },
+    {
+     "number": "3.12",
+     "title": "घटना-संचालित आर्किटेक्चर आ मैसेजिंग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-12-घटना-संचालित-आर्किटेक्चर-आ-मैसेजिंग/"
+    },
+    {
+     "number": "3.13",
+     "title": "नेटवर्किंग आ कनेक्टिविटी",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-13-नेटवर्किंग-आ-कनेक्टिविटी/"
+    },
+    {
+     "number": "3.14",
+     "title": "मल्टी-टेनेंसी आ SaaS आर्किटेक्चर",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-14-मल्टी-टेनेंसी-आ-SaaS-आर्किटेक्चर/"
+    },
+    {
+     "number": "3.15",
+     "title": "कैशिंग आ सामग्री वितरण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-15-कैशिंग-आ-सामग्री-वितरण/"
+    },
+    {
+     "number": "3.16",
+     "title": "API गेटवे आ सर्विस मेश",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-16-API-गेटवे-आ-सर्विस-मेश/"
+    },
+    {
+     "number": "3.17",
+     "title": "खोज आ सूचना पुनर्प्राप्ति",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/03-17-खोज-आ-सूचना-पुनर्प्राप्ति/"
+    },
+    {
+     "number": "4.0",
+     "title": "भाग 4 के परिचय: सुरक्षा",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-00-सुरक्षा/"
+    },
+    {
+     "number": "4.1",
+     "title": "सुरक्षा के बुनियाद आ संस्कृति",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-01-सुरक्षा-के-बुनियाद-आ-संस्कृति/"
+    },
+    {
+     "number": "4.2",
+     "title": "एप्लिकेशन सुरक्षा",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-02-एप्लिकेशन-सुरक्षा/"
+    },
+    {
+     "number": "4.3",
+     "title": "बुनियादी ढाँचा आ क्लाउड सुरक्षा",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-03-बुनियादी-ढाँचा-आ-क्लाउड-सुरक्षा/"
+    },
+    {
+     "number": "4.4",
+     "title": "सुरक्षा संचालन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-04-सुरक्षा-संचालन/"
+    },
+    {
+     "number": "4.5",
+     "title": "निजता आ डेटा सुरक्षा",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-05-निजता-आ-डेटा-सुरक्षा/"
+    },
+    {
+     "number": "4.6",
+     "title": "अनुपालन आ शासन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-06-अनुपालन-आ-शासन/"
+    },
+    {
+     "number": "4.7",
+     "title": "पहचान आ पहुँच प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-07-पहचान-आ-पहुँच-प्रबंधन/"
+    },
+    {
+     "number": "4.8",
+     "title": "क्रिप्टोग्राफी आ कुंजी प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-08-क्रिप्टोग्राफी-आ-कुंजी-प्रबंधन/"
+    },
+    {
+     "number": "4.9",
+     "title": "सुरक्षित सॉफ्टवेयर विकास जीवनचक्र",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-09-सुरक्षित-सॉफ्टवेयर-विकास-जीवनचक्र/"
+    },
+    {
+     "number": "4.10",
+     "title": "पेनिट्रेशन टेस्टिंग आ रेड टीमिंग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/04-10-पेनिट्रेशन-टेस्टिंग-आ-रेड-टीमिंग/"
+    },
+    {
+     "number": "5.0",
+     "title": "भाग 5 के परिचय: UI/UX डिजाइन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-00-UI-UX-डिजाइन/"
+    },
+    {
+     "number": "5.1",
+     "title": "UX के बुनियाद",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-01-UX-के-बुनियाद/"
+    },
+    {
+     "number": "5.2",
+     "title": "UI डिजाइन आ डिजाइन सिस्टम",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-02-UI-डिजाइन-आ-डिजाइन-सिस्टम/"
+    },
+    {
+     "number": "5.3",
+     "title": "पहुँच-योग्यता",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-03-पहुँच-योग्यता/"
+    },
+    {
+     "number": "5.4",
+     "title": "सामग्री आ संचार डिजाइन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-04-सामग्री-आ-संचार-डिजाइन/"
+    },
+    {
+     "number": "5.5",
+     "title": "अंतरराष्ट्रीयकरण आ स्थानीयकरण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-05-अंतरराष्ट्रीयकरण-आ-स्थानीयकरण/"
+    },
+    {
+     "number": "5.6",
+     "title": "फ्रंटएंड इंजीनियरिंग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-06-फ्रंटएंड-इंजीनियरिंग/"
+    },
+    {
+     "number": "5.7",
+     "title": "मोबाइल एप्लिकेशन विकास",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-07-मोबाइल-एप्लिकेशन-विकास/"
+    },
+    {
+     "number": "5.8",
+     "title": "डिजाइन शोध आ उपयोगिता परीक्षण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-08-डिजाइन-शोध-आ-उपयोगिता-परीक्षण/"
+    },
+    {
+     "number": "5.9",
+     "title": "सेवा डिजाइन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-09-सेवा-डिजाइन/"
+    },
+    {
+     "number": "5.10",
+     "title": "डेटा विजुअलाइजेशन डिजाइन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/05-10-डेटा-विजुअलाइजेशन-डिजाइन/"
+    },
+    {
+     "number": "6.0",
+     "title": "भाग 6 के परिचय: कृत्रिम बुद्धिमत्ता",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/06-00-कृत्रिम-बुद्धिमत्ता/"
+    },
+    {
+     "number": "6.1",
+     "title": "AI रणनीति आ तत्परता",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/06-01-AI-रणनीति-आ-तत्परता/"
+    },
+    {
+     "number": "6.2",
+     "title": "मशीन लर्निंग इंजीनियरिंग (MLOps)",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/06-02-MLOps/"
+    },
+    {
+     "number": "6.3",
+     "title": "जेनरेटिव AI आ LLM एप्लिकेशन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/06-03-जेनरेटिव-AI-आ-LLM-एप्लिकेशन/"
+    },
+    {
+     "number": "6.4",
+     "title": "AI-सहायता प्राप्त सॉफ्टवेयर विकास",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/06-04-AI-सहायता-प्राप्त-सॉफ्टवेयर-विकास/"
+    },
+    {
+     "number": "6.5",
+     "title": "जिम्मेदार आ भरोसेमंद AI",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/06-05-जिम्मेदार-आ-भरोसेमंद-AI/"
+    },
+    {
+     "number": "6.6",
+     "title": "AI बुनियादी ढाँचा आ संचालन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/06-06-AI-बुनियादी-ढाँचा-आ-संचालन/"
+    },
+    {
+     "number": "6.7",
+     "title": "AI एजेंट आ एजेंटिक सिस्टम",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/06-07-AI-एजेंट-आ-एजेंटिक-सिस्टम/"
+    },
+    {
+     "number": "6.8",
+     "title": "AI मूल्यांकन आ परीक्षण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/06-08-AI-मूल्यांकन-आ-परीक्षण/"
+    },
+    {
+     "number": "6.9",
+     "title": "प्रॉम्प्ट इंजीनियरिंग आ संदर्भ डिजाइन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/06-09-प्रॉम्प्ट-इंजीनियरिंग-आ-संदर्भ-डिजाइन/"
+    },
+    {
+     "number": "7.0",
+     "title": "भाग 7 के परिचय: डेटा, विश्लेषण, आ अंतर्दृष्टि",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/07-00-डेटा-आ-विश्लेषण/"
+    },
+    {
+     "number": "7.1",
+     "title": "डेटा रणनीति आ शासन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/07-01-डेटा-रणनीति-आ-शासन/"
+    },
+    {
+     "number": "7.2",
+     "title": "डेटा इंजीनियरिंग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/07-02-डेटा-इंजीनियरिंग/"
+    },
+    {
+     "number": "7.3",
+     "title": "विश्लेषण आ बिजनेस इंटेलिजेंस",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/07-03-विश्लेषण-आ-बिजनेस-इंटेलिजेंस/"
+    },
+    {
+     "number": "7.4",
+     "title": "उत्पाद विश्लेषण आ प्रयोग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/07-04-उत्पाद-विश्लेषण-आ-प्रयोग/"
+    },
+    {
+     "number": "7.5",
+     "title": "निर्णय विज्ञान आ डेटा-सूचित संस्कृति",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/07-05-निर्णय-विज्ञान-आ-डेटा-सूचित-संस्कृति/"
+    },
+    {
+     "number": "7.6",
+     "title": "रियल-टाइम आ स्ट्रीमिंग डेटा",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/07-06-रियल-टाइम-आ-स्ट्रीमिंग-डेटा/"
+    },
+    {
+     "number": "7.7",
+     "title": "डेटा मॉडलिंग आ सिमेंटिक परत",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/07-07-डेटा-मॉडलिंग-आ-सिमेंटिक-परत/"
+    },
+    {
+     "number": "7.8",
+     "title": "डेटा गुणवत्ता आ अवलोकन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/07-08-डेटा-गुणवत्ता-आ-अवलोकन/"
+    },
+    {
+     "number": "7.9",
+     "title": "मास्टर डेटा आ संदर्भ डेटा प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/07-09-मास्टर-डेटा-आ-संदर्भ-डेटा-प्रबंधन/"
+    },
+    {
+     "number": "8.0",
+     "title": "भाग 8 के परिचय: स्वचालन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/08-00-स्वचालन/"
+    },
+    {
+     "number": "8.1",
+     "title": "CI/CD आ डिलीवरी",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/08-01-CI-CD-आ-डिलीवरी/"
+    },
+    {
+     "number": "8.2",
+     "title": "कोड के रूप में बुनियादी ढाँचा आ कॉन्फ़िगरेशन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/08-02-कोड-के-रूप-में-बुनियादी-ढाँचा-आ-कॉन्फ़िगरेशन/"
+    },
+    {
+     "number": "8.3",
+     "title": "कंटेनर, आर्केस्ट्रेशन, आ क्लाउड-नेटिव",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/08-03-कंटेनर-आर्केस्ट्रेशन-आ-क्लाउड-नेटिव/"
+    },
+    {
+     "number": "8.4",
+     "title": "मंच इंजीनियरिंग आ डेवलपर अनुभव",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/08-04-मंच-इंजीनियरिंग-आ-डेवलपर-अनुभव/"
+    },
+    {
+     "number": "8.5",
+     "title": "परीक्षण आ प्रक्रिया स्वचालन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/08-05-परीक्षण-आ-प्रक्रिया-स्वचालन/"
+    },
+    {
+     "number": "8.6",
+     "title": "रिलीज प्रबंधन आ प्रगतिशील डिलीवरी",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/08-06-रिलीज-प्रबंधन-आ-प्रगतिशील-डिलीवरी/"
+    },
+    {
+     "number": "8.7",
+     "title": "बिल्ड सिस्टम आ आर्टिफैक्ट प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/08-07-बिल्ड-सिस्टम-आ-आर्टिफैक्ट-प्रबंधन/"
+    },
+    {
+     "number": "9.0",
+     "title": "भाग 9 के परिचय: संचालन, भरोसेमंदी, आ अवलोकन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/09-00-संचालन-भरोसेमंदी-आ-अवलोकन/"
+    },
+    {
+     "number": "9.1",
+     "title": "साइट भरोसेमंदी इंजीनियरिंग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/09-01-साइट-भरोसेमंदी-इंजीनियरिंग/"
+    },
+    {
+     "number": "9.2",
+     "title": "अवलोकन आ टेलीमेट्री",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/09-02-अवलोकन-आ-टेलीमेट्री/"
+    },
+    {
+     "number": "9.3",
+     "title": "घटना प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/09-03-घटना-प्रबंधन/"
+    },
+    {
+     "number": "9.4",
+     "title": "लागत, स्थिरता, आ हरियर सॉफ्टवेयर",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/09-04-लागत-स्थिरता-आ-हरियर-सॉफ्टवेयर/"
+    },
+    {
+     "number": "9.5",
+     "title": "आपदा रिकवरी आ कारोबार निरंतरता",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/09-05-आपदा-रिकवरी-आ-कारोबार-निरंतरता/"
+    },
+    {
+     "number": "9.6",
+     "title": "अराजकता इंजीनियरिंग आ लचीलापन परीक्षण",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/09-06-अराजकता-इंजीनियरिंग-आ-लचीलापन-परीक्षण/"
+    },
+    {
+     "number": "9.7",
+     "title": "क्षमता योजना आ माँग पूर्वानुमान",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/09-07-क्षमता-योजना-आ-माँग-पूर्वानुमान/"
+    },
+    {
+     "number": "9.8",
+     "title": "ऑन-कॉल आ संचालन तैयारी",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/09-08-ऑन-कॉल-आ-संचालन-तैयारी/"
+    },
+    {
+     "number": "10.0",
+     "title": "भाग 10 के परिचय: परियोजना/उत्पाद/कार्यक्रम प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-00-परियोजना-उत्पाद-कार्यक्रम-प्रबंधन/"
+    },
+    {
+     "number": "10.1",
+     "title": "पोर्टफोलियो आ कार्यक्रम प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-01-पोर्टफोलियो-आ-कार्यक्रम-प्रबंधन/"
+    },
+    {
+     "number": "10.2",
+     "title": "जोखिम, ऑडिट, आ आश्वासन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-02-जोखिम-ऑडिट-आ-आश्वासन/"
+    },
+    {
+     "number": "10.3",
+     "title": "खरीद, ओपन सोर्स, आ लाइसेंसिंग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-03-खरीद-ओपन-सोर्स-आ-लाइसेंसिंग/"
+    },
+    {
+     "number": "10.4",
+     "title": "बड़ आ लंबे समय तक चले वाला सिस्टम के टिकाऊ बनावल",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-04-बड़-आ-लंबे-समय-तक-चले-वाला-सिस्टम-के-टिकाऊ-बनावल/"
+    },
+    {
+     "number": "10.5",
+     "title": "नैतिकता, जवाबदेही, आ जनहित",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-05-नैतिकता-जवाबदेही-आ-जनहित/"
+    },
+    {
+     "number": "10.6",
+     "title": "परियोजना प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-06-परियोजना-प्रबंधन/"
+    },
+    {
+     "number": "10.7",
+     "title": "एजाइल",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-07-एजाइल/"
+    },
+    {
+     "number": "10.8",
+     "title": "परिपक्वता मॉडल",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-08-परिपक्वता-मॉडल/"
+    },
+    {
+     "number": "10.9",
+     "title": "नवाचार साझेदारी",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-09-नवाचार-साझेदारी/"
+    },
+    {
+     "number": "10.10",
+     "title": "सॉफ्टवेयर इंजीनियरिंग अर्थशास्त्र",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-10-सॉफ्टवेयर-इंजीनियरिंग-अर्थशास्त्र/"
+    },
+    {
+     "number": "10.11",
+     "title": "डिजिटल संप्रभुता",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-11-डिजिटल-संप्रभुता/"
+    },
+    {
+     "number": "10.12",
+     "title": "ओपन सोर्स बनाम क्लोज्ड सोर्स",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-12-ओपन-सोर्स-बनाम-क्लोज्ड-सोर्स/"
+    },
+    {
+     "number": "10.13",
+     "title": "अंतर-संगठन सहयोग",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-13-अंतर-संगठन-सहयोग/"
+    },
+    {
+     "number": "10.14",
+     "title": "उत्पाद प्रबंधन आ खोज",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-14-उत्पाद-प्रबंधन-आ-खोज/"
+    },
+    {
+     "number": "10.15",
+     "title": "अनुमान आ पूर्वानुमान",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-15-अनुमान-आ-पूर्वानुमान/"
+    },
+    {
+     "number": "10.16",
+     "title": "हितधारक प्रबंधन आ संवाद",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-16-हितधारक-प्रबंधन-आ-संवाद/"
+    },
+    {
+     "number": "10.17",
+     "title": "संगठनात्मक बदलाव प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-17-संगठनात्मक-बदलाव-प्रबंधन/"
+    },
+    {
+     "number": "10.18",
+     "title": "ओपन सोर्स प्रोग्राम ऑफिस (OSPO) आ अपस्ट्रीम योगदान",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/10-18-ओपन-सोर्स-प्रोग्राम-ऑफिस-आ-अपस्ट्रीम-योगदान/"
+    },
+    {
+     "number": "11.0",
+     "title": "भाग 11 के परिचय: प्रवाह: खोज आ डिलीवरी पाइपलाइन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/11-00-प्रवाह-खोज-आ-डिलीवरी/"
+    },
+    {
+     "number": "11.1",
+     "title": "खोज पाइपलाइन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/11-01-खोज-पाइपलाइन/"
+    },
+    {
+     "number": "11.2",
+     "title": "डिलीवरी पाइपलाइन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/11-02-डिलीवरी-पाइपलाइन/"
+    },
+    {
+     "number": "11.3",
+     "title": "कतार सिद्धांत",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/11-03-कतार-सिद्धांत/"
+    },
+    {
+     "number": "11.4",
+     "title": "उद्देश्य आ मुख्य परिणाम (OKR)",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/11-04-उद्देश्य-आ-मुख्य-परिणाम/"
+    },
+    {
+     "number": "11.5",
+     "title": "मुख्य प्रदर्शन संकेतक (KPI)",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/11-05-मुख्य-प्रदर्शन-संकेतक/"
+    },
+    {
+     "number": "11.6",
+     "title": "मूल्य-धारा मैपिंग आ देरी के लागत",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/11-06-मूल्य-धारा-मैपिंग-आ-देरी-के-लागत/"
+    },
+    {
+     "number": "12.0",
+     "title": "परिशिष्ट",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/12-00-परिशिष्ट/"
+    },
+    {
+     "number": "12.1",
+     "title": "शब्दावली",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/12-01-शब्दावली/"
+    },
+    {
+     "number": "12.2",
+     "title": "चेकलिस्ट",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/12-02-चेकलिस्ट/"
+    },
+    {
+     "number": "12.3",
+     "title": "टेम्पलेट",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/12-03-टेम्पलेट/"
+    },
+    {
+     "number": "12.4",
+     "title": "परिपक्वता आत्म-मूल्यांकन",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/12-04-परिपक्वता-आत्म-मूल्यांकन/"
+    },
+    {
+     "number": "12.5",
+     "title": "संदर्भ",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/12-05-संदर्भ/"
+    },
+    {
+     "number": "12.6",
+     "title": "अपनावे के रोडमैप",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/12-06-अपनावे-के-रोडमैप/"
+    },
+    {
+     "number": "12.7",
+     "title": "सूचकांक",
+     "url": "https://software-engineering-guide.github.io/bho-001/विषय/12-07-सूचकांक/"
+    }
+   ]
   }
  ]
 }

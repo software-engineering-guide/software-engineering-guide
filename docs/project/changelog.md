@@ -7,6 +7,9 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Added
 
+- Locales `bho-in` (Bhojpuri, India) and `bho-001` (Bhojpuri): all 147 chapters translated, with Bhojpuri
+  directory segments under `विषय/` and matching `.locale-peer-id` files; `bho-001` is a copy of `bho-in`.
+  Both registered in `locales.tsv`, each with a `sitemap.xml`. Machine translated, not reviewed by native speakers.
 - Locales `et-ee` (Estonian, Estonia) and `et-001` (Estonian): all 147 chapters translated, with Estonian
   directory segments under `teemad/` and matching `.locale-peer-id` files; `et-001` is a copy of `et-ee`.
   Both registered in `locales.tsv`, each with a `sitemap.xml`. Machine translated, not reviewed by native speakers.
