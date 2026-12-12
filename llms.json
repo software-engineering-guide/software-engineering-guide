@@ -50109,6 +50109,11 @@
      "number": "6.1",
      "title": "Strategie a připravenost na AI",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-01-strategie-a-pripravenost-na-ai/"
+    },
+    {
+     "number": "6.2",
+     "title": "Inženýrství strojového učení (MLOps)",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-02-inzenyrstvi-strojoveho-uceni-mlops/"
     }
    ]
   }
