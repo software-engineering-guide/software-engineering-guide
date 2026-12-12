@@ -49984,6 +49984,11 @@
      "number": "3.16",
      "title": "API gatewaye a service mesh",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-16-api-gatewaye-a-service-mesh/"
+    },
+    {
+     "number": "3.17",
+     "title": "Vyhledávání a získávání informací",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-17-vyhledavani-a-ziskavani-informaci/"
     }
    ]
   }
