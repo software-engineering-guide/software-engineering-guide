@@ -50269,6 +50269,11 @@
      "number": "9.5",
      "title": "Obnova po havárii a kontinuita provozu",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/09-05-obnova-po-havarii-a-kontinuita-provozu/"
+    },
+    {
+     "number": "9.6",
+     "title": "Chaos engineering a testování odolnosti",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/09-06-chaos-engineering-a-testovani-odolnosti/"
     }
    ]
   }
