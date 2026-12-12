@@ -50444,6 +50444,11 @@
      "number": "12.5",
      "title": "Reference",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-05-reference/"
+    },
+    {
+     "number": "12.6",
+     "title": "Plán zavádění",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-06-plan-zavadeni/"
     }
    ]
   }
