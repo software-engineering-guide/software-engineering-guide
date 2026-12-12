@@ -49844,6 +49844,11 @@
      "number": "2.1",
      "title": "Standardy kódování a styl",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-01-standardy-kodovani-a-styl/"
+    },
+    {
+     "number": "2.2",
+     "title": "Principy návrhu softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-02-principy-navrhu-softwaru/"
     }
    ]
   }
