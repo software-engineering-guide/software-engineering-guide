@@ -50234,6 +50234,11 @@
      "number": "8.6",
      "title": "Řízení vydání a progresivní dodávání",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-06-rizeni-vydani-a-progresivni-dodavani/"
+    },
+    {
+     "number": "8.7",
+     "title": "Sestavovací systémy a správa artefaktů",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-07-sestavovaci-systemy-a-sprava-artefaktu/"
     }
    ]
   }
