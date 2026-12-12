@@ -49976,6 +49976,11 @@
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-20-zpracovani-chyb-a-vzorce-odolnosti/"
     },
     {
+     "number": "2.21",
+     "title": "Typové systémy a statická analýza",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-21-typove-systemy-a-staticka-analyza/"
+    },
+    {
      "number": "3.0",
      "title": "Úvod do části 3: Systémy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-00-uvod-systemy/"
