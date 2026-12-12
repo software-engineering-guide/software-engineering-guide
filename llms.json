@@ -49959,6 +49959,11 @@
      "number": "3.11",
      "title": "Cloudová architektura",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-11-cloudova-architektura/"
+    },
+    {
+     "number": "3.12",
+     "title": "Událostmi řízená architektura a zasílání zpráv",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-12-udalostmi-rizena-architektura-a-zasilani-zprav/"
     }
    ]
   }
