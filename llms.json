@@ -50224,6 +50224,11 @@
      "number": "8.4",
      "title": "Platformové inženýrství a vývojářská zkušenost",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-04-platformove-inzenyrstvi-a-vyvojarska-zkusenost/"
+    },
+    {
+     "number": "8.5",
+     "title": "Automatizace testů a procesů",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-05-automatizace-testu-a-procesu/"
     }
    ]
   }
