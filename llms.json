@@ -50294,6 +50294,11 @@
      "number": "10.1",
      "title": "Řízení portfolia a programů",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-01-rizeni-portfolia-a-programu/"
+    },
+    {
+     "number": "10.2",
+     "title": "Rizika, audit a ujištění",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-02-rizika-audit-a-ujisteni/"
     }
    ]
   }
