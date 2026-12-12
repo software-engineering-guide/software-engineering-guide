@@ -50184,6 +50184,11 @@
      "number": "7.6",
      "title": "Data v reálném čase a streamování",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-06-data-v-realnem-case-a-streamovani/"
+    },
+    {
+     "number": "7.7",
+     "title": "Datové modelování a sémantická vrstva",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-07-datove-modelovani-a-semanticka-vrstva/"
     }
    ]
   }
