@@ -47492,6 +47492,11 @@
      "number": "11.0",
      "title": "भाग 11 के परिचय: प्रवाह: खोज आ डिलीवरी पाइपलाइन",
      "url": "https://software-engineering-guide.github.io/bho-in/विषय/11-00-प्रवाह-खोज-आ-डिलीवरी/"
+    },
+    {
+     "number": "11.1",
+     "title": "खोज पाइपलाइन",
+     "url": "https://software-engineering-guide.github.io/bho-in/विषय/11-01-खोज-पाइपलाइन/"
     }
    ]
   },
