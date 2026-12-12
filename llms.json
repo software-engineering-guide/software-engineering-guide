@@ -50124,6 +50124,11 @@
      "number": "6.4",
      "title": "Vývoj softwaru s pomocí AI",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-04-vyvoj-softwaru-s-pomoci-ai/"
+    },
+    {
+     "number": "6.5",
+     "title": "Odpovědná a důvěryhodná AI",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-05-odpovedna-a-duveryhodna-ai/"
     }
    ]
   }
