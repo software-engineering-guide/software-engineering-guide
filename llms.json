@@ -49879,6 +49879,11 @@
      "number": "2.8",
      "title": "Softwarové požadavky",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-08-softwarove-pozadavky/"
+    },
+    {
+     "number": "2.9",
+     "title": "Konstrukce softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-09-konstrukce-softwaru/"
     }
    ]
   }
