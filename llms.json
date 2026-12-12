@@ -49964,6 +49964,11 @@
      "number": "3.12",
      "title": "Událostmi řízená architektura a zasílání zpráv",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-12-udalostmi-rizena-architektura-a-zasilani-zprav/"
+    },
+    {
+     "number": "3.13",
+     "title": "Sítě a konektivita",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-13-site-a-konektivita/"
     }
    ]
   }
