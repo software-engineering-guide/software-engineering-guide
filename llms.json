@@ -50279,6 +50279,11 @@
      "number": "9.7",
      "title": "Plánování kapacity a prognózování poptávky",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/09-07-planovani-kapacity-a-prognozovani-poptavky/"
+    },
+    {
+     "number": "9.8",
+     "title": "Pohotovost a provozní připravenost",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/09-08-pohotovost-a-provozni-pripravenost/"
     }
    ]
   }
