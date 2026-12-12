@@ -49919,6 +49919,11 @@
      "number": "3.3",
      "title": "Distribuované systémy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-03-distribuovane-systemy/"
+    },
+    {
+     "number": "3.4",
+     "title": "Datová architektura a úložiště",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-04-datova-architektura-a-uloziste/"
     }
    ]
   }
