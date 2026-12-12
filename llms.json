@@ -50074,6 +50074,11 @@
      "number": "5.5",
      "title": "Internacionalizace a lokalizace",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-05-internacionalizace-a-lokalizace/"
+    },
+    {
+     "number": "5.6",
+     "title": "Frontendové inženýrství",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-06-frontendove-inzenyrstvi/"
     }
    ]
   }
