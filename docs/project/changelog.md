@@ -5,6 +5,11 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ## [Unreleased]
 
+### Fixed
+
+- Site build: skip the book repository's sitemap generator when building the standalone site repository,
+  where `tools/` does not exist. This had stopped the site from deploying.
+
 ### Added
 
 - Locales `cs-cz` (Czech, Czechia) and `cs-001` (Czech): all 147 chapters translated, with Czech
