@@ -49934,6 +49934,11 @@
      "number": "3.6",
      "title": "Modernizace starších systémů",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-06-modernizace-starsich-systemu/"
+    },
+    {
+     "number": "3.7",
+     "title": "Údržba softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-07-udrzba-softwaru/"
     }
    ]
   }
