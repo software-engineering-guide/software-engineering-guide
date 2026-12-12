@@ -47317,6 +47317,11 @@
      "number": "8.1",
      "title": "CI/CD आ डिलीवरी",
      "url": "https://software-engineering-guide.github.io/bho-in/विषय/08-01-CI-CD-आ-डिलीवरी/"
+    },
+    {
+     "number": "8.2",
+     "title": "कोड के रूप में बुनियादी ढाँचा आ कॉन्फ़िगरेशन",
+     "url": "https://software-engineering-guide.github.io/bho-in/विषय/08-02-कोड-के-रूप-में-बुनियादी-ढाँचा-आ-कॉन्फ़िगरेशन/"
     }
    ]
   },
