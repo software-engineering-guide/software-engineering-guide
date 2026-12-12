@@ -47032,6 +47032,11 @@
      "number": "3.4",
      "title": "डेटा आर्किटेक्चर आ भंडारण",
      "url": "https://software-engineering-guide.github.io/bho-in/विषय/03-04-डेटा-आर्किटेक्चर-आ-भंडारण/"
+    },
+    {
+     "number": "3.5",
+     "title": "स्केलेबिलिटी, प्रदर्शन आ लचीलापन",
+     "url": "https://software-engineering-guide.github.io/bho-in/विषय/03-05-स्केलेबिलिटी-प्रदर्शन-आ-लचीलापन/"
     }
    ]
   },
