@@ -49849,6 +49849,11 @@
      "number": "2.2",
      "title": "Principy návrhu softwaru",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-02-principy-navrhu-softwaru/"
+    },
+    {
+     "number": "2.3",
+     "title": "API a návrh rozhraní",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-03-api-a-navrh-rozhrani/"
     }
    ]
   }
