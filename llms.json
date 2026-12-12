@@ -50324,6 +50324,11 @@
      "number": "10.7",
      "title": "Agile",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-07-agile/"
+    },
+    {
+     "number": "10.8",
+     "title": "Modely zralosti",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-08-modely-zralosti/"
     }
    ]
   }
