@@ -50014,6 +50014,11 @@
      "number": "4.4",
      "title": "Bezpečnostní provoz",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-04-bezpecnostni-provoz/"
+    },
+    {
+     "number": "4.5",
+     "title": "Soukromí a ochrana dat",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-05-soukromi-a-ochrana-dat/"
     }
    ]
   }
