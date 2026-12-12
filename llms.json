@@ -47262,6 +47262,11 @@
      "number": "7.0",
      "title": "भाग 7 के परिचय: डेटा, विश्लेषण, आ अंतर्दृष्टि",
      "url": "https://software-engineering-guide.github.io/bho-in/विषय/07-00-डेटा-आ-विश्लेषण/"
+    },
+    {
+     "number": "7.1",
+     "title": "डेटा रणनीति आ शासन",
+     "url": "https://software-engineering-guide.github.io/bho-in/विषय/07-01-डेटा-रणनीति-आ-शासन/"
     }
    ]
   },
