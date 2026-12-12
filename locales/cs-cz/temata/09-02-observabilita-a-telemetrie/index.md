@@ -16,7 +16,7 @@ Podnikové a státní systémy zvyšují sázky souladem, auditovatelností a ve
 - **Tři pilíře, jeden příběh.** Metriky, logy a stopy jsou doplňkové pohledy; jejich hodnota se násobí, když jsou provázané, ne oddělené do sil.
 - **Strukturujte všechno.** Strukturovaná, strojově čitelná telemetrie s jednotnými poli poráží volný text, který přečtou jen lidé.
 - **Provazujte sdílenými identifikátory.** ID stopy a požadavku šířené všude vám umožní sešít jednu událost napříč službami.
-- **Upozorňujte na příznaky, ne na příčiny.** Lidi buďte kvůli problémům viditelným uživateli; podkladovou příčinu nechte vyplout přes dashboardy a vyšetřování.
+- **Upozorňujte na příznaky, ne na příčiny.** Lidi probouzejte jen kvůli problémům viditelným uživateli; podkladovou příčinu nechte vyplout přes dashboardy a vyšetřování.
 - **Každé probuzení musí být akční.** Upozornění, které nevyžaduje lidský zásah, je šum, který nahlodává důvěru a působí únavu.
 - **Vysoká kardinalita je vlastnost.** Možnost krájet podle uživatele, požadavku, regionu a verze je to, co umožňuje ladit v produkci.
 - **Vlastněte svou instrumentaci.** Standardizujte na otevřené, dodavatelsky neutrální telemetrii, abyste ovládali svá data a mohli měnit backendy.
@@ -33,7 +33,7 @@ Přijměte [OpenTelemetry](https://en.wikipedia.org/wiki/OpenTelemetry) jako dod
 
 ### Navrhujte upozorňování na akčnost a málo šumu
 
-Vaše filozofie upozorňování rozhoduje, zda je pohotovost udržitelná. Upozorňujte hlavně na příznaky, které uživatelé pociťují, vyjádřené jako rychlost spalování SLO ([cíle úrovně služby](https://en.wikipedia.org/wiki/Service-level_objective)). Lidi buďte, když rozpočet chyb (povolený odstup od tohoto cíle) spotřebováváte tak rychle, že ho porušíte, pomocí upozornění na rychlost spalování s více okny, která vyvažují rychlé odhalení a falešné poplachy. Buzení si vyhraďte pro problémy vyžadující okamžitý lidský zásah a vše ostatní směrujte do tiketů nebo dashboardů. Bez milosti prořezávejte upozornění, která se spouštějí bez nutnosti zásahu, protože únava z upozornění je hlavní příčinou zmeškaných skutečných incidentů a vyhoření v pohotovosti. Každé upozornění by mělo odkazovat na runbook.
+Vaše filozofie upozorňování rozhoduje, zda je pohotovost udržitelná. Upozorňujte hlavně na příznaky, které uživatelé pociťují, vyjádřené jako rychlost spalování SLO ([cíle úrovně služby](https://en.wikipedia.org/wiki/Service-level_objective)). Lidi probouzejte, když rozpočet chyb (povolený odstup od tohoto cíle) spotřebováváte tak rychle, že ho porušíte, pomocí upozornění na rychlost spalování s více okny, která vyvažují rychlé odhalení a falešné poplachy. Buzení si vyhraďte pro problémy vyžadující okamžitý lidský zásah a vše ostatní směrujte do tiketů nebo dashboardů. Bez milosti prořezávejte upozornění, která se spouštějí bez nutnosti zásahu, protože únava z upozornění je hlavní příčinou zmeškaných skutečných incidentů a vyhoření v pohotovosti. Každé upozornění by mělo odkazovat na runbook.
 
 ### Zdraví modelujte pomocí dashboardů a sledování SLO
 
