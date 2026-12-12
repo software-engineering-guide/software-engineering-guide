@@ -49966,6 +49966,11 @@
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-18-sprava-zavislosti-a-dodavatelskeho-retezce/"
     },
     {
+     "number": "2.19",
+     "title": "Refaktorování a technický dluh",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-19-refaktorovani-a-technicky-dluh/"
+    },
+    {
      "number": "3.0",
      "title": "Úvod do části 3: Systémy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-00-uvod-systemy/"
