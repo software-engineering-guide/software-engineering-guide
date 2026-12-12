@@ -50089,6 +50089,11 @@
      "number": "5.8",
      "title": "Výzkum návrhu a testování použitelnosti",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-08-vyzkum-navrhu-a-testovani-pouzitelnosti/"
+    },
+    {
+     "number": "5.9",
+     "title": "Návrh služeb",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-09-navrh-sluzeb/"
     }
    ]
   }
