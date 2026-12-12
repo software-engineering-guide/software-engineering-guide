@@ -49894,6 +49894,11 @@
      "number": "2.11",
      "title": "Kvalita softwaru",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-11-kvalita-softwaru/"
+    },
+    {
+     "number": "2.12",
+     "title": "Modely a metody softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-12-modely-a-metody-softwaru/"
     }
    ]
   }
