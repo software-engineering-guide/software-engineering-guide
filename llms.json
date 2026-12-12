@@ -47342,6 +47342,11 @@
      "number": "8.6",
      "title": "रिलीज प्रबंधन आ प्रगतिशील डिलीवरी",
      "url": "https://software-engineering-guide.github.io/bho-in/विषय/08-06-रिलीज-प्रबंधन-आ-प्रगतिशील-डिलीवरी/"
+    },
+    {
+     "number": "8.7",
+     "title": "बिल्ड सिस्टम आ आर्टिफैक्ट प्रबंधन",
+     "url": "https://software-engineering-guide.github.io/bho-in/विषय/08-07-बिल्ड-सिस्टम-आ-आर्टिफैक्ट-प्रबंधन/"
     }
    ]
   },
