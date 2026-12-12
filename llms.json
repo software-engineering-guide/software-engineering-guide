@@ -49809,6 +49809,11 @@
      "number": "1.1",
      "title": "Hodnoty softwarového inženýrství",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/01-01-hodnoty-softwaroveho-inzenyrstvi/"
+    },
+    {
+     "number": "1.2",
+     "title": "Topologie týmů a návrh organizace",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/01-02-topologie-tymu-a-navrh-organizace/"
     }
    ]
   }
