@@ -49954,6 +49954,11 @@
      "number": "3.10",
      "title": "Vestavěné systémy a systémy reálného času",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-10-vestavene-systemy-a-systemy-realneho-casu/"
+    },
+    {
+     "number": "3.11",
+     "title": "Cloudová architektura",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-11-cloudova-architektura/"
     }
    ]
   }
