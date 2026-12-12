@@ -49949,6 +49949,11 @@
      "number": "3.9",
      "title": "Systémové inženýrství",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-09-systemove-inzenyrstvi/"
+    },
+    {
+     "number": "3.10",
+     "title": "Vestavěné systémy a systémy reálného času",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-10-vestavene-systemy-a-systemy-realneho-casu/"
     }
    ]
   }
