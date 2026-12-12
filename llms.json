@@ -49889,6 +49889,11 @@
      "number": "2.10",
      "title": "Správa konfigurace softwaru",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-10-sprava-konfigurace-softwaru/"
+    },
+    {
+     "number": "2.11",
+     "title": "Kvalita softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-11-kvalita-softwaru/"
     }
    ]
   }
