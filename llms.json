@@ -50239,6 +50239,11 @@
      "number": "8.7",
      "title": "Sestavovací systémy a správa artefaktů",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-07-sestavovaci-systemy-a-sprava-artefaktu/"
+    },
+    {
+     "number": "9.0",
+     "title": "Úvod k části 9: Provoz, spolehlivost a observabilita",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/09-00-uvod-k-casti-9-provoz-spolehlivost-a-observabilita/"
     }
    ]
   }
