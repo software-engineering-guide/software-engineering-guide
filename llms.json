@@ -49859,6 +49859,11 @@
      "number": "2.4",
      "title": "Strategie testování",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-04-strategie-testovani/"
+    },
+    {
+     "number": "2.5",
+     "title": "Revize kódu a spolupráce",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-05-revize-kodu-a-spoluprace/"
     }
    ]
   }
