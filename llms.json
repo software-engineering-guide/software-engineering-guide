@@ -50244,6 +50244,11 @@
      "number": "9.0",
      "title": "Úvod k části 9: Provoz, spolehlivost a observabilita",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/09-00-uvod-k-casti-9-provoz-spolehlivost-a-observabilita/"
+    },
+    {
+     "number": "9.1",
+     "title": "Site reliability engineering",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/09-01-site-reliability-engineering/"
     }
    ]
   }
