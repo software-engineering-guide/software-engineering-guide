@@ -50179,6 +50179,11 @@
      "number": "7.5",
      "title": "Rozhodovací věda a kultura založená na datech",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-05-rozhodovaci-veda-a-kultura-zalozena-na-datech/"
+    },
+    {
+     "number": "7.6",
+     "title": "Data v reálném čase a streamování",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-06-data-v-realnem-case-a-streamovani/"
     }
    ]
   }
