@@ -49971,6 +49971,11 @@
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-19-refaktorovani-a-technicky-dluh/"
     },
     {
+     "number": "2.20",
+     "title": "Zpracování chyb a vzorce odolnosti",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-20-zpracovani-chyb-a-vzorce-odolnosti/"
+    },
+    {
      "number": "3.0",
      "title": "Úvod do části 3: Systémy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-00-uvod-systemy/"
