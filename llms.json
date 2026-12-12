@@ -49924,6 +49924,11 @@
      "number": "3.4",
      "title": "Datová architektura a úložiště",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-04-datova-architektura-a-uloziste/"
+    },
+    {
+     "number": "3.5",
+     "title": "Škálovatelnost, výkon a odolnost",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-05-skalovatelnost-vykon-a-odolnost/"
     }
    ]
   }
