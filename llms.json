@@ -50259,6 +50259,11 @@
      "number": "9.3",
      "title": "Řízení incidentů",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/09-03-rizeni-incidentu/"
+    },
+    {
+     "number": "9.4",
+     "title": "Náklady, udržitelnost a zelený software",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/09-04-naklady-udrzitelnost-a-zeleny-software/"
     }
    ]
   }
