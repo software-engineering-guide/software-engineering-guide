@@ -50164,6 +50164,11 @@
      "number": "7.2",
      "title": "Datové inženýrství",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-02-datove-inzenyrstvi/"
+    },
+    {
+     "number": "7.3",
+     "title": "Analytika a business intelligence",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-03-analytika-a-business-intelligence/"
     }
    ]
   }
