@@ -50119,6 +50119,11 @@
      "number": "6.3",
      "title": "Generativní AI a aplikace LLM",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-03-generativni-ai-a-aplikace-llm/"
+    },
+    {
+     "number": "6.4",
+     "title": "Vývoj softwaru s pomocí AI",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-04-vyvoj-softwaru-s-pomoci-ai/"
     }
    ]
   }
