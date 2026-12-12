@@ -50289,6 +50289,11 @@
      "number": "10.0",
      "title": "Úvod k části 10: Řízení projektů, produktů a programů",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-00-uvod-k-casti-10-rizeni-projektu-produktu-a-programu/"
+    },
+    {
+     "number": "10.1",
+     "title": "Řízení portfolia a programů",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/10-01-rizeni-portfolia-a-programu/"
     }
    ]
   }
