@@ -50154,6 +50154,11 @@
      "number": "7.0",
      "title": "Úvod k části 7: Data, analytika a poznatky",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-00-uvod-k-casti-7-data-analytika-a-poznatky/"
+    },
+    {
+     "number": "7.1",
+     "title": "Datová strategie a správa dat",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-01-datova-strategie-a-sprava-dat/"
     }
    ]
   }
