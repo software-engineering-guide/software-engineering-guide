@@ -37,7 +37,7 @@ Požadované kontroly (schválení revize kódu, prahy pokrytí testy, výsledky
 
 ### Udržujte hlavní větev stále vydatelnou
 
-Používejte trunk-based vývoj, který integruje všechnu práci do jediné sdílené větve bez dlouhožijících větví nebo jen s několika, případně krátkožijící funkční větve a nedokončenou práci skrývejte příznaky funkcí, ne dlouhými větvemi. Tím zůstávají konflikty při slučování malé a hlavní větev stále v nasaditelném stavu, což je předpokladem skutečného průběžného dodávání.
+Používejte trunk-based vývoj, který integruje všechnu práci do jediné sdílené větve s minimem dlouhožijících větví nebo úplně bez nich, případně krátkožijící funkční větve, a nedokončenou práci skrývejte příznaky funkcí, ne dlouhými větvemi. Tím zůstávají konflikty při slučování malé a hlavní větev stále v nasaditelném stavu, což je předpokladem skutečného průběžného dodávání.
 
 ### Strategie nasazení volte záměrně
 
