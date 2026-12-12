@@ -49979,6 +49979,11 @@
      "number": "3.15",
      "title": "Ukládání do mezipaměti a doručování obsahu",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-15-ukladani-do-mezipameti-a-dorucovani-obsahu/"
+    },
+    {
+     "number": "3.16",
+     "title": "API gatewaye a service mesh",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-16-api-gatewaye-a-service-mesh/"
     }
    ]
   }
