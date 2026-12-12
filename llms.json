@@ -50034,6 +50034,11 @@
      "number": "4.8",
      "title": "Kryptografie a správa klíčů",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-08-kryptografie-a-sprava-klicu/"
+    },
+    {
+     "number": "4.9",
+     "title": "Bezpečný životní cyklus vývoje softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-09-bezpecny-zivotni-cyklus-vyvoje-softwaru/"
     }
    ]
   }
