@@ -50174,6 +50174,11 @@
      "number": "7.4",
      "title": "Produktová analytika a experimentování",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-04-produktova-analytika-a-experimentovani/"
+    },
+    {
+     "number": "7.5",
+     "title": "Rozhodovací věda a kultura založená na datech",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-05-rozhodovaci-veda-a-kultura-zalozena-na-datech/"
     }
    ]
   }
