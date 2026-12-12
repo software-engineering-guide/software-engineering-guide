@@ -50429,6 +50429,11 @@
      "number": "12.2",
      "title": "Kontrolní seznamy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-02-kontrolni-seznamy/"
+    },
+    {
+     "number": "12.3",
+     "title": "Šablony",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-03-sablony/"
     }
    ]
   }
