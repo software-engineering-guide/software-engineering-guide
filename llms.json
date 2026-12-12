@@ -50209,6 +50209,11 @@
      "number": "8.1",
      "title": "CI/CD a dodávání",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-01-ci-cd-a-dodavani/"
+    },
+    {
+     "number": "8.2",
+     "title": "Infrastruktura jako kód a konfigurace",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-02-infrastruktura-jako-kod-a-konfigurace/"
     }
    ]
   }
