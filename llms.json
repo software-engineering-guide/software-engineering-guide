@@ -50159,6 +50159,11 @@
      "number": "7.1",
      "title": "Datová strategie a správa dat",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-01-datova-strategie-a-sprava-dat/"
+    },
+    {
+     "number": "7.2",
+     "title": "Datové inženýrství",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-02-datove-inzenyrstvi/"
     }
    ]
   }
