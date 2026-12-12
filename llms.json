@@ -50079,6 +50079,11 @@
      "number": "5.6",
      "title": "Frontendové inženýrství",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-06-frontendove-inzenyrstvi/"
+    },
+    {
+     "number": "5.7",
+     "title": "Vývoj mobilních aplikací",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-07-vyvoj-mobilnich-aplikaci/"
     }
    ]
   }
