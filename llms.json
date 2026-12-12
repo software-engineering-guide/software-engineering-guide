@@ -49929,6 +49929,11 @@
      "number": "3.5",
      "title": "Škálovatelnost, výkon a odolnost",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-05-skalovatelnost-vykon-a-odolnost/"
+    },
+    {
+     "number": "3.6",
+     "title": "Modernizace starších systémů",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-06-modernizace-starsich-systemu/"
     }
    ]
   }
