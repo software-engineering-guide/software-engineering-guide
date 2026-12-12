@@ -50434,6 +50434,11 @@
      "number": "12.3",
      "title": "Šablony",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-03-sablony/"
+    },
+    {
+     "number": "12.4",
+     "title": "Sebehodnocení zralosti",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-04-sebehodnoceni-zralosti/"
     }
    ]
   }
