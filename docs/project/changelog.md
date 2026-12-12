@@ -7,6 +7,9 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ### Added
 
+- Locales `cs-cz` (Czech, Czechia) and `cs-001` (Czech): all 147 chapters translated, with Czech
+  directory segments under `temata/` and matching `.locale-peer-id` files; `cs-001` is a copy of `cs-cz`.
+  Both registered in `locales.tsv`, each with a `sitemap.xml`. Machine translated, not reviewed by native speakers.
 - Locales `bho-in` (Bhojpuri, India) and `bho-001` (Bhojpuri): all 147 chapters translated, with Bhojpuri
   directory segments under `विषय/` and matching `.locale-peer-id` files; `bho-001` is a copy of `bho-in`.
   Both registered in `locales.tsv`, each with a `sitemap.xml`. Machine translated, not reviewed by native speakers.

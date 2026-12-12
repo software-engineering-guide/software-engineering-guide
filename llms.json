@@ -50536,6 +50536,749 @@
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-07-rejstrik/"
     }
    ]
+  },
+  {
+   "code": "cs-001",
+   "label": "Čeština",
+   "home": "https://software-engineering-guide.github.io/cs-001/",
+   "topicsSegment": "temata",
+   "topics": [
+    {
+     "number": "1.0",
+     "title": "Úvod k části 1: Lidé",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-00-uvod-lide/"
+    },
+    {
+     "number": "1.1",
+     "title": "Hodnoty softwarového inženýrství",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-01-hodnoty-softwaroveho-inzenyrstvi/"
+    },
+    {
+     "number": "1.2",
+     "title": "Topologie týmů a návrh organizace",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-02-topologie-tymu-a-navrh-organizace/"
+    },
+    {
+     "number": "1.3",
+     "title": "Role, kariérní žebříčky a růst",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-03-role-karierni-zebricky-a-rust/"
+    },
+    {
+     "number": "1.4",
+     "title": "Způsoby práce",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-04-zpusoby-prace/"
+    },
+    {
+     "number": "1.5",
+     "title": "Rozhodování a správa",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-05-rozhodovani-a-sprava/"
+    },
+    {
+     "number": "1.6",
+     "title": "Záznamy o rozhodnutích",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-06-zaznamy-o-rozhodnutich/"
+    },
+    {
+     "number": "1.7",
+     "title": "Inženýrské standardy a výjimky",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-07-inzenyrske-standardy-a-vyjimky/"
+    },
+    {
+     "number": "1.8",
+     "title": "Nábor, pohovory a zaškolení",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-08-nabor-pohovory-a-zaskoleni/"
+    },
+    {
+     "number": "1.9",
+     "title": "Distribuovaná a vzdálená práce",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-09-distribuovana-a-vzdalena-prace/"
+    },
+    {
+     "number": "1.10",
+     "title": "Efektivita inženýrství a produktivita vývojářů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-10-efektivita-inzenyrstvi-a-produktivita-vyvojaru/"
+    },
+    {
+     "number": "1.11",
+     "title": "Vedení inženýrů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-11-vedeni-inzenyru/"
+    },
+    {
+     "number": "1.12",
+     "title": "Rozmanitost, rovnost, inkluze a sounáležitost",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-12-rozmanitost-rovnost-inkluze-a-sounalezitost/"
+    },
+    {
+     "number": "1.13",
+     "title": "Mentoring, koučování a sdílení znalostí",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/01-13-mentoring-koucovani-a-sdileni-znalosti/"
+    },
+    {
+     "number": "2.0",
+     "title": "Úvod do části 2: Programování softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-00-programovani-softwaru/"
+    },
+    {
+     "number": "2.1",
+     "title": "Standardy kódování a styl",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-01-standardy-kodovani-a-styl/"
+    },
+    {
+     "number": "2.2",
+     "title": "Principy návrhu softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-02-principy-navrhu-softwaru/"
+    },
+    {
+     "number": "2.3",
+     "title": "API a návrh rozhraní",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-03-api-a-navrh-rozhrani/"
+    },
+    {
+     "number": "2.4",
+     "title": "Strategie testování",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-04-strategie-testovani/"
+    },
+    {
+     "number": "2.5",
+     "title": "Revize kódu a spolupráce",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-05-revize-kodu-a-spoluprace/"
+    },
+    {
+     "number": "2.6",
+     "title": "Správa verzí a zdrojového kódu",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-06-sprava-verzi-a-zdrojoveho-kodu/"
+    },
+    {
+     "number": "2.7",
+     "title": "Dokumentace",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-07-dokumentace/"
+    },
+    {
+     "number": "2.8",
+     "title": "Softwarové požadavky",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-08-softwarove-pozadavky/"
+    },
+    {
+     "number": "2.9",
+     "title": "Konstrukce softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-09-konstrukce-softwaru/"
+    },
+    {
+     "number": "2.10",
+     "title": "Správa konfigurace softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-10-sprava-konfigurace-softwaru/"
+    },
+    {
+     "number": "2.11",
+     "title": "Kvalita softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-11-kvalita-softwaru/"
+    },
+    {
+     "number": "2.12",
+     "title": "Modely a metody softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-12-modely-a-metody-softwaru/"
+    },
+    {
+     "number": "2.13",
+     "title": "Výpočetní, matematické a inženýrské základy",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-13-vypocetni-matematicke-a-inzenyrske-zaklady/"
+    },
+    {
+     "number": "2.14",
+     "title": "Struktura projektu a repozitáře",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-14-struktura-projektu-a-repozitare/"
+    },
+    {
+     "number": "2.15",
+     "title": "Ladění a řešení potíží",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-15-ladeni-a-reseni-potizi/"
+    },
+    {
+     "number": "2.16",
+     "title": "Výkonnostní inženýrství",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-16-vykonnostni-inzenyrstvi/"
+    },
+    {
+     "number": "2.17",
+     "title": "Souběžnost a paralelismus",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-17-soubeznost-a-paralelismus/"
+    },
+    {
+     "number": "2.18",
+     "title": "Správa závislostí a dodavatelského řetězce",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-18-sprava-zavislosti-a-dodavatelskeho-retezce/"
+    },
+    {
+     "number": "2.19",
+     "title": "Refaktorování a technický dluh",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-19-refaktorovani-a-technicky-dluh/"
+    },
+    {
+     "number": "2.20",
+     "title": "Zpracování chyb a vzorce odolnosti",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-20-zpracovani-chyb-a-vzorce-odolnosti/"
+    },
+    {
+     "number": "2.21",
+     "title": "Typové systémy a statická analýza",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/02-21-typove-systemy-a-staticka-analyza/"
+    },
+    {
+     "number": "3.0",
+     "title": "Úvod do části 3: Systémy",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-00-uvod-systemy/"
+    },
+    {
+     "number": "3.1",
+     "title": "Základy architektury",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-01-zaklady-architektury/"
+    },
+    {
+     "number": "3.2",
+     "title": "Architektonické styly a vzory",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-02-architektonicke-styly-a-vzory/"
+    },
+    {
+     "number": "3.3",
+     "title": "Distribuované systémy",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-03-distribuovane-systemy/"
+    },
+    {
+     "number": "3.4",
+     "title": "Datová architektura a úložiště",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-04-datova-architektura-a-uloziste/"
+    },
+    {
+     "number": "3.5",
+     "title": "Škálovatelnost, výkon a odolnost",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-05-skalovatelnost-vykon-a-odolnost/"
+    },
+    {
+     "number": "3.6",
+     "title": "Modernizace starších systémů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-06-modernizace-starsich-systemu/"
+    },
+    {
+     "number": "3.7",
+     "title": "Údržba softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-07-udrzba-softwaru/"
+    },
+    {
+     "number": "3.8",
+     "title": "Interoperabilita a otevřené standardy",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-08-interoperabilita-a-otevrene-standardy/"
+    },
+    {
+     "number": "3.9",
+     "title": "Systémové inženýrství",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-09-systemove-inzenyrstvi/"
+    },
+    {
+     "number": "3.10",
+     "title": "Vestavěné systémy a systémy reálného času",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-10-vestavene-systemy-a-systemy-realneho-casu/"
+    },
+    {
+     "number": "3.11",
+     "title": "Cloudová architektura",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-11-cloudova-architektura/"
+    },
+    {
+     "number": "3.12",
+     "title": "Událostmi řízená architektura a zasílání zpráv",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-12-udalostmi-rizena-architektura-a-zasilani-zprav/"
+    },
+    {
+     "number": "3.13",
+     "title": "Sítě a konektivita",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-13-site-a-konektivita/"
+    },
+    {
+     "number": "3.14",
+     "title": "Více nájemců a architektura SaaS",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-14-vice-najemcu-a-architektura-saas/"
+    },
+    {
+     "number": "3.15",
+     "title": "Ukládání do mezipaměti a doručování obsahu",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-15-ukladani-do-mezipameti-a-dorucovani-obsahu/"
+    },
+    {
+     "number": "3.16",
+     "title": "API gatewaye a service mesh",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-16-api-gatewaye-a-service-mesh/"
+    },
+    {
+     "number": "3.17",
+     "title": "Vyhledávání a získávání informací",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/03-17-vyhledavani-a-ziskavani-informaci/"
+    },
+    {
+     "number": "4.0",
+     "title": "Úvod k části 4: Bezpečnost",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-00-uvod-k-casti-4-bezpecnost/"
+    },
+    {
+     "number": "4.1",
+     "title": "Základy a kultura bezpečnosti",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-01-zaklady-a-kultura-bezpecnosti/"
+    },
+    {
+     "number": "4.2",
+     "title": "Aplikační bezpečnost",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-02-aplikacni-bezpecnost/"
+    },
+    {
+     "number": "4.3",
+     "title": "Bezpečnost infrastruktury a cloudu",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-03-bezpecnost-infrastruktury-a-cloudu/"
+    },
+    {
+     "number": "4.4",
+     "title": "Bezpečnostní provoz",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-04-bezpecnostni-provoz/"
+    },
+    {
+     "number": "4.5",
+     "title": "Soukromí a ochrana dat",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-05-soukromi-a-ochrana-dat/"
+    },
+    {
+     "number": "4.6",
+     "title": "Soulad a správa",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-06-soulad-a-sprava/"
+    },
+    {
+     "number": "4.7",
+     "title": "Správa identit a přístupu",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-07-sprava-identit-a-pristupu/"
+    },
+    {
+     "number": "4.8",
+     "title": "Kryptografie a správa klíčů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-08-kryptografie-a-sprava-klicu/"
+    },
+    {
+     "number": "4.9",
+     "title": "Bezpečný životní cyklus vývoje softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-09-bezpecny-zivotni-cyklus-vyvoje-softwaru/"
+    },
+    {
+     "number": "4.10",
+     "title": "Penetrační testování a red teaming",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/04-10-penetracni-testovani-a-red-teaming/"
+    },
+    {
+     "number": "5.0",
+     "title": "Úvod k části 5: UI/UX design",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-00-uvod-k-casti-5-ui-ux-design/"
+    },
+    {
+     "number": "5.1",
+     "title": "Základy UX",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-01-zaklady-ux/"
+    },
+    {
+     "number": "5.2",
+     "title": "Návrh UI a design systémy",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-02-navrh-ui-a-design-systemy/"
+    },
+    {
+     "number": "5.3",
+     "title": "Přístupnost",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-03-pristupnost/"
+    },
+    {
+     "number": "5.4",
+     "title": "Návrh obsahu a komunikace",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-04-navrh-obsahu-a-komunikace/"
+    },
+    {
+     "number": "5.5",
+     "title": "Internacionalizace a lokalizace",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-05-internacionalizace-a-lokalizace/"
+    },
+    {
+     "number": "5.6",
+     "title": "Frontendové inženýrství",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-06-frontendove-inzenyrstvi/"
+    },
+    {
+     "number": "5.7",
+     "title": "Vývoj mobilních aplikací",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-07-vyvoj-mobilnich-aplikaci/"
+    },
+    {
+     "number": "5.8",
+     "title": "Výzkum návrhu a testování použitelnosti",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-08-vyzkum-navrhu-a-testovani-pouzitelnosti/"
+    },
+    {
+     "number": "5.9",
+     "title": "Návrh služeb",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-09-navrh-sluzeb/"
+    },
+    {
+     "number": "5.10",
+     "title": "Návrh vizualizace dat",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/05-10-navrh-vizualizace-dat/"
+    },
+    {
+     "number": "6.0",
+     "title": "Úvod k části 6: Umělá inteligence",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/06-00-umela-inteligence/"
+    },
+    {
+     "number": "6.1",
+     "title": "Strategie a připravenost na AI",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/06-01-strategie-a-pripravenost-na-ai/"
+    },
+    {
+     "number": "6.2",
+     "title": "Inženýrství strojového učení (MLOps)",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/06-02-inzenyrstvi-strojoveho-uceni-mlops/"
+    },
+    {
+     "number": "6.3",
+     "title": "Generativní AI a aplikace LLM",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/06-03-generativni-ai-a-aplikace-llm/"
+    },
+    {
+     "number": "6.4",
+     "title": "Vývoj softwaru s pomocí AI",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/06-04-vyvoj-softwaru-s-pomoci-ai/"
+    },
+    {
+     "number": "6.5",
+     "title": "Odpovědná a důvěryhodná AI",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/06-05-odpovedna-a-duveryhodna-ai/"
+    },
+    {
+     "number": "6.6",
+     "title": "Infrastruktura a provoz AI",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/06-06-infrastruktura-a-provoz-ai/"
+    },
+    {
+     "number": "6.7",
+     "title": "Agenti AI a agentní systémy",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/06-07-agenti-ai-a-agentni-systemy/"
+    },
+    {
+     "number": "6.8",
+     "title": "Hodnocení a testování AI",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/06-08-hodnoceni-a-testovani-ai/"
+    },
+    {
+     "number": "6.9",
+     "title": "Prompt engineering a návrh kontextu",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/06-09-prompt-engineering-a-navrh-kontextu/"
+    },
+    {
+     "number": "7.0",
+     "title": "Úvod k části 7: Data, analytika a poznatky",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/07-00-uvod-k-casti-7-data-analytika-a-poznatky/"
+    },
+    {
+     "number": "7.1",
+     "title": "Datová strategie a správa dat",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/07-01-datova-strategie-a-sprava-dat/"
+    },
+    {
+     "number": "7.2",
+     "title": "Datové inženýrství",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/07-02-datove-inzenyrstvi/"
+    },
+    {
+     "number": "7.3",
+     "title": "Analytika a business intelligence",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/07-03-analytika-a-business-intelligence/"
+    },
+    {
+     "number": "7.4",
+     "title": "Produktová analytika a experimentování",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/07-04-produktova-analytika-a-experimentovani/"
+    },
+    {
+     "number": "7.5",
+     "title": "Rozhodovací věda a kultura založená na datech",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/07-05-rozhodovaci-veda-a-kultura-zalozena-na-datech/"
+    },
+    {
+     "number": "7.6",
+     "title": "Data v reálném čase a streamování",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/07-06-data-v-realnem-case-a-streamovani/"
+    },
+    {
+     "number": "7.7",
+     "title": "Datové modelování a sémantická vrstva",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/07-07-datove-modelovani-a-semanticka-vrstva/"
+    },
+    {
+     "number": "7.8",
+     "title": "Kvalita dat a observabilita",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/07-08-kvalita-dat-a-observabilita/"
+    },
+    {
+     "number": "7.9",
+     "title": "Správa kmenových a referenčních dat",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/07-09-sprava-kmenovych-a-referencnich-dat/"
+    },
+    {
+     "number": "8.0",
+     "title": "Úvod k části 8: Automatizace",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/08-00-uvod-k-casti-8-automatizace/"
+    },
+    {
+     "number": "8.1",
+     "title": "CI/CD a dodávání",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/08-01-ci-cd-a-dodavani/"
+    },
+    {
+     "number": "8.2",
+     "title": "Infrastruktura jako kód a konfigurace",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/08-02-infrastruktura-jako-kod-a-konfigurace/"
+    },
+    {
+     "number": "8.3",
+     "title": "Kontejnery, orchestrace a cloud-native",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/08-03-kontejnery-orchestrace-a-cloud-native/"
+    },
+    {
+     "number": "8.4",
+     "title": "Platformové inženýrství a vývojářská zkušenost",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/08-04-platformove-inzenyrstvi-a-vyvojarska-zkusenost/"
+    },
+    {
+     "number": "8.5",
+     "title": "Automatizace testů a procesů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/08-05-automatizace-testu-a-procesu/"
+    },
+    {
+     "number": "8.6",
+     "title": "Řízení vydání a progresivní dodávání",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/08-06-rizeni-vydani-a-progresivni-dodavani/"
+    },
+    {
+     "number": "8.7",
+     "title": "Sestavovací systémy a správa artefaktů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/08-07-sestavovaci-systemy-a-sprava-artefaktu/"
+    },
+    {
+     "number": "9.0",
+     "title": "Úvod k části 9: Provoz, spolehlivost a observabilita",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/09-00-uvod-k-casti-9-provoz-spolehlivost-a-observabilita/"
+    },
+    {
+     "number": "9.1",
+     "title": "Site reliability engineering",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/09-01-site-reliability-engineering/"
+    },
+    {
+     "number": "9.2",
+     "title": "Observabilita a telemetrie",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/09-02-observabilita-a-telemetrie/"
+    },
+    {
+     "number": "9.3",
+     "title": "Řízení incidentů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/09-03-rizeni-incidentu/"
+    },
+    {
+     "number": "9.4",
+     "title": "Náklady, udržitelnost a zelený software",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/09-04-naklady-udrzitelnost-a-zeleny-software/"
+    },
+    {
+     "number": "9.5",
+     "title": "Obnova po havárii a kontinuita provozu",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/09-05-obnova-po-havarii-a-kontinuita-provozu/"
+    },
+    {
+     "number": "9.6",
+     "title": "Chaos engineering a testování odolnosti",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/09-06-chaos-engineering-a-testovani-odolnosti/"
+    },
+    {
+     "number": "9.7",
+     "title": "Plánování kapacity a prognózování poptávky",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/09-07-planovani-kapacity-a-prognozovani-poptavky/"
+    },
+    {
+     "number": "9.8",
+     "title": "Pohotovost a provozní připravenost",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/09-08-pohotovost-a-provozni-pripravenost/"
+    },
+    {
+     "number": "10.0",
+     "title": "Úvod k části 10: Řízení projektů, produktů a programů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-00-uvod-k-casti-10-rizeni-projektu-produktu-a-programu/"
+    },
+    {
+     "number": "10.1",
+     "title": "Řízení portfolia a programů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-01-rizeni-portfolia-a-programu/"
+    },
+    {
+     "number": "10.2",
+     "title": "Rizika, audit a ujištění",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-02-rizika-audit-a-ujisteni/"
+    },
+    {
+     "number": "10.3",
+     "title": "Nákup, open source a licencování",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-03-nakup-open-source-a-licencovani/"
+    },
+    {
+     "number": "10.4",
+     "title": "Udržování velkých a dlouhověkých systémů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-04-udrzovani-velkych-a-dlouhovekych-systemu/"
+    },
+    {
+     "number": "10.5",
+     "title": "Etika, odpovědnost a veřejný zájem",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-05-etika-odpovednost-a-verejny-zajem/"
+    },
+    {
+     "number": "10.6",
+     "title": "Řízení projektů",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-06-rizeni-projektu/"
+    },
+    {
+     "number": "10.7",
+     "title": "Agile",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-07-agile/"
+    },
+    {
+     "number": "10.8",
+     "title": "Modely zralosti",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-08-modely-zralosti/"
+    },
+    {
+     "number": "10.9",
+     "title": "Inovační partnerství",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-09-inovacni-partnerstvi/"
+    },
+    {
+     "number": "10.10",
+     "title": "Ekonomika softwarového inženýrství",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-10-ekonomika-softwaroveho-inzenyrstvi/"
+    },
+    {
+     "number": "10.11",
+     "title": "Digitální suverenita",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-11-digitalni-suverenita/"
+    },
+    {
+     "number": "10.12",
+     "title": "Open source proti uzavřenému zdroji",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-12-open-source-proti-uzavrenemu-zdroji/"
+    },
+    {
+     "number": "10.13",
+     "title": "Meziorganizační spolupráce",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-13-meziorganizacni-spoluprace/"
+    },
+    {
+     "number": "10.14",
+     "title": "Produktové řízení a discovery",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-14-produktove-rizeni-a-discovery/"
+    },
+    {
+     "number": "10.15",
+     "title": "Odhadování a prognózování",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-15-odhadovani-a-prognozovani/"
+    },
+    {
+     "number": "10.16",
+     "title": "Řízení zainteresovaných stran a komunikace",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-16-rizeni-zainteresovanych-stran-a-komunikace/"
+    },
+    {
+     "number": "10.17",
+     "title": "Řízení organizačních změn",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-17-rizeni-organizacnich-zmen/"
+    },
+    {
+     "number": "10.18",
+     "title": "Kancelář programu open source (OSPO) a příspěvky proti proudu",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/10-18-kancelar-programu-open-source/"
+    },
+    {
+     "number": "11.0",
+     "title": "Úvod do části 11: Tok: pipeline discovery a dodávání",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/11-00-tok-discovery-a-dodavani/"
+    },
+    {
+     "number": "11.1",
+     "title": "Pipeline discovery",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/11-01-pipeline-discovery/"
+    },
+    {
+     "number": "11.2",
+     "title": "Pipeline dodávání",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/11-02-pipeline-dodavani/"
+    },
+    {
+     "number": "11.3",
+     "title": "Teorie front",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/11-03-teorie-front/"
+    },
+    {
+     "number": "11.4",
+     "title": "Cíle a klíčové výsledky (OKR)",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/11-04-cile-a-klicove-vysledky/"
+    },
+    {
+     "number": "11.5",
+     "title": "Klíčové ukazatele výkonnosti (KPI)",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/11-05-klicove-ukazatele-vykonnosti/"
+    },
+    {
+     "number": "11.6",
+     "title": "Mapování hodnotového toku a náklady zpoždění",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/11-06-mapovani-hodnotoveho-toku-a-naklady-zpozdeni/"
+    },
+    {
+     "number": "12.0",
+     "title": "Přílohy",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/12-00-prilohy/"
+    },
+    {
+     "number": "12.1",
+     "title": "Slovníček",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/12-01-slovnicek/"
+    },
+    {
+     "number": "12.2",
+     "title": "Kontrolní seznamy",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/12-02-kontrolni-seznamy/"
+    },
+    {
+     "number": "12.3",
+     "title": "Šablony",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/12-03-sablony/"
+    },
+    {
+     "number": "12.4",
+     "title": "Sebehodnocení zralosti",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/12-04-sebehodnoceni-zralosti/"
+    },
+    {
+     "number": "12.5",
+     "title": "Reference",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/12-05-reference/"
+    },
+    {
+     "number": "12.6",
+     "title": "Plán zavádění",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/12-06-plan-zavadeni/"
+    },
+    {
+     "number": "12.7",
+     "title": "Rejstřík",
+     "url": "https://software-engineering-guide.github.io/cs-001/temata/12-07-rejstrik/"
+    }
+   ]
   }
  ]
 }
