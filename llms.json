@@ -50029,6 +50029,11 @@
      "number": "4.7",
      "title": "Správa identit a přístupu",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-07-sprava-identit-a-pristupu/"
+    },
+    {
+     "number": "4.8",
+     "title": "Kryptografie a správa klíčů",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-08-kryptografie-a-sprava-klicu/"
     }
    ]
   }
