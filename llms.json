@@ -50169,6 +50169,11 @@
      "number": "7.3",
      "title": "Analytika a business intelligence",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-03-analytika-a-business-intelligence/"
+    },
+    {
+     "number": "7.4",
+     "title": "Produktová analytika a experimentování",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-04-produktova-analytika-a-experimentovani/"
     }
    ]
   }
