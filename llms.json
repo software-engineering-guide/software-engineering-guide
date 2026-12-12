@@ -50199,6 +50199,11 @@
      "number": "7.9",
      "title": "Správa kmenových a referenčních dat",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-09-sprava-kmenovych-a-referencnich-dat/"
+    },
+    {
+     "number": "8.0",
+     "title": "Úvod k části 8: Automatizace",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-00-uvod-k-casti-8-automatizace/"
     }
    ]
   }
