@@ -49939,6 +49939,11 @@
      "number": "3.7",
      "title": "Údržba softwaru",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-07-udrzba-softwaru/"
+    },
+    {
+     "number": "3.8",
+     "title": "Interoperabilita a otevřené standardy",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-08-interoperabilita-a-otevrene-standardy/"
     }
    ]
   }
