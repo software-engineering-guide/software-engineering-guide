@@ -49941,6 +49941,11 @@
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-13-vypocetni-matematicke-a-inzenyrske-zaklady/"
     },
     {
+     "number": "2.14",
+     "title": "Struktura projektu a repozitáře",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-14-struktura-projektu-a-repozitare/"
+    },
+    {
      "number": "3.0",
      "title": "Úvod do části 3: Systémy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-00-uvod-systemy/"
