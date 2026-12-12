@@ -49999,6 +49999,11 @@
      "number": "4.1",
      "title": "Základy a kultura bezpečnosti",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-01-zaklady-a-kultura-bezpecnosti/"
+    },
+    {
+     "number": "4.2",
+     "title": "Aplikační bezpečnost",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-02-aplikacni-bezpecnost/"
     }
    ]
   }
