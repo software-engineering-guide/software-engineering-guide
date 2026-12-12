@@ -50189,6 +50189,11 @@
      "number": "7.7",
      "title": "Datové modelování a sémantická vrstva",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-07-datove-modelovani-a-semanticka-vrstva/"
+    },
+    {
+     "number": "7.8",
+     "title": "Kvalita dat a observabilita",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-08-kvalita-dat-a-observabilita/"
     }
    ]
   }
