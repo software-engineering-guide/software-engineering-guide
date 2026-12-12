@@ -50214,6 +50214,11 @@
      "number": "8.2",
      "title": "Infrastruktura jako kód a konfigurace",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-02-infrastruktura-jako-kod-a-konfigurace/"
+    },
+    {
+     "number": "8.3",
+     "title": "Kontejnery, orchestrace a cloud-native",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-03-kontejnery-orchestrace-a-cloud-native/"
     }
    ]
   }
