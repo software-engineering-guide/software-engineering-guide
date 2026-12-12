@@ -50129,6 +50129,11 @@
      "number": "6.5",
      "title": "Odpovědná a důvěryhodná AI",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-05-odpovedna-a-duveryhodna-ai/"
+    },
+    {
+     "number": "6.6",
+     "title": "Infrastruktura a provoz AI",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-06-infrastruktura-a-provoz-ai/"
     }
    ]
   }
