@@ -50149,6 +50149,11 @@
      "number": "6.9",
      "title": "Prompt engineering a návrh kontextu",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/06-09-prompt-engineering-a-navrh-kontextu/"
+    },
+    {
+     "number": "7.0",
+     "title": "Úvod k části 7: Data, analytika a poznatky",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/07-00-uvod-k-casti-7-data-analytika-a-poznatky/"
     }
    ]
   }
