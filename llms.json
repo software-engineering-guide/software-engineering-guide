@@ -47082,6 +47082,11 @@
      "number": "3.14",
      "title": "मल्टी-टेनेंसी आ SaaS आर्किटेक्चर",
      "url": "https://software-engineering-guide.github.io/bho-in/विषय/03-14-मल्टी-टेनेंसी-आ-SaaS-आर्किटेक्चर/"
+    },
+    {
+     "number": "3.15",
+     "title": "कैशिंग आ सामग्री वितरण",
+     "url": "https://software-engineering-guide.github.io/bho-in/विषय/03-15-कैशिंग-आ-सामग्री-वितरण/"
     }
    ]
   },
