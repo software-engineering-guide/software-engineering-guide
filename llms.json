@@ -49909,6 +49909,11 @@
      "number": "3.1",
      "title": "Základy architektury",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-01-zaklady-architektury/"
+    },
+    {
+     "number": "3.2",
+     "title": "Architektonické styly a vzory",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/03-02-architektonicke-styly-a-vzory/"
     }
    ]
   }
