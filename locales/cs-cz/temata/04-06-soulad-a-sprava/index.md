@@ -85,7 +85,7 @@ Záznamy nesou zvláštní právní povinnosti, zejména ve státní správě.
 | Platforma GRC / konzultanti | Odbornost, nástroje, rychlost | Náklady, závislost na dodavateli |
 | Usilování o FedRAMP/ATO | Přístup na federální trh | Dlouhé, drahé, rozsáhlá dokumentace |
 
-Zastřešujícím kompromisem je cena a úsilí versus přístup na trh a snížení rizika. Certifikace a autorizace jsou drahé a pomalé, ale pro mnoho organizací jsou vstupenkou na celé trhy: bez FedRAMP žádný federální cloudový obchod; bez SOC 2 žádné podnikové obchody. Efektivní cesta investuje jednou do jednotného, automatizovaného rámce kontrol, takže mezní náklad každé další certifikace zůstává nízký. Průběžný soulad stojí předem víc než shánění na poslední chvíli před auditem, ale v čase je dramaticky levnější a méně riskantní. Z opakované krize dělá ustálenou vlastnost.
+Zastřešujícím kompromisem je cena a úsilí versus přístup na trh a snížení rizika. Certifikace a autorizace jsou drahé a pomalé, ale pro mnoho organizací jsou vstupenkou na celé trhy: bez FedRAMP žádný federální cloudový obchod; bez SOC 2 žádné podnikové obchody. Efektivní cesta investuje jednou do jednotného, automatizovaného rámce kontrol, takže mezní náklad každé další certifikace zůstává nízký. Průběžný soulad stojí předem víc než shánění na poslední chvíli před auditem, ale v čase je dramaticky levnější a méně riskantní. Mění soulad z opakované krize v ustálenou vlastnost.
 
 ## Otázky k diskusi s týmem
 
