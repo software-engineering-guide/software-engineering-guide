@@ -49884,6 +49884,11 @@
      "number": "2.9",
      "title": "Konstrukce softwaru",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-09-konstrukce-softwaru/"
+    },
+    {
+     "number": "2.10",
+     "title": "Správa konfigurace softwaru",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-10-sprava-konfigurace-softwaru/"
     }
    ]
   }
