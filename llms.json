@@ -50229,6 +50229,11 @@
      "number": "8.5",
      "title": "Automatizace testů a procesů",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-05-automatizace-testu-a-procesu/"
+    },
+    {
+     "number": "8.6",
+     "title": "Řízení vydání a progresivní dodávání",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/08-06-rizeni-vydani-a-progresivni-dodavani/"
     }
    ]
   }
