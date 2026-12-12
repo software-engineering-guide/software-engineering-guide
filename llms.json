@@ -49994,6 +49994,11 @@
      "number": "4.0",
      "title": "Úvod k části 4: Bezpečnost",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-00-uvod-k-casti-4-bezpecnost/"
+    },
+    {
+     "number": "4.1",
+     "title": "Základy a kultura bezpečnosti",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-01-zaklady-a-kultura-bezpecnosti/"
     }
    ]
   }
