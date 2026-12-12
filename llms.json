@@ -50094,6 +50094,11 @@
      "number": "5.9",
      "title": "Návrh služeb",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-09-navrh-sluzeb/"
+    },
+    {
+     "number": "5.10",
+     "title": "Návrh vizualizace dat",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-10-navrh-vizualizace-dat/"
     }
    ]
   }
