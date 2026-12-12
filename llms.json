@@ -50059,6 +50059,11 @@
      "number": "5.2",
      "title": "Návrh UI a design systémy",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-02-navrh-ui-a-design-systemy/"
+    },
+    {
+     "number": "5.3",
+     "title": "Přístupnost",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/05-03-pristupnost/"
     }
    ]
   }
