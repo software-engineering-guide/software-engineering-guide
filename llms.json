@@ -50529,6 +50529,11 @@
      "number": "12.6",
      "title": "Plán zavádění",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-06-plan-zavadeni/"
+    },
+    {
+     "number": "12.7",
+     "title": "Rejstřík",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/12-07-rejstrik/"
     }
    ]
   }
