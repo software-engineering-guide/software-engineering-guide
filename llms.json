@@ -49869,6 +49869,11 @@
      "number": "2.6",
      "title": "Správa verzí a zdrojového kódu",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-06-sprava-verzi-a-zdrojoveho-kodu/"
+    },
+    {
+     "number": "2.7",
+     "title": "Dokumentace",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/02-07-dokumentace/"
     }
    ]
   }
