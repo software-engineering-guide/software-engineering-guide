@@ -50039,6 +50039,11 @@
      "number": "4.9",
      "title": "Bezpečný životní cyklus vývoje softwaru",
      "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-09-bezpecny-zivotni-cyklus-vyvoje-softwaru/"
+    },
+    {
+     "number": "4.10",
+     "title": "Penetrační testování a red teaming",
+     "url": "https://software-engineering-guide.github.io/cs-cz/temata/04-10-penetracni-testovani-a-red-teaming/"
     }
    ]
   }
