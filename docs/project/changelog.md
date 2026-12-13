@@ -5,6 +5,11 @@ the top. Dates use ISO 8601 (YYYY-MM-DD).
 
 ## [Unreleased]
 
+### Removed
+
+- Site: the sidebar listing every chapter, to shrink the build. The contents page, breadcrumbs, and
+  previous/next links still provide navigation.
+
 ### Fixed
 
 - Site build: skip the book repository's sitemap generator when building the standalone site repository,
