@@ -1,5 +1,4 @@
-import manifest from '#lib/manifest.json';
-import { localeParams, resolveLocale } from '#lib/content.js';
+import { loadLocaleManifest, localeParams, resolveLocale } from '#lib/content.js';
 
 export const prerender = true;
 
@@ -9,9 +8,9 @@ export function entries() {
 
 export async function load({ params }) {
   const locale = /** @type {string} */ (resolveLocale(params.locale));
-  const localeManifest = manifest.locales[locale];
+  const localeManifest = await loadLocaleManifest(locale);
 
-  if (localeManifest.hasHomePage) {
+  if (localeManifest?.hasHomePage) {
     // A translated locales/<code>/index.md exists: render it as the
     // locale's home page, same as the chapter/front-matter routes render
     // their markdown.

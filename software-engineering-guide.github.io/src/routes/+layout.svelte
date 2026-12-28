@@ -6,8 +6,13 @@
   // The picker menus' option lists are left empty while prerendering: written
   // into every page they bloat the build past GitHub Pages' 1 GB limit.
   import { browser } from '$app/env';
-  import manifest from '#lib/manifest.json';
-  import { locales as availableLocales, resolveLocale, topicsBase, topicsSlug } from '#lib/content.js';
+  import {
+    locales as availableLocales,
+    loadLocaleManifest,
+    resolveLocale,
+    topicsBase,
+    topicsSlug
+  } from '#lib/content.js';
   import { localeLabel, DEFAULT_LOCALE } from '#lib/locales.js';
   import { DEFAULT_UI } from '#lib/i18n.js';
 
@@ -82,25 +87,27 @@
    * translated into `toLocale`.
    * @param {string} toLocale
    */
-  function pathForLocale(toLocale) {
+  async function pathForLocale(toLocale) {
     const segments = pathname.split('/').filter(Boolean);
     if (urlLocale === null) return `/${toLocale}/`;
     if (segments[1] === 'contents') return `/${toLocale}/contents/`;
     if (segments[1] === topicsSlug(urlSegment) && segments[2]) {
-      const decimal = manifest.locales[urlLocale]?.chapters.find((c) => c.slug === segments[2])?.decimal;
-      const target = decimal ? manifest.locales[resolveLocale(toLocale) ?? toLocale]?.chaptersByDecimal?.[decimal] : null;
+      const from = await loadLocaleManifest(urlLocale);
+      const decimal = from?.chapters.find((c) => c.slug === segments[2])?.decimal;
+      const to = decimal ? await loadLocaleManifest(resolveLocale(toLocale) ?? toLocale) : null;
+      const target = decimal ? to?.chaptersByDecimal?.[decimal] : null;
       if (target) return `${topicsBase(toLocale)}/${target.slug}/`;
     }
     return `/${toLocale}/`;
   }
 
   /** @param {string} toLocale */
-  function onLocaleChange(toLocale) {
+  async function onLocaleChange(toLocale) {
     if (toLocale === currentLocale) return;
     // A search (/?<target>) is on the root page: the picker's automatic
     // restore of the stored locale must not navigate away and drop it.
     if (page.url.pathname === '/' && page.url.search) return;
-    goto(pathForLocale(toLocale));
+    goto(await pathForLocale(toLocale));
   }
 </script>
 

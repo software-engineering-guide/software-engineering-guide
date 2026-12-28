@@ -31,8 +31,13 @@ content — see below.
   redirect pages; `/` redirects by browser language
   (`src/lib/detect-locale.js`) and is the site search page when it has a query.
   The spec is in the book repo's `spec/locales-for-global-sharing-with-svelte/`.
-- `src/lib/manifest.json` is **generated** by `scripts/generate-manifest.mjs`
-  from `src/content/` — never hand-edit it.
+- `src/lib/manifest.json` and `src/lib/manifest-index.json` are **generated** by
+  `scripts/generate-manifest.mjs` from `src/content/` — never hand-edit them.
+- Never import `manifest.json` from `src/`: it holds every locale and is over
+  12 MB, which every page would then download. Use
+  `loadLocaleManifest()`/`getLocaleManifest()` from `src/lib/content.js`,
+  `manifest-index.json`, or the virtual modules made by
+  `scripts/vite-locale-chunks.mjs`.
 - Chapter, front-matter, examples, contributing, and project pages are all
   rendered by the same pattern: a `[slug]/+page.js` with `entries()` sourced
   from the manifest, dynamically importing the matching `.md` file from

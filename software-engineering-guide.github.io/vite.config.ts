@@ -5,6 +5,8 @@ import { fileURLToPath } from 'node:url';
 import { remarkChapterLinks } from './scripts/remark-chapter-links.mjs';
 import { remarkEscapeStrayLt } from './scripts/remark-escape-stray-lt.mjs';
 import { remarkResolveContentLinks } from './scripts/remark-resolve-content-links.mjs';
+import { rehypeLabelTaskCheckboxes } from './scripts/rehype-label-task-checkboxes.mjs';
+import { localeChunks } from './scripts/vite-locale-chunks.mjs';
 import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 
@@ -21,11 +23,13 @@ const mdLayoutPath = fileURLToPath(new URL('./src/lib/MdLayout.svelte', import.m
     remarkResolveContentLinks,
     remarkEscapeStrayLt
   ],
+  rehypePlugins: [rehypeLabelTaskCheckboxes],
   layout: { _: mdLayoutPath }
 };
 
 export default defineConfig({
   plugins: [
+    localeChunks(),
     sveltekit({
       extensions: ['.svelte', '.md'],
       params: 'src/params.js',

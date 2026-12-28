@@ -156,6 +156,17 @@ const manifest = {
 };
 
 writeFileSync(outFile, JSON.stringify(manifest, null, 2) + '\n');
+// The few facts every page needs, kept small because they ship to the browser
+// (src/params.js and src/lib/content.js). The chapter lists stay in
+// manifest.json and reach the browser one locale at a time
+// (scripts/vite-locale-chunks.mjs).
+writeFileSync(
+  path.resolve(root, 'src/lib/manifest-index.json'),
+  JSON.stringify({
+    availableLocales: localeCodes,
+    topicsSlugs: Object.fromEntries(localeCodes.map((c) => [c, locales[c].topicsSlug]))
+  }) + '\n'
+);
 console.log(
   `Wrote ${outFile}: ${parts.length} parts, ${chapters.length} chapters, ` +
     `${localeCodes.length} locale(s) (${localeCodes

@@ -1,22 +1,15 @@
 import { error } from '@sveltejs/kit';
-import manifest from '#lib/manifest.json';
-import { localeParams, resolveLocale, topicsSlug } from '#lib/content.js';
+import manifest from 'virtual:manifest-shared';
+import chapterLoaders from 'virtual:chapter-loaders';
+import { loadLocaleManifest, localeParams, resolveLocale, topicsSlug } from '#lib/content.js';
 
 export const prerender = true;
 
-// Vite statically analyzes a dynamic import() with a single interpolated
-// path segment into a glob, but not
-// reliably across two segments spanning two different variables
-// (locale AND slug) — that silently falls back to a runtime fetch, which
-// 404s in a prerendered/SSR build. import.meta.glob is the documented way
-// to make a genuinely dynamic multi-variable path resolve statically.
-const modules = import.meta.glob('../../../../content/locales/*/chapters/*.md');
-
-export function entries() {
+export async function entries() {
   const entries = [];
   for (const locale of localeParams()) {
     const code = /** @type {string} */ (resolveLocale(locale));
-    for (const chapter of manifest.locales[code].chapters) {
+    for (const chapter of (await loadLocaleManifest(code))?.chapters ?? []) {
       entries.push({ locale, topics: topicsSlug(code), slug: chapter.slug });
     }
   }
@@ -25,7 +18,7 @@ export function entries() {
 
 export async function load({ params }) {
   const locale = resolveLocale(params.locale);
-  const localeManifest = locale ? manifest.locales[locale] : null;
+  const localeManifest = locale ? await loadLocaleManifest(locale) : null;
   if (!locale || !localeManifest) error(404, 'Locale not found');
 
   // Only a locale's own topics segment is a real URL: /de-de/themen/..., not /de-de/topics/...
@@ -42,8 +35,8 @@ export async function load({ params }) {
   // A universal load function may return non-serializable values (like a
   // Svelte component constructor) because it re-runs in the browser on
   // client-side navigation rather than being passed across the network.
-  const key = `../../../../content/locales/${locale}/chapters/${params.slug}.md`;
-  const importModule = modules[key];
+  const modules = (await chapterLoaders[locale]()).default;
+  const importModule = modules[`/src/content/locales/${locale}/chapters/${params.slug}.md`];
   if (!importModule) error(404, 'Chapter content not found');
   /** @type {{ default: import('svelte').Component }} */
   const mod = /** @type {any} */ (await importModule());

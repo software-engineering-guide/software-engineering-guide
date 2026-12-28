@@ -1,11 +1,10 @@
 <script>
   import Breadcrumb from '#lib/Breadcrumb.svelte';
   import ChapterPager from '#lib/ChapterPager.svelte';
-  import manifest from '#lib/manifest.json';
-  import { topicsBase } from '#lib/content.js';
+  import { getLocaleManifest, topicsBase } from '#lib/content.js';
 
   let { data } = $props();
-  let localeManifest = $derived(manifest.locales[data.locale]);
+  let localeManifest = $derived(getLocaleManifest(data.locale));
   let part = $derived(localeManifest.parts.find((p) => p.number === data.chapter.part));
   let partIntro = $derived(part?.chapters.find((c) => c.chapter === 0));
 </script>

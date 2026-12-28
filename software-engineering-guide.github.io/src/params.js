@@ -1,14 +1,14 @@
 import { defineParams } from '@sveltejs/kit/params';
-import manifest from './lib/manifest.json' with { type: 'json' };
+import index from './lib/manifest-index.json' with { type: 'json' };
 
 // SvelteKit loads this file in plain Node, so it cannot use the `#lib`
 // helpers that import the manifest without a JSON import attribute. The rule
 // is the same as resolveLocale() in src/lib/content.js: a full locale code,
 // or the language alias ("en") of a `<lang>-001` world locale.
-const codes = new Set(manifest.availableLocales);
-const aliases = new Set(manifest.availableLocales.filter((c) => c.endsWith('-001')).map((c) => c.slice(0, -4)));
+const codes = new Set(index.availableLocales);
+const aliases = new Set(index.availableLocales.filter((c) => c.endsWith('-001')).map((c) => c.slice(0, -4)));
 
-const topicsSlugs = new Set(Object.values(manifest.locales).map((l) => l.topicsSlug ?? 'topics'));
+const topicsSlugs = new Set(Object.values(index.topicsSlugs));
 
 export const params = defineParams({
   // The translated topics path segment (`topics`, `themen`, `temas`, ...).

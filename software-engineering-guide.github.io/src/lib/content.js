@@ -1,5 +1,8 @@
-import manifest from '#lib/manifest.json';
+import index from '#lib/manifest-index.json';
+import manifestLoaders from 'virtual:manifest-loaders';
 import { DEFAULT_LOCALE } from '#lib/locales.js';
+
+/** @typedef {import('virtual:manifest-loaders').LocaleManifest} LocaleManifest */
 
 export { DEFAULT_LOCALE };
 
@@ -13,20 +16,36 @@ export { DEFAULT_LOCALE };
  * then grouped by language); see +page.server.js for that.
  */
 export function locales() {
-  return [...manifest.availableLocales].sort();
+  return [...index.availableLocales].sort();
 }
 
-/** @param {string} decimal e.g. "1.2" */
-export function chapterByDecimal(decimal) {
-  return manifest.chaptersByDecimal[decimal] ?? null;
+/** @type {Map<string, LocaleManifest>} */
+const loaded = new Map();
+
+/**
+ * Fetches one locale's table of contents; a no-op after the first call.
+ * @param {string} locale a full locale code
+ * @returns {Promise<LocaleManifest | null>}
+ */
+export async function loadLocaleManifest(locale) {
+  if (!manifestLoaders[locale]) return null;
+  let manifest = loaded.get(locale);
+  if (!manifest) {
+    manifest = (await manifestLoaders[locale]()).default;
+    loaded.set(locale, manifest);
+  }
+  return manifest;
 }
 
 /**
+ * A table of contents that loadLocaleManifest() has already fetched.
  * @param {string} locale
- * @param {string} decimal
+ * @returns {LocaleManifest}
  */
-export function localeChapterByDecimal(locale, decimal) {
-  return manifest.locales[locale]?.chaptersByDecimal?.[decimal] ?? null;
+export function getLocaleManifest(locale) {
+  const manifest = loaded.get(locale);
+  if (!manifest) throw new Error(`manifest for ${locale} was not loaded`);
+  return manifest;
 }
 
 /**
@@ -38,7 +57,7 @@ export function localeChapterByDecimal(locale, decimal) {
 export function localeAliases() {
   /** @type {Record<string, string>} */
   const aliases = {};
-  for (const code of manifest.availableLocales) {
+  for (const code of index.availableLocales) {
     if (code.endsWith('-001')) aliases[code.slice(0, -4)] = code;
   }
   return aliases;
@@ -51,7 +70,7 @@ export function localeAliases() {
  */
 export function resolveLocale(param) {
   if (!param) return null;
-  if (manifest.availableLocales.includes(param)) return param;
+  if (index.availableLocales.includes(param)) return param;
   return localeAliases()[param] ?? null;
 }
 
@@ -63,7 +82,7 @@ export function resolveLocale(param) {
  */
 export function topicsSlug(locale) {
   const code = resolveLocale(locale) ?? locale;
-  return manifest.locales[code]?.topicsSlug ?? 'topics';
+  return /** @type {Record<string, string>} */ (index.topicsSlugs)[code] ?? 'topics';
 }
 
 /**
@@ -76,10 +95,10 @@ export function topicsBase(locale) {
 
 /** Every valid `[topics]` URL segment: one per locale. */
 export function allTopicsSlugs() {
-  return [...new Set(Object.values(manifest.locales).map((l) => l.topicsSlug ?? 'topics'))];
+  return [...new Set(Object.values(index.topicsSlugs))];
 }
 
 /** Every valid `[locale]` URL segment: full codes plus language aliases. */
 export function localeParams() {
-  return [...manifest.availableLocales, ...Object.keys(localeAliases())];
+  return [...index.availableLocales, ...Object.keys(localeAliases())];
 }

@@ -18,6 +18,7 @@
 
 <svelte:head>
   <title>Software Engineering Guide</title>
+  <meta name="description" content="A guidebook of good practices for software developer teams, in many languages." />
   <noscript><meta http-equiv="refresh" content="0; url=/{DEFAULT_LOCALE}/" /></noscript>
 </svelte:head>
 

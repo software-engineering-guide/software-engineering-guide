@@ -1,10 +1,10 @@
 <script>
-  import manifest from '#lib/manifest.json';
+  import { getLocaleManifest, locales } from '#lib/content.js';
   import { HERO, ENDONYMS } from '#lib/hero.js';
   import { TILE_TOPICS, tilesFor } from '#lib/tiles.js';
 
   let { data } = $props();
-  let localeManifest = $derived(manifest.locales[data.locale]);
+  let localeManifest = $derived(getLocaleManifest(data.locale));
   let hero = $derived(HERO[data.locale] ?? HERO['en-001']);
   let isEnglish = $derived(data.lang.startsWith('en'));
   let firstChapter = $derived(localeManifest.chapters[0]?.slug);
@@ -15,11 +15,12 @@
       return chapter ? `${data.topicsBase}/${chapter.slug}/` : `${data.base}/contents/`;
     })
   );
-  const translations = Object.keys(manifest.locales).filter((code) => code.endsWith('-001') && code in ENDONYMS);
+  const translations = locales().filter((code) => code.endsWith('-001') && code in ENDONYMS);
 </script>
 
 <svelte:head>
   <title>{hero.headline} — {data.localeLabel}</title>
+  <meta name="description" content={hero.intro} />
 </svelte:head>
 
 {#if data.hasHomePage}

@@ -1,8 +1,8 @@
 <script>
-  import manifest from '#lib/manifest.json';
+  import { getLocaleManifest } from '#lib/content.js';
 
   let { data } = $props();
-  let localeManifest = $derived(manifest.locales[data.locale]);
+  let localeManifest = $derived(getLocaleManifest(data.locale));
   let query = $state('');
   let q = $derived(query.trim().toLowerCase());
 
